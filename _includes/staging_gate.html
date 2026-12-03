@@ -1,0 +1,57 @@
+{%- comment -%}
+  Staging password gate. Asks once per browser, on whichever page is opened first,
+  then remembers. Switch it on or off with staging_gate.enabled in _config.yml.
+  It only ever runs on the hosts listed in staging_gate.hosts, and it is left out
+  of the build entirely when the site url is bair.berkeley.edu, so merging this
+  into production changes nothing there.
+  This runs in the browser only: it keeps casual visitors out, it is not access
+  control. Crawlers that do not run JavaScript still read the page and its cards.
+{%- endcomment -%}
+{%- assign gate = site.staging_gate %}
+{%- unless site.url contains 'bair.berkeley.edu' %}{% if gate.enabled and gate.password_sha256 and gate.hosts %}
+<style>
+  html.gate-locked body > * { display: none !important; }
+  html.gate-locked body > #staging-gate { display: flex !important; }
+  #staging-gate { display: none; min-height: 100vh; align-items: center; justify-content: center; padding: 24px; background: #fff; font-family: "IBM Plex Sans", system-ui, sans-serif; }
+  #staging-gate form { width: 100%; max-width: 360px; }
+  #staging-gate h1 { margin: 0 0 6px; font-size: 22px; line-height: 1.25; color: #04203C; }
+  #staging-gate p { text-align: left; margin: 0 0 18px; font-size: 15px; line-height: 1.5; color: #4b5563; }
+  #staging-gate label { display: block; margin-bottom: 6px; font-size: 14px; color: #29333C; }
+  #staging-gate input { box-sizing: border-box; width: 100%; padding: 10px 12px; font: inherit; font-size: 16px; border: 1px solid #9aa5b1; border-radius: 6px; }
+  #staging-gate input:focus-visible, #staging-gate button:focus-visible { outline: 2px solid #1a73c7; outline-offset: 2px; }
+  #staging-gate button { margin-top: 12px; width: 100%; padding: 10px 12px; font: inherit; font-size: 16px; font-weight: 600; color: #fff; background: #003262; border: 0; border-radius: 6px; cursor: pointer; }
+  #staging-gate .gate-error { min-height: 1.5em; margin: 10px 0 0; font-size: 14px; color: #b42318; }
+</style>
+<script>
+(function () {
+  var HASH = "{{ gate.password_sha256 }}", KEY = "bair-staging-gate", HOSTS = {{ gate.hosts | jsonify }};
+  if (HOSTS.indexOf(location.hostname) === -1) return;
+  try { if (localStorage.getItem(KEY) === HASH) return; } catch (e) {}
+  var root = document.documentElement;
+  root.classList.add("gate-locked");
+  function hex(buf) { return Array.prototype.map.call(new Uint8Array(buf), function (b) { return ("0" + b.toString(16)).slice(-2); }).join(""); }
+  document.addEventListener("DOMContentLoaded", function () {
+    var gate = document.createElement("div");
+    gate.id = "staging-gate";
+    gate.innerHTML = '<form autocomplete="off"><h1>BAIR Blog staging</h1><p>This preview is for BAIR editors and authors. Enter the password to continue.</p><label for="staging-gate-input">Password</label><input id="staging-gate-input" type="password" autocapitalize="off" spellcheck="false" required><button type="submit">Open the preview</button><p class="gate-error" role="alert"></p></form>';
+    document.body.insertBefore(gate, document.body.firstChild);
+    var input = gate.querySelector("input"), err = gate.querySelector(".gate-error");
+    input.focus();
+    gate.querySelector("form").addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      if (!(window.crypto && crypto.subtle)) { err.textContent = "This browser cannot check the password. Open the site over https."; return; }
+      crypto.subtle.digest("SHA-256", new TextEncoder().encode(input.value.trim())).then(function (buf) {
+        if (hex(buf) === HASH) {
+          try { localStorage.setItem(KEY, HASH); } catch (e) {}
+          root.classList.remove("gate-locked");
+          gate.remove();
+        } else {
+          err.textContent = "That password is not right. Check it and try again.";
+          input.select();
+        }
+      });
+    });
+  });
+})();
+</script>
+{%- endif %}{% endunless %}

@@ -20,10 +20,6 @@ show_social_icons:    false
 ajaxify_contact_form: false
 future: true
 
-# Disqus post comments
-# (leave blank to disable Disqus)
-disqus_shortname: bair-blog
-
 # Facebook Comments plugin
 # (leave blank to disable Facebook Comments, otherwise set it to true)
 facebook_comments:
@@ -68,3 +64,11 @@ sass:
 
 # Plugins
 # gems:         ['jekyll-paginate']
+
+# Staging password gate (_includes/staging_gate.html).
+# enabled: true turns it on, false turns it off. It only runs on the hosts listed
+# here, and is never built when url is bair.berkeley.edu, so it cannot reach production.
+staging_gate:
+  enabled:          true
+  password_sha256:  "93969fd34e9858f136bc825c3a7f7462e14faa2856a3286f118f1fa373ac5924"   # SHA-256 of the password: printf 'PASSWORD' | shasum -a 256
+  hosts:            ["bairblog.github.io"]

@@ -15,16 +15,67 @@ audience. Posts on a variety of topics studied at BAIR will appear approximately
 once every two weeks.
 
 
-## BAIR Blog Editorial Board
+## Editorial Board
 
-The editorial board consists of the following members:
+<div class="editor-grid" role="list" markdown="0">
+  <div class="editor-card" role="listitem">
+    <img class="editor-photo" src="{{ site.baseurl }}/assets/editors/ck-wolfe.jpg" alt="Portrait of C.K. Wolfe" width="80" height="80" loading="lazy">
+    <div class="editor-name"><a href="https://ckwolfe.org/">C.K. Wolfe</a></div>
+    <div class="editor-meta"><span class="editor-role">Editor-in-Chief</span> <a class="editor-x" href="https://x.com/ckwolfeofficial" aria-label="C.K. Wolfe on X">𝕏</a></div>
+  </div>
+  <div class="editor-card" role="listitem">
+    <img class="editor-photo" src="{{ site.baseurl }}/assets/editors/addison-kalanther.jpg" alt="Portrait of Addison Kalanther" width="80" height="80" loading="lazy">
+    <div class="editor-name"><a href="https://www.addikala.com/">Addison Kalanther</a></div>
+    <div class="editor-meta"><span class="editor-role">Editor</span> <a class="editor-x" href="https://x.com/addikala" aria-label="Addison Kalanther on X">𝕏</a></div>
+  </div>
+  <div class="editor-card" role="listitem">
+    <img class="editor-photo" src="{{ site.baseurl }}/assets/editors/ishan-gaur.jpg" alt="Portrait of Ishan Gaur" width="80" height="80" loading="lazy">
+    <div class="editor-name"><a href="https://ishan-gaur.github.io/">Ishan Gaur</a></div>
+    <div class="editor-meta"><span class="editor-role">Editor</span> <a class="editor-x" href="https://x.com/ishan__gaur" aria-label="Ishan Gaur on X">𝕏</a></div>
+  </div>
+</div>
 
-* [C.K. Wolfe](https://ckwolfe.org/) (Editor-in-Chief) - [𝕏](https://x.com/ckwolfeofficial)
-* [Addison Kalanther](https://x.com/addikala) - [𝕏](https://x.com/addikala)
-* [Ishan Gaur](https://ishan-gaur.github.io/) - [𝕏](https://x.com/ishan__gaur)
 
-**Faculty Advisor**: [Sergey Levine](https://people.eecs.berkeley.edu/~svlevine/) - [𝕏](https://x.com/svlevine) 
+## Faculty Advisor
 
+<div class="editor-grid" role="list" markdown="0">
+  <div class="editor-card" role="listitem">
+    <img class="editor-photo" src="{{ site.baseurl }}/assets/editors/sergey-levine.jpg" alt="Portrait of Sergey Levine" width="80" height="80" loading="lazy">
+    <div class="editor-name"><a href="https://people.eecs.berkeley.edu/~svlevine/">Sergey Levine</a></div>
+    <div class="editor-meta"><a class="editor-x" href="https://x.com/svlevine" aria-label="Sergey Levine on X">𝕏</a></div>
+  </div>
+</div>
+
+
+## Website Support
+
+<div class="editor-grid" role="list" markdown="0">
+  <div class="editor-card" role="listitem">
+    <img class="editor-photo" src="{{ site.baseurl }}/assets/editors/addison-kalanther.jpg" alt="Portrait of Addison Kalanther" width="80" height="80" loading="lazy">
+    <div class="editor-name"><a href="https://www.addikala.com/">Addison Kalanther</a></div>
+    <div class="editor-meta"><a class="editor-x" href="https://x.com/addikala" aria-label="Addison Kalanther on X">𝕏</a></div>
+  </div>
+  <div class="editor-card" role="listitem">
+    <img class="editor-photo" src="{{ site.baseurl }}/assets/editors/zeyu-yun.jpg" alt="Portrait of Zeyu Yun" width="80" height="80" loading="lazy">
+    <div class="editor-name"><a href="https://zeyuyun1.github.io/">Zeyu Yun</a></div>
+  </div>
+</div>
+
+
+## Social Media
+
+<div class="editor-grid" role="list" markdown="0">
+  <div class="editor-card" role="listitem">
+    <img class="editor-photo" src="{{ site.baseurl }}/assets/editors/simeon-adebola.jpg" alt="Portrait of Simeon Adebola" width="80" height="80" loading="lazy">
+    <div class="editor-name"><a href="https://simeonoa.github.io/">Simeon Adebola</a></div>
+    <div class="editor-meta"><a class="editor-x" href="https://x.com/funmilore" aria-label="Simeon Adebola on X">𝕏</a></div>
+  </div>
+  <div class="editor-card" role="listitem">
+    <img class="editor-photo" src="{{ site.baseurl }}/assets/editors/ishan-gaur.jpg" alt="Portrait of Ishan Gaur" width="80" height="80" loading="lazy">
+    <div class="editor-name"><a href="https://ishan-gaur.github.io/">Ishan Gaur</a></div>
+    <div class="editor-meta"><a class="editor-x" href="https://x.com/ishan__gaur" aria-label="Ishan Gaur on X">𝕏</a></div>
+  </div>
+</div>
 
 
 We gratefully acknowledge the contributions of former board members:
@@ -88,5 +139,4 @@ Artificial Intelligence Research for hosting support.
 [17]:https://yuqingd.github.io/
 [18]:https://ritwikgupta.me/
 [19]: https://ckwolfe.org/
-[20]: https://ishan-gaur.github.io/
 [21]: https://peterwu.me/
