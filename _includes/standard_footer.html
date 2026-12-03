@@ -1,0 +1,18 @@
+{%- comment -%}
+  Standard footer: the same block closes every blog post (_layouts/post.html).
+  Tab pages (Latest, Archive, Subscribe, Editors) do not carry it.
+
+    Subscribe by email or RSS.
+    Spread the word: [share icons, with live counts beside Bluesky and Hacker News]
+    Comments
+
+  The share row is _includes/share_buttons.html; the comments are
+  _includes/discussion.html.
+{%- endcomment -%}
+<div class="generic-box standard-footer">
+<p class="standard-footer__feed">Subscribe by <a href="{{ site.baseurl }}/subscribe/">email</a> or <a href="{{ site.baseurl }}/feed.xml" type="application/rss+xml">RSS</a>.</p>
+{%- if site.show_sharing_icons %}
+  {% include share_buttons.html %}
+{%- endif %}
+  {% include discussion.html %}
+</div>

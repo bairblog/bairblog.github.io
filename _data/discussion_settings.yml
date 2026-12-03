@@ -1,0 +1,12 @@
+# Settings for the Discussion block under every post (_includes/discussion.html).
+
+# The address readers see. Share links and the Bluesky search use
+# public_base + the post's path, never the preview address.
+public_base: https://bair.berkeley.edu/blog
+
+# Added to "Share on X" as "via @...".
+x_handle: berkeley_ai
+
+# true:  list public Bluesky posts that link to the article, found in the reader's browser.
+# false: list only the posts named in _data/discussion.yml (approve first).
+bluesky_search: true

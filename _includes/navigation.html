@@ -1,4 +1,17 @@
-<a href="{{ site.baseurl }}/subscribe/">Subscribe</a>
-<a href="{{ site.baseurl }}/about/">About</a>
-<a href="{{ site.baseurl }}/archive/">Archive</a>
-<a href="http://bair.berkeley.edu">BAIR</a>
+{% comment %}
+  Tabs of the blog sub-header (see _includes/header.html). Subscribe and
+  Archive keep the hrefs of the old blog header; its "About" link is now the
+  "Editors" tab, which opens the same page (/about/) at the editorial board;
+  its fourth link, "BAIR", is now the logo and the top bar. Posts and other
+  pages mark no tab.
+{% endcomment %}
+{% assign blog_tab = '' %}
+{% if page.url == '/' or paginator %}{% assign blog_tab = 'latest' %}
+{% elsif page.url == '/archive/' %}{% assign blog_tab = 'archive' %}
+{% elsif page.url == '/subscribe/' %}{% assign blog_tab = 'subscribe' %}
+{% elsif page.url == '/about/' %}{% assign blog_tab = 'editors' %}
+{% endif %}
+<li><a href="{{ site.baseurl }}/" class="blog-subnav__tab{% if blog_tab == 'latest' %} is-active{% endif %}"{% if blog_tab == 'latest' %} aria-current="page"{% endif %} data-label="Latest">Latest</a></li>
+<li><a href="{{ site.baseurl }}/archive/" class="blog-subnav__tab{% if blog_tab == 'archive' %} is-active{% endif %}"{% if blog_tab == 'archive' %} aria-current="page"{% endif %} data-label="Archive">Archive</a></li>
+<li><a href="{{ site.baseurl }}/subscribe/" class="blog-subnav__tab{% if blog_tab == 'subscribe' %} is-active{% endif %}"{% if blog_tab == 'subscribe' %} aria-current="page"{% endif %} data-label="Subscribe">Subscribe</a></li>
+<li><a href="{{ site.baseurl }}/about/#editorial-board" class="blog-subnav__tab{% if blog_tab == 'editors' %} is-active{% endif %}"{% if blog_tab == 'editors' %} aria-current="page"{% endif %} data-label="Editors">Editors</a></li>

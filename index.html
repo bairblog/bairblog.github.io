@@ -7,7 +7,8 @@ layout: default
   <div class="posts">
     {% for post in paginator.posts %}
      {% if post.visible %}
-      <div class="post">
+      {%- include figure_gate.html text=post.content flag=post.figure_numbers %}
+      <div class="post{% if post.author contains 'Berkeley AI Research Editors' %} post--editors{% endif %}"{% if fig_auto %} data-figure-numbers{% endif %}>
         
       <h1 class="h1 post-title">
       <center>
@@ -17,12 +18,22 @@ layout: default
       <p class="post-summary">
 
       <h5><center> 
-      <span class="post-meta">{{ post.author }}</span>
+      <span class="post-meta post-authors">{% assign by = post.author_short | default: post.author %}{% if by == "Berkeley AI Research Editors" %}<a class="post-meta__editors" href="{{ site.baseurl }}/about/">Berkeley AI Research Editors</a>{% elsif post.author_expand %}<details class="author-expand"><summary>{{ by }}</summary><span class="author-expand__all">{{ post.author | replace: "*", "" }}</span></details>{% else %}{{ by }}{% endif %}</span>
       &nbsp;&nbsp;&nbsp;&nbsp;
       <span class="post-meta">{{ post.date | date: site.date_format }}</span>
       </center></h5>
       <br>
-      {% if post.cover %} {{ post.cover }} {% endif %}
+      {%- comment %} Card image on the home page: shown when the teaser has no figure of its own, or when the post sets home_card: true. {% endcomment %}
+      {%- assign has_media = false %}
+      {%- if post.excerpt contains '<img' or post.excerpt contains '<video' %}{% assign has_media = true %}{% endif %}
+      {%- if post.home_card %}{% assign has_media = false %}{% endif %}
+      {%- if post.img contains '://' %}{% assign tile = post.img %}{% else %}{% assign tile = '/' | append: post.img | replace: '//', '/' | prepend: site.baseurl %}{% endif %}
+      {% if post.cover %} {{ post.cover }}
+      {%- elsif post.card_video %}
+      <a class="post-tile" href="{{ post.url | prepend: site.baseurl }}" tabindex="-1" aria-hidden="true"><video src="{{ post.card_video | prepend: site.baseurl }}" poster="{{ post.card_video | replace: '.mp4', '.jpg' | prepend: site.baseurl }}" autoplay muted loop playsinline preload="metadata"></video></a>
+      {%- elsif post.img and has_media == false %}
+      <a class="post-tile" href="{{ post.url | prepend: site.baseurl }}" tabindex="-1" aria-hidden="true"><img src="{{ tile }}" alt="" loading="lazy"></a>
+      {% endif %}
       {{ post.excerpt }} 
       <a href="{{ post.url | prepend: site.baseurl }}">Continue</a>
       </p>

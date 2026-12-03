@@ -1,0 +1,22 @@
+{%- comment -%}
+  "Paper and links": the one place a post's paper, code, data and project links go.
+  A post lists them in its front matter as `links:` (each with a `label` and a `url`).
+  The authors' thread on X (`presented_at.thread`) is the last entry.
+  _layouts/post.html prints this block directly above the post's "Citation" heading,
+  or at the end of the article when the post has none.
+{%- endcomment -%}
+{%- if page.links or page.presented_at.thread %}
+<section class="post-links" aria-labelledby="paper-and-links">
+  <h2 id="paper-and-links">Paper and links</h2>
+  <ul class="post-links__list">
+    {%- for link in page.links %}
+    {%- assign link_parts = link.url | split: "/" %}
+    <li><a href="{{ link.url | escape }}">{{ link.label | escape }}</a>{% if link.url contains "://" %} <span class="post-links__host">{{ link_parts[2] | remove_first: "www." | escape }}</span>{% endif %}</li>
+    {%- endfor %}
+    {%- if page.presented_at.thread %}
+    {%- assign thread_parts = page.presented_at.thread | split: "/" %}
+    <li><a href="{{ page.presented_at.thread | escape }}">Authors' thread on X</a>{% if thread_parts[3] %} <span class="post-links__host">@{{ thread_parts[3] | escape }}</span>{% endif %}</li>
+    {%- endif %}
+  </ul>
+</section>
+{% endif -%}

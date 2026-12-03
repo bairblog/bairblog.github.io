@@ -6,6 +6,11 @@ author: "<a href=\"https://shiyicao.com/\">Shiyi Cao</a><sup class=\"author-affi
 affiliations: "<span class=\"author-affiliation-mark\">1</span> UC Berkeley &nbsp;&nbsp;&nbsp; <span class=\"author-affiliation-mark\">2</span> IBM Research"
 img: https://bair.berkeley.edu/static/blog/cuda-to-mlx-k-search/cover.png
 excerpt_separator: <!--more-->
+links:
+  - label: K-Search paper
+    url: "https://arxiv.org/abs/2602.19128"
+  - label: K-Search code
+    url: "https://github.com/caoshiyi/K-Search"
 visible: True
 show_comments: False
 ---

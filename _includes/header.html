@@ -1,16 +1,171 @@
-<header class="site-header px2 px-responsive">
-  <div class="mt2 wrap">
-    <div class="measure">
-      <div class="blog-logo-container">
-        <a href="{{ site.baseurl }}/"><img class="bair-logo" src="{{ site.baseurl }}/assets/BAIR_Logo.png" /></a>
-      </div>
-      <nav class="site-nav bair-blog-site-nav">
-        {% include navigation.html %}
-      </nav>
-      <div class="clearfix"></div>
-      {% if site.show_social_icons %}
-        {% include social_links.html %}
-      {% endif %}
-    </div>
+{% comment %}
+  Site header, in two rows.
+
+  1. .navbar mirrors the navbar of the main BAIR website
+     (https://bair.berkeley.edu, src/components/Navbar.astro in bair-website)
+     so the blog and the main site share one header. Main-site links are
+     absolute because the blog is also served from bairblog.github.io for
+     previews. "Blog" is the current section on every page of this site.
+  2. .blog-subnav is the blog's own navigation: a filled "Blog Home" button on
+     the left, then the tabs Latest, Archive, Subscribe and Editors (the old
+     blog header's "About" link). The tabs live in _includes/navigation.html.
+
+  Styles: _sass/_header.scss.
+{% endcomment %}
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<nav class="navbar" aria-label="BAIR">
+  <div class="navbar__inner">
+    <a href="https://bair.berkeley.edu/" class="navbar__logo" aria-label="BAIR Home">
+      <img src="{{ site.baseurl }}/assets/bair-logo-header.svg" alt="BAIR" width="189" height="100" />
+    </a>
+
+    <ul class="navbar__menu" id="navbar-menu">
+      <li><a href="https://bair.berkeley.edu/about" class="navbar__link">About</a></li>
+      <li><a href="{{ site.baseurl }}/" class="navbar__link active" aria-current="true">Blog</a></li>
+      <li class="navbar__dropdown">
+        <a href="https://bair.berkeley.edu/people/faculty" class="navbar__link">People</a>
+        <ul class="navbar__submenu">
+          <li><a href="https://bair.berkeley.edu/people/faculty">Faculty</a></li>
+          <li><a href="https://bair.berkeley.edu/people/staff">Staff</a></li>
+          <li><a href="https://bair.berkeley.edu/people/students">Students &amp; Alumni</a></li>
+        </ul>
+      </li>
+      <li class="navbar__dropdown">
+        <a href="https://bair.berkeley.edu/resources/admissions" class="navbar__link">Resources</a>
+        <ul class="navbar__submenu">
+          <li><a href="https://bair.berkeley.edu/resources/admissions">Admissions</a></li>
+          <li><a href="https://bair.berkeley.edu/resources/courses">Courses</a></li>
+          <li><a href="https://bair.berkeley.edu/resources/software">Software</a></li>
+        </ul>
+      </li>
+      <li class="navbar__dropdown">
+        <a href="https://bair.berkeley.edu/initiatives/hic" class="navbar__link">Initiatives</a>
+        <ul class="navbar__submenu navbar__submenu--end">
+          <li><a href="https://bair.berkeley.edu/initiatives/hic">Humanoid Intelligence (HIC)</a></li>
+          <li><a href="https://bair.berkeley.edu/initiatives/bair-reu">BAIR REU</a></li>
+          <li><a href="https://bcommons.berkeley.edu/" target="_blank" rel="noopener" class="external-link">BAIR Commons</a></li>
+          <li><a href="https://deepdrive.berkeley.edu/" target="_blank" rel="noopener" class="external-link">Berkeley Deep Drive</a></li>
+          <li><a href="https://re-ai.berkeley.edu/" target="_blank" rel="noopener" class="external-link">Responsible &amp; Equitable AI</a></li>
+        </ul>
+      </li>
+      <li><a href="https://bair.berkeley.edu/partners" class="navbar__link">Partners</a></li>
+      <li class="navbar__auth-slot">
+        <span class="navbar__divider" aria-hidden="true">|</span>
+        <a href="https://bair.berkeley.edu/login" class="navbar__link navbar__link--login">Log In</a>
+      </li>
+    </ul>
+
+    <button class="navbar__mobile-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navbar-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
   </div>
-</header>
+</nav>
+
+<nav class="blog-subnav" aria-label="Blog">
+  <div class="blog-subnav__inner">
+    <a class="blog-subnav__home" href="{{ site.baseurl }}/">Blog Home</a>
+    <ul class="blog-subnav__tabs">
+      {% include navigation.html %}
+    </ul>
+  </div>
+</nav>
+{% if site.show_social_icons %}
+<div class="px2 px-responsive wrap">
+  <div class="measure">
+    {% include social_links.html %}
+  </div>
+</div>
+{% endif %}
+
+<script>
+// Mobile nav: toggle the menu panel, and tap-to-expand dropdown submenus
+// (the desktop :hover behavior for .navbar__submenu doesn't work on touch).
+// Ported from the main BAIR website's Navbar.astro.
+document.addEventListener('DOMContentLoaded', function () {
+  var toggle = document.querySelector('.navbar__mobile-toggle');
+  var menu = document.querySelector('.navbar__menu');
+
+  if (toggle && menu) {
+    toggle.addEventListener('click', function () {
+      var isOpen = menu.classList.toggle('navbar__menu--open');
+      toggle.classList.toggle('navbar__mobile-toggle--open', isOpen);
+      toggle.setAttribute('aria-expanded', String(isOpen));
+      // Move focus into the revealed menu so keyboard users land in it
+      // instead of tabbing past it into page content.
+      if (isOpen) {
+        var firstItem = menu.querySelector('a, button');
+        if (firstItem) firstItem.focus();
+      }
+    });
+  }
+
+  var dropdowns = Array.prototype.slice.call(document.querySelectorAll('.navbar__dropdown'));
+  var phone = window.matchMedia('(max-width: 768px)');
+
+  var parentLink = function (dropdown) {
+    var first = dropdown.firstElementChild;
+    return first && first.tagName === 'A' ? first : null;
+  };
+
+  // On phones the dropdown parents open and close their submenu instead of
+  // navigating, so tell screen readers whether it is open. On desktop they
+  // are plain links, so they carry no state.
+  var syncExpanded = function () {
+    dropdowns.forEach(function (dropdown) {
+      var link = parentLink(dropdown);
+      if (!link) return;
+      if (phone.matches) {
+        link.setAttribute('aria-expanded', String(dropdown.classList.contains('navbar__dropdown--open')));
+      } else {
+        link.removeAttribute('aria-expanded');
+      }
+    });
+  };
+  syncExpanded();
+  if (phone.addEventListener) {
+    phone.addEventListener('change', syncExpanded);
+  } else if (phone.addListener) {
+    phone.addListener(syncExpanded);
+  }
+
+  dropdowns.forEach(function (dropdown) {
+    var link = parentLink(dropdown);
+    if (!link) return;
+
+    link.addEventListener('click', function (e) {
+      if (!phone.matches) return;
+      e.preventDefault();
+      dropdown.classList.toggle('navbar__dropdown--open');
+      syncExpanded();
+    });
+  });
+
+  // Escape closes the mobile menu and any open submenu without requiring the
+  // pointer to move.
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    dropdowns.forEach(function (d) { d.classList.remove('navbar__dropdown--open'); });
+    syncExpanded();
+    if (menu && toggle && menu.classList.contains('navbar__menu--open')) {
+      menu.classList.remove('navbar__menu--open');
+      toggle.classList.remove('navbar__mobile-toggle--open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.focus();
+    }
+    var active = document.activeElement;
+    if (active && active.closest && active.closest('.navbar__dropdown')) {
+      active.blur();
+    }
+  });
+
+  // Blog sub-header: the current tab is marked in the HTML. Keep it in view
+  // when the row of tabs scrolls sideways on a narrow phone.
+  var currentTab = document.querySelector('.blog-subnav__tab.is-active');
+  var tabRow = currentTab && currentTab.closest ? currentTab.closest('.blog-subnav__tabs') : null;
+  if (tabRow && tabRow.scrollWidth > tabRow.clientWidth) {
+    tabRow.scrollLeft = currentTab.offsetLeft - (tabRow.clientWidth - currentTab.offsetWidth) / 2;
+  }
+});
+</script>

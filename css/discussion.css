@@ -1,0 +1,367 @@
+/*
+ * Comments section in the footer under every post (_includes/discussion.html,
+ * js/discussion.js). Plain on purpose: no boxes, fills or shadows; hairlines between
+ * rows and posts.
+ * Every selector starts with .bair-discussion and every size is in em, relative to
+ * the block, so the block follows whatever base size the page uses. The one
+ * exception is the share row at the end of this file.
+ */
+.bair-discussion {
+  --bd-ink: #333;
+  --bd-muted: #6a6a6a;
+  --bd-rule: #e4e4e4;
+  margin: 3em 0 2em;
+  color: var(--bd-ink);
+  font-size: 0.9em;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
+.bair-discussion [hidden] {
+  display: none !important;
+}
+
+/* The blog justifies and hyphenates article paragraphs; short posts read better ragged. */
+.bair-discussion p,
+.bair-discussion li {
+  text-align: left;
+  -webkit-hyphens: manual;
+  hyphens: manual;
+}
+
+.bair-discussion a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  text-decoration-color: #b5b5b5;
+}
+
+.bair-discussion a:hover,
+.bair-discussion a:focus {
+  text-decoration-color: currentColor;
+}
+
+.bair-discussion__title {
+  margin: 0 0 0.35em;
+  padding: 0;
+  border: 0;
+  color: var(--bd-ink);
+  font-size: 1.15em;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.bair-discussion__note,
+.bair-discussion__more {
+  margin: 0 0 0.6em;
+  color: var(--bd-muted);
+  font-size: 0.92em;
+}
+
+/* The heading shows only once a row is on show; until then the section is blank. */
+.bair-discussion:not(:has(> .bair-discussion__group:not([hidden]))) > .bair-discussion__title {
+  display: none;
+}
+
+/*
+ * Groups: one-line rows with a small chevron. Every group has both rules and
+ * overlaps the one before it, so the last group on show is closed off whichever
+ * groups are hidden.
+ */
+.bair-discussion__group {
+  margin: 0;
+  border-top: 1px solid var(--bd-rule);
+  border-bottom: 1px solid var(--bd-rule);
+}
+
+.bair-discussion__group + .bair-discussion__group {
+  margin-top: -1px;
+}
+
+.bair-discussion__summary,
+.bair-discussion__replies-summary {
+  display: flex;
+  align-items: baseline;
+  list-style: none;
+  cursor: pointer;
+}
+
+.bair-discussion__summary::-webkit-details-marker,
+.bair-discussion__replies-summary::-webkit-details-marker {
+  display: none;
+}
+
+.bair-discussion__summary {
+  padding: 0.7em 0;
+}
+
+.bair-discussion__summary::after,
+.bair-discussion__replies-summary::after {
+  content: "";
+  flex: none;
+  align-self: center;
+  width: 0.42em;
+  height: 0.42em;
+  margin: -0.2em 0.25em 0 auto;
+  border-right: 1.5px solid var(--bd-muted);
+  border-bottom: 1.5px solid var(--bd-muted);
+  transform: rotate(45deg);
+}
+
+.bair-discussion__group[open] > .bair-discussion__summary::after,
+.bair-discussion__replies[open] > .bair-discussion__replies-summary::after {
+  margin-top: 0.2em;
+  transform: rotate(-135deg);
+}
+
+.bair-discussion__summary:focus-visible,
+.bair-discussion__replies-summary:focus-visible {
+  outline: 2px solid var(--bd-ink);
+  outline-offset: 2px;
+}
+
+.bair-discussion__label {
+  flex: none;
+  font-weight: 700;
+}
+
+.bair-discussion__count {
+  min-width: 0;
+  margin-left: 0.6em;
+  color: var(--bd-muted);
+}
+
+.bair-discussion__panel {
+  padding: 0 0 0.9em;
+}
+
+/* Posts and replies. */
+.bair-discussion__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bair-discussion__item {
+  margin: 0;
+  padding: 0.75em 0;
+}
+
+.bair-discussion__item + .bair-discussion__item {
+  border-top: 1px solid var(--bd-rule);
+}
+
+.bair-discussion__panel > .bair-discussion__list > .bair-discussion__item:first-child {
+  padding-top: 0.2em;
+}
+
+.bair-discussion__post {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 0.7em;
+}
+
+.bair-discussion__avatar {
+  position: relative;
+  width: 2em;
+  height: 2em;
+  margin-top: 0.15em;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #efefef;
+}
+
+.bair-discussion__avatar img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bair-discussion__initial {
+  display: block;
+  color: var(--bd-muted);
+  font-size: 0.85em;
+  line-height: 2.35;
+  text-align: center;
+}
+
+.bair-discussion__meta,
+.bair-discussion__text,
+.bair-discussion__foot {
+  margin: 0;
+}
+
+.bair-discussion__name,
+.bair-discussion__story {
+  font-weight: 700;
+}
+
+/* A Hacker News story: its title, then the same foot line as a post. */
+.bair-discussion__story {
+  margin: 0 0 0.1em;
+}
+
+.bair-discussion__handle,
+.bair-discussion__date,
+.bair-discussion__foot {
+  color: var(--bd-muted);
+  font-size: 0.85em;
+}
+
+.bair-discussion__text {
+  margin: 0.15em 0 0.25em;
+  white-space: pre-line;
+}
+
+.bair-discussion__foot > * + * {
+  margin-left: 0.9em;
+}
+
+/* "Show N replies" under a post, and the replies it opens. */
+.bair-discussion__replies {
+  margin: 0.4em 0 0 2.7em;
+}
+
+.bair-discussion__replies-summary {
+  display: inline-flex;
+  color: var(--bd-muted);
+  font-size: 0.85em;
+}
+
+.bair-discussion__replies-summary::after {
+  margin-left: 0.6em;
+}
+
+.bair-discussion__replies-panel,
+.bair-discussion__list--nested {
+  margin-top: 0.3em;
+  padding-left: 0.9em;
+  border-left: 1px solid var(--bd-rule);
+}
+
+.bair-discussion__list--nested {
+  margin-left: 2.7em;
+}
+
+.bair-discussion__list--replies .bair-discussion__item,
+.bair-discussion__list--nested .bair-discussion__item {
+  padding: 0.55em 0;
+  border-top: 0;
+}
+
+.bair-discussion__replies-panel .bair-discussion__note,
+.bair-discussion__more {
+  margin: 0.4em 0 0;
+}
+
+.bair-discussion__more--nested {
+  margin-left: 2.7em;
+}
+
+/* X: the official embed replaces the plain link once it has loaded. */
+.bair-discussion__tweets {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bair-discussion__tweet {
+  margin: 0 0 0.5em;
+  padding: 0;
+}
+
+.bair-discussion__tweet.is-embedded > a {
+  display: none;
+}
+
+.bair-discussion__embed {
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.bair-discussion__embed .twitter-tweet {
+  margin: 0 !important;
+  max-width: 100% !important;
+}
+
+/* "See quotes on X" and "See reposts on X" under the embedded post. */
+.bair-discussion__more--links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2em 1.4em;
+}
+
+/* LinkedIn: its own frame of one post, made when the group is opened. It cannot resize itself. */
+.bair-discussion__frame {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 36em;
+  height: 40em;
+  max-height: 85vh;
+  border: 1px solid var(--bd-rule);
+}
+
+@media screen and (max-width: 520px) {
+  .bair-discussion__replies,
+  .bair-discussion__list--nested,
+  .bair-discussion__more--nested {
+    margin-left: 1em;
+  }
+}
+
+/*
+ * Share icons above the comments (_includes/share_buttons.html, inside .generic-box).
+ * Only a fallback: single-class selectors, so a theme's own rules for the row win.
+ */
+.share-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.2em;
+  height: 2.2em;
+  vertical-align: middle;
+}
+
+/* A live count beside an icon ("3 posts"); js/discussion.js fills and shows it. */
+.share-links a.share-count {
+  width: auto;
+  white-space: nowrap;
+}
+
+.share-links a[hidden] {
+  display: none;
+}
+
+/* Phones: the label takes its own line, so the icons stay together on one row. */
+@media screen and (max-width: 420px) {
+  .share-links .share-label {
+    flex-basis: 100%;
+  }
+}
+
+/* Click-through: the author, the date and the story title are links that keep the look
+   of the text they replace and underline on hover; addresses in a post are plain links. */
+#main-content .bair-discussion a.bair-discussion__name,
+#main-content .bair-discussion a.bair-discussion__handle,
+#main-content .bair-discussion a.bair-discussion__date,
+#main-content .bair-discussion .bair-discussion__story > a {
+  text-decoration: none;
+  border-bottom: 0;
+  background: none;
+}
+#main-content .bair-discussion a.bair-discussion__name,
+#main-content .bair-discussion .bair-discussion__story > a { color: inherit; }
+#main-content .bair-discussion a.bair-discussion__handle,
+#main-content .bair-discussion a.bair-discussion__date { color: var(--bd-muted); }
+#main-content .bair-discussion a.bair-discussion__name:hover,
+#main-content .bair-discussion a.bair-discussion__handle:hover,
+#main-content .bair-discussion a.bair-discussion__date:hover,
+#main-content .bair-discussion .bair-discussion__story > a:hover { text-decoration: underline; }
+.bair-discussion__text a { overflow-wrap: anywhere; }

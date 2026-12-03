@@ -1,0 +1,161 @@
+{%- comment -%}
+  Comments: the last part of the standard footer under every post
+  (_includes/standard_footer.html).
+
+  The section is blank in the page. It fills itself from the places where the article
+  is being talked about, one row per place, and the "Comments" heading shows only once
+  a row is on show. A row is closed; a reader clicks it and it opens to the thread.
+    Bluesky      public posts that link to the article, found in the reader's browser,
+                 plus the posts named in _data/discussion.yml, with their replies
+    Hacker News  stories that link to the article, found in the reader's browser
+                 (off when hackernews_search is false in the settings file)
+    X            the announcement post from _data/discussion.yml, embedded when opened
+    LinkedIn     the post named as linkedin.embed, framed when opened
+  The Bluesky and Hacker News rows stay hidden until their lookup finds something. The
+  same lookups write the live counts beside the icons in the "Spread the word" row
+  (_includes/share_buttons.html), which is also where a reader starts a new post. X and
+  LinkedIn give a page no way to read replies or counts without a key, so those rows
+  exist only where an announcement post is listed, and nothing is asked of X or
+  LinkedIn before a reader opens the row.
+  Settings: _data/discussion_settings.yml. Script: js/discussion.js.
+{%- endcomment -%}
+{%- assign bd_set = site.data.discussion_settings -%}
+{%- assign bd_base = bd_set.public_base | default: "https://bair.berkeley.edu/blog" -%}
+{%- assign bd_base_end = bd_base | slice: -1 -%}
+{%- if bd_base_end == "/" -%}
+  {%- assign bd_base_size = bd_base | size | minus: 1 -%}
+  {%- assign bd_base = bd_base | slice: 0, bd_base_size -%}
+{%- endif -%}
+{%- assign bd_search = "true" -%}
+{%- if bd_set.bluesky_search == false -%}{%- assign bd_search = "false" -%}{%- endif -%}
+{%- assign bd_hn = true -%}
+{%- if bd_set.hackernews_search == false -%}{%- assign bd_hn = false -%}{%- endif -%}
+{%- comment -%} Liquid has no pattern match: a value is checked by removing every allowed character. {%- endcomment -%}
+{%- assign bd_digits = "0123456789" | split: "" -%}
+{%- assign bd_handle_chars = "abcdefghijklmnopqrstuvwxyz0123456789_" | split: "" -%}
+{%- assign bd_url = page.url | prepend: bd_base -%}
+{%- assign bd_stamp = site.time | date: "%Y%m%d%H%M" -%}
+{%- assign bd = site.data.discussion[page.slug] -%}
+{%- assign bd_hidden = bd.hidden | join: " " -%}
+{%- assign bd_hidden_padded = bd_hidden | prepend: " " | append: " " -%}
+
+{%- comment -%} Bluesky: the announcement first, then the other listed threads. {%- endcomment -%}
+{%- assign bd_bsky_post = bd.bluesky.post -%}
+{%- assign bd_bsky_listed = bd.bluesky.threads | join: " " | prepend: " " | prepend: bd_bsky_post | strip -%}
+
+{%- comment -%} X: IDs stay strings from the data file to the page (they do not fit in a number). {%- endcomment -%}
+{%- assign bd_x_post = bd.x.post -%}
+{%- assign bd_x_id = "" -%}
+{%- assign bd_x_by = "" -%}
+{%- assign bd_x_link = "" -%}
+{%- if bd_x_post -%}
+  {%- assign bd_x_id = bd_x_post | split: "/status/" | last | split: "?" | first | split: "/" | first | strip -%}
+  {%- assign bd_x_link = bd_x_id | url_encode | prepend: "https://x.com/i/web/status/" -%}
+  {%- if bd_x_post contains "/status/" -%}
+    {%- assign bd_x_by = bd_x_post | split: "/status/" | first | split: "/" | last | strip -%}
+    {%- assign bd_x_link = bd_x_post -%}
+  {%- endif -%}
+{%- endif -%}
+{%- comment -%}
+  The links to the post's quotes and reposts need an all-digit ID and a plain
+  handle ("i" and "web" are path words of X, not accounts).
+{%- endcomment -%}
+{%- if bd_x_by == "i" or bd_x_by == "web" -%}{%- assign bd_x_by = "" -%}{%- endif -%}
+{%- assign bd_x_status = "" -%}
+{%- if bd_x_id != "" -%}
+  {%- assign bd_rest = bd_x_id -%}
+  {%- for bd_c in bd_digits -%}{%- assign bd_rest = bd_rest | remove: bd_c -%}{%- endfor -%}
+  {%- if bd_rest == "" -%}
+    {%- assign bd_rest = bd_x_by | downcase -%}
+    {%- for bd_c in bd_handle_chars -%}{%- assign bd_rest = bd_rest | remove: bd_c -%}{%- endfor -%}
+    {%- if bd_x_by != "" and bd_rest == "" and bd_x_by.size <= 15 -%}
+      {%- assign bd_x_status = "https://x.com/" | append: bd_x_by | append: "/status/" | append: bd_x_id -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endif -%}
+{%- assign bd_x_replies = bd.x.replies | join: " " | split: " " -%}
+{%- assign bd_x_reply_count = 0 -%}
+{%- capture bd_x_reply_items -%}
+  {%- for bd_reply in bd_x_replies -%}
+    {%- assign bd_reply_id = bd_reply | split: "/status/" | last | split: "?" | first | split: "/" | first | strip -%}
+    {%- assign bd_needle = bd_reply_id | prepend: " " | append: " " -%}
+    {%- assign bd_needle_url = bd_reply_id | prepend: "/status/" | append: " " -%}
+    {%- unless bd_hidden_padded contains bd_needle or bd_hidden_padded contains bd_needle_url -%}
+      {%- assign bd_x_reply_count = bd_x_reply_count | plus: 1 %}
+      <li class="bair-discussion__tweet" data-tweet-id="{{ bd_reply_id | escape }}">
+        <a href="https://x.com/i/web/status/{{ bd_reply_id | url_encode }}" target="_blank" rel="noopener">View this reply on X</a>
+      </li>
+    {%- endunless -%}
+  {%- endfor -%}
+{%- endcapture -%}
+
+{%- comment -%}
+  LinkedIn: the post is framed only if `embed` is urn:li:share:<digits> (or
+  activity / ugcPost).
+{%- endcomment -%}
+{%- assign bd_li_urn = "" -%}
+{%- assign bd_li_parts = bd.linkedin.embed | strip | split: ":" -%}
+{%- if bd_li_parts.size == 4 and bd_li_parts[0] == "urn" and bd_li_parts[1] == "li" -%}
+  {%- if bd_li_parts[2] == "share" or bd_li_parts[2] == "activity" or bd_li_parts[2] == "ugcPost" -%}
+    {%- assign bd_rest = bd_li_parts[3] -%}
+    {%- for bd_c in bd_digits -%}{%- assign bd_rest = bd_rest | remove: bd_c -%}{%- endfor -%}
+    {%- if bd_rest == "" -%}
+      {%- assign bd_li_urn = bd_li_parts | join: ":" -%}
+      {%- assign bd_li_view = bd_li_urn | prepend: "https://www.linkedin.com/feed/update/" | append: "/" -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endif -%}
+
+<link rel="stylesheet" href="{{ "/css/discussion.css" | prepend: site.baseurl }}?{{ bd_stamp }}" type="text/css">
+<section class="bair-discussion" id="comments" aria-labelledby="comments-title"
+  data-bd-url="{{ bd_url | escape }}" data-bd-search="{{ bd_search }}"
+  data-bd-listed="{{ bd_bsky_listed | escape }}" data-bd-hidden="{{ bd_hidden | escape }}">
+  <h2 class="bair-discussion__title" id="comments-title">Comments</h2>
+
+  {%- if bd_search == "true" or bd_bsky_listed != "" %}
+  <details class="bair-discussion__group" data-bd-group="bluesky" hidden>
+    <summary class="bair-discussion__summary"><span class="bair-discussion__label">Bluesky</span><span class="bair-discussion__count" data-bd-count></span></summary>
+    <div class="bair-discussion__panel" data-bd-panel></div>
+  </details>
+  {%- endif %}
+
+  {%- if bd_hn %}
+  <details class="bair-discussion__group" data-bd-group="hn" hidden>
+    <summary class="bair-discussion__summary"><span class="bair-discussion__label">Hacker News</span><span class="bair-discussion__count" data-bd-count></span></summary>
+    <div class="bair-discussion__panel" data-bd-panel></div>
+  </details>
+  {%- endif %}
+
+  {%- if bd_x_id != "" %}
+  <details class="bair-discussion__group" data-bd-group="x">
+    <summary class="bair-discussion__summary"><span class="bair-discussion__label">X</span><span class="bair-discussion__count">{% if bd_x_by != "" %}post by @{{ bd_x_by | escape }}{% else %}announcement post{% endif %}{% if bd_x_reply_count == 1 %}, 1 reply{% elsif bd_x_reply_count > 1 %}, {{ bd_x_reply_count }} replies{% endif %}</span></summary>
+    <div class="bair-discussion__panel">
+      <ol class="bair-discussion__tweets">
+        <li class="bair-discussion__tweet" data-tweet-id="{{ bd_x_id | escape }}">
+          <a href="{{ bd_x_link | escape }}" target="_blank" rel="noopener">View the post on X</a>
+        </li>
+        {{- bd_x_reply_items }}
+      </ol>
+      <p class="bair-discussion__note" data-bd-note role="status" hidden></p>
+      {%- if bd_x_status != "" %}
+      <p class="bair-discussion__more bair-discussion__more--links">
+        <a href="{{ bd_x_status | escape }}/quotes" target="_blank" rel="noopener">See quotes on X</a>
+        <a href="{{ bd_x_status | escape }}/retweets" target="_blank" rel="noopener">See reposts on X</a>
+      </p>
+      {%- endif %}
+    </div>
+  </details>
+  {%- endif %}
+
+  {%- if bd_li_urn != "" %}
+  <details class="bair-discussion__group" data-bd-group="linkedin" data-bd-linkedin-urn="{{ bd_li_urn | escape }}">
+    <summary class="bair-discussion__summary"><span class="bair-discussion__label">LinkedIn</span><span class="bair-discussion__count">announcement post</span></summary>
+    <div class="bair-discussion__panel">
+      <div class="bair-discussion__frame-holder" data-bd-frame></div>
+      <p class="bair-discussion__more"><a href="{{ bd_li_view | escape }}" target="_blank" rel="noopener">View the post on LinkedIn</a></p>
+    </div>
+  </details>
+  {%- endif %}
+
+</section>
+<script src="{{ "/js/discussion.js" | prepend: site.baseurl }}?{{ bd_stamp }}" defer></script>

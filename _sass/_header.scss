@@ -1,39 +1,582 @@
-.site-header {
-  padding-top: $space-1;
-  padding-bottom: 0;
+// Site header: the main-site navbar, then the blog's own sub-header.
+//
+// .navbar is ported from the navbar of the main BAIR website (bair-website,
+// src/styles/global.css) so the blog header matches https://bair.berkeley.edu.
+// The main site's root font size is 16px while the blog's grows to 20px, so
+// every length here is in px (the main site's rem values at 16px) to keep the
+// two headers the same size. Everything is scoped under .navbar (and
+// .blog-subnav) so the blog's own link, list and paragraph styles don't leak
+// in.
+
+$navbar-font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+$navbar-link-color: #003162;
+$navbar-mobile-max: 768px;
+
+.skip-link {
+  position: absolute;
+  left: 8px;
+  top: -60px;
+  z-index: 1000;
+  background: #002676;
+  color: #fff;
+  padding: 9.6px 16px;
+  border-radius: 4px;
+  font-family: $navbar-font-family;
+  font-size: 16px;
+  line-height: 1;
+  text-decoration: underline;
+  transition: top 0.15s ease;
 }
 
-.site-header a {
-  color: #333;
-  font-size: $h3;
+.skip-link:focus,
+.skip-link:focus-visible {
+  top: 8px;
+  color: #fff;
+}
+
+.navbar {
+  position: relative;
+  z-index: 100;
+  width: 100%;
+  // The main site's bar is 85% white over its #f0f0f0 page, which renders #fdfdfd.
+  // The blog's page is white, so the same colour is set directly.
+  background: #fdfdfd;
+  border-bottom: 1px solid #e5e5e5;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  -webkit-backdrop-filter: blur(8px);
+          backdrop-filter: blur(8px);
+  font-family: $navbar-font-family;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1;
+  text-align: left;
+}
+
+.navbar,
+.navbar *,
+.navbar *:before,
+.navbar *:after {
+  box-sizing: border-box;
+}
+
+.navbar a:focus-visible,
+.navbar button:focus-visible,
+.skip-link:focus-visible {
+  outline: 3px solid #005fcc;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.navbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 32px;
+}
+
+.navbar__logo {
+  display: block;
+}
+
+.navbar__logo img {
+  display: block;
+  height: 100px;
+  width: auto;
+  max-width: none;
+}
+
+.navbar ul {
+  font-size: 16px;
+  text-align: left;
+}
+
+.navbar li {
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+}
+
+.navbar__menu {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 19.2px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar__menu > li {
+  position: relative;
+}
+
+.navbar .navbar__link {
+  display: block;
+  padding: 6.4px 0;
+  border: 0;
+  color: $navbar-link-color;
+  font-size: 16.8px;
+  font-weight: 400;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.navbar .navbar__link:hover,
+.navbar .navbar__link.active {
+  color: black;
+  text-decoration: underline;
+}
+
+.navbar__auth-slot {
+  display: flex;
+  align-items: center;
+  gap: 19.2px;
+}
+
+.navbar__divider {
+  margin: 0 16px;
+  color: #6c757d;
   font-weight: 300;
+  -webkit-user-select: none;
+          user-select: none;
 }
 
-.site-header .site-title {
-  font-size: $h2;
+.navbar .navbar__link--login {
+  color: #0066cc;
+  font-weight: 500;
 }
 
-.site-nav {
-  margin-top: $space-2;
+.navbar .navbar__link--login:hover {
+  color: #0052a3;
+  text-decoration: underline;
 }
 
-.site-header nav a {
-  color: #666;
+.navbar__dropdown {
+  position: relative;
 }
 
-.site-header nav a:hover,
-.site-header nav a:focus,
-.site-header nav a:active {
-  color: #444;
+.navbar__submenu {
+  position: absolute;
+  z-index: 10;
+  top: 100%;
+  left: 0;
+  min-width: 200px;
+  margin: 0 0 21px 21px;
+  padding: 8px 0;
+  list-style: none;
+  background: white;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: all 0.3s;
+}
+
+.navbar__dropdown:hover .navbar__submenu,
+.navbar__dropdown:focus-within .navbar__submenu {
   opacity: 1;
-  border-bottom: 2px solid #444;
+  visibility: visible;
+  transform: translateY(0);
 }
 
-.site-nav a + a {
-  margin-left: 1em;
+.navbar__submenu--end {
+  left: auto;
+  right: 0;
 }
 
-.site-header a:hover,
+.navbar .navbar__submenu a {
+  display: block;
+  padding: 12px 24px;
+  border: 0;
+  color: $navbar-link-color;
+  font-size: 14.4px;
+  font-weight: 400;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.navbar .navbar__submenu a:hover {
+  background: #f5f5f5;
+  color: #003262;
+}
+
+.navbar__submenu a.external-link:after {
+  content: '↗';
+  margin-left: 5.76px;
+  font-size: 10.8px;
+  opacity: 0.6;
+}
+
+.navbar__mobile-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  margin: 0;
+  padding: 8px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.navbar__mobile-toggle span {
+  display: block;
+  width: 25px;
+  height: 2px;
+  background: #3a3a3a;
+  transition: all 0.3s;
+}
+
+.navbar__mobile-toggle--open span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.navbar__mobile-toggle--open span:nth-child(2) {
+  opacity: 0;
+}
+
+.navbar__mobile-toggle--open span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+@media (max-width: $navbar-mobile-max) {
+  .navbar__menu {
+    display: none;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 8px 0;
+    background: rgba(255, 255, 255, 0.98);
+    -webkit-backdrop-filter: blur(8px);
+            backdrop-filter: blur(8px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+
+  .navbar__menu--open {
+    display: flex;
+  }
+
+  // .navbar itself already has backdrop-filter; a nested backdrop-filter on
+  // .navbar__menu doesn't get its own blur pass while that ancestor's is
+  // active, so disable the ancestor's while the menu is open.
+  .navbar:has(.navbar__menu--open) {
+    -webkit-backdrop-filter: none;
+            backdrop-filter: none;
+  }
+
+  .navbar__menu > li {
+    width: 100%;
+  }
+
+  .navbar .navbar__link {
+    padding: 12px 24px;
+  }
+
+  .navbar__auth-slot {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .navbar__divider {
+    display: none;
+  }
+
+  .navbar__mobile-toggle {
+    display: flex;
+  }
+
+  // Dropdown submenus rely on :hover on desktop, which touch devices can't
+  // trigger reliably; expand them in place via the --open class instead.
+  .navbar__submenu {
+    position: static;
+    opacity: 1;
+    visibility: hidden;
+    transform: none;
+    box-shadow: none;
+    border-radius: 0;
+    margin: 0;
+    padding: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+
+  .navbar__dropdown--open .navbar__submenu {
+    visibility: visible;
+    max-height: 400px;
+  }
+
+  // Keep folded submenus hidden even when focus or the pointer is inside the
+  // dropdown, so Tab skips their links instead of stopping on invisible ones.
+  // Must stay after the desktop :hover / :focus-within rules (same specificity).
+  .navbar__dropdown:not(.navbar__dropdown--open) .navbar__submenu {
+    visibility: hidden;
+  }
+
+  .navbar .navbar__submenu a {
+    padding-left: 40px;
+  }
+}
+
+// Blog sub-header: a slim row of tabs for the blog's own pages, directly under
+// the navbar and on the same 1200px / 32px grid so it lines up with the logo
+// and the menu. It stacks below .navbar (z-index 100), so the navbar's
+// dropdowns and its phone menu panel open over it.
+
+$subnav-height: 46px;
+$subnav-rule: #e5e5e5;
+$subnav-indicator: #003262;
+$subnav-home-hover: #004a8f;
+$subnav-home-active: #00264d;
+
+.blog-subnav {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  background: #fff;
+  // The rule is an inset shadow rather than a border so the current tab's
+  // indicator can sit on top of it.
+  box-shadow: inset 0 -1px 0 $subnav-rule;
+  font-family: $navbar-font-family;
+  font-size: 14.4px;
+  font-weight: 400;
+  line-height: 1;
+  text-align: left;
+}
+
+.blog-subnav,
+.blog-subnav *,
+.blog-subnav *:before,
+.blog-subnav *:after {
+  box-sizing: border-box;
+}
+
+.blog-subnav__inner {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1200px;
+  height: $subnav-height;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+// "Blog Home": a filled Berkeley-blue button at the left end of the row, on the
+// logo's left edge. No icon. It leads to the blog's front page from every page.
+.blog-subnav .blog-subnav__home {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  align-self: center;
+  height: 30px;
+  padding: 0 14px;
+  border: 0;
+  // 4px corners, as on the main site's buttons.
+  border-radius: 4px;
+  background: $subnav-indicator;
+  color: #fff;
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.2s;
+}
+
+// The button is 30px tall. This stretches its tap area to the row's full height.
+.blog-subnav .blog-subnav__home:before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  right: 0;
+  bottom: -8px;
+  left: 0;
+}
+
+.blog-subnav .blog-subnav__home:hover,
+.blog-subnav .blog-subnav__home:focus {
+  background: $subnav-home-hover;
+  color: #fff;
+}
+
+.blog-subnav .blog-subnav__home:active {
+  background: $subnav-home-active;
+}
+
+// Keeps the button's own corners under the focus ring.
+.blog-subnav .blog-subnav__home:focus-visible {
+  border-radius: 4px;
+}
+
+.blog-subnav__tabs {
+  display: flex;
+  align-items: stretch;
+  gap: 24px;
+  // Pulls the row out by the last tab's side padding, so its text ends on the
+  // same line as the navbar menu above.
+  margin: 0 -4px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14.4px;
+}
+
+.blog-subnav__tabs li {
+  display: flex;
+  flex: none;
+  margin: 0;
+  padding: 0;
+  font-size: 14.4px;
+}
+
+.blog-subnav .blog-subnav__tab {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+  border: 0;
+  color: $navbar-link-color;
+  font-size: 14.4px;
+  font-weight: 400;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s;
+}
+
+// Reserves the width of the semibold label, so a tab doesn't change size (and
+// nudge its neighbours) when it becomes the current one.
+.blog-subnav .blog-subnav__tab:before {
+  content: attr(data-label);
+  display: block;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+// The 2px indicator, drawn over the sub-header's bottom rule.
+.blog-subnav .blog-subnav__tab:after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  background: $subnav-indicator;
+  opacity: 0;
+  transition: opacity 0.2s, background-color 0.2s;
+}
+
+.blog-subnav .blog-subnav__tab:hover,
+.blog-subnav .blog-subnav__tab:focus {
+  color: black;
+}
+
+.blog-subnav .blog-subnav__tab:hover:after {
+  background: #b4bfca;
+  opacity: 1;
+}
+
+.blog-subnav .blog-subnav__tab.is-active {
+  color: black;
+  font-weight: 600;
+}
+
+.blog-subnav .blog-subnav__tab.is-active:after {
+  background: $subnav-indicator;
+  opacity: 1;
+}
+
+.blog-subnav a:focus-visible {
+  outline: 3px solid #005fcc;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+// Inside the row the ring is inset, so the scrolling row on phones can't clip it.
+.blog-subnav .blog-subnav__tab:focus-visible {
+  outline-offset: -4px;
+}
+
+@media (max-width: $navbar-mobile-max) {
+  // One compact row of tabs: spread across the width when they fit, scrolling
+  // sideways (no wrapping, no scrollbar) when they don't.
+  .blog-subnav__inner {
+    height: 44px;
+    padding: 0;
+  }
+
+  // The "Blog Home" button keeps its place at the left edge; the tabs share the
+  // rest of the row.
+  .blog-subnav .blog-subnav__home {
+    margin-left: 16px;
+    padding: 0 12px;
+  }
+
+  .blog-subnav__tabs {
+    flex: 1 1 auto;
+    justify-content: space-between;
+    gap: 6px;
+    min-width: 0;
+    margin: 0;
+    padding: 0 12px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .blog-subnav__tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .blog-subnav .blog-subnav__tab {
+    font-size: 14px;
+  }
+}
+
+// Narrow phones: a tighter button and slightly smaller labels, so "Blog Home"
+// and the four tabs sit on one row without scrolling.
+@media (max-width: 400px) {
+  .blog-subnav .blog-subnav__home {
+    padding: 0 10px;
+    font-size: 13px;
+    letter-spacing: 0;
+  }
+
+  .blog-subnav__tabs {
+    gap: 2px;
+    padding: 0 12px 0 8px;
+  }
+
+  .blog-subnav .blog-subnav__tab {
+    font-size: 13px;
+  }
+}
+
+// In-page anchors, such as the "Editors" tab's editorial board heading, land
+// with a little air above them.
+.post-content [id] {
+  scroll-margin-top: 24px;
+}
+
+// Post list and page titles (unchanged from the previous header partial).
+
 .posts .post a:hover .post-meta,
 .posts .post a:hover .post-title,
 .posts .post a:hover .post-summary {
@@ -41,13 +584,5 @@
 }
 
 .post-header {
-  text-align: center;
-}
-
-.site-header {
-  text-align: center;
-}
-
-.site-header .site-nav {
   text-align: center;
 }

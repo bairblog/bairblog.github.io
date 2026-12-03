@@ -1,0 +1,2831 @@
+# Generated 2026-12-02 by build_yaml.py from the official NeurIPS 2026 program on neurips.cc, retrieved 2026-12-02:
+#   https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json  (papers, authors, affiliations, sessions, times, rooms, poster positions)
+#   https://neurips.cc/virtual/2026/loc/<site>/events/tutorial and .../events/workshop  (tutorials and workshops; names only, no affiliations)
+#   https://neurips.cc/Conferences/2026, https://neurips.cc/Conferences/2026/Dates, https://neurips.cc/Conferences/2026/Committees  (dates, sites, committees)
+#   https://neurips.cc/virtual/2026/loc/<site>/index.html  (venues)
+#   https://bair.berkeley.edu/people/faculty  (BAIR faculty names, used to recognise tutorial and workshop organizers)
+# Paper inclusion: at least one author whose affiliation in the program data is UC Berkeley (joint affiliations qualify).
+# Used by _posts/2026-12-04-bair-at-neurips-2026.md. Papers are stored once and referenced by id.
+meta:
+- December 6–13, 2026
+- Sydney · Atlanta · Paris
+- Times are local to each site
+nav_note: Main conference Dec 8–10 in Sydney and Dec 9–11 in Atlanta and Paris · Workshops Dec 11–13
+stats:
+- num: '224'
+  label: Papers
+  sub: 168 main track · 51 evaluations & datasets · 5 position
+- num: '17'
+  label: Orals & spotlights
+  sub: 5 orals · 12 spotlights
+- num: '3'
+  label: Conference sites
+  sub: Sydney 141 · Atlanta 63 · Paris 20
+- num: '6'
+  label: Days of research
+  sub: December 7–12
+updated: Program data retrieved December 2, 2026
+notes:
+- 'NeurIPS 2026 is held at three sites. Each paper is listed at the site where the program schedules its poster, and dates and times are local to that site: Sydney AEDT (UTC+11), Paris CET (UTC+1), Atlanta EST (UTC−5).'
+- Oral papers appear in both their oral session and their poster session. Spotlight papers are marked within their poster sessions.
+- <strong>Paper inclusion:</strong> At least one author is affiliated with UC Berkeley; joint affiliations qualify. Affiliations are those listed in the official NeurIPS program. Tutorials and workshops organized by BAIR faculty are also included.
+- <strong>Organizing committee:</strong> Nika Haghtalab (UC Berkeley) is a NeurIPS 2026 Program Chair and Kathryne Metcalf (UC Berkeley) is a Position Paper Track Assistant Chair, per the <a href="https://neurips.cc/Conferences/2026/Committees" target="_blank" rel="noopener noreferrer">NeurIPS 2026 committees page</a>.
+days:
+- id: dec-7
+  date: '7'
+  eyebrow: Tutorial day in Sydney
+  name: Monday
+  count: 1 tutorial
+  sessions:
+  - kind: tutorial
+    site: sydney
+    site_name: Sydney
+    time: 2:00–5:00 PM
+    time_note: AEDT
+    id: sydney-tutorial-137741
+    tag: Tutorial
+    short: Tutorial
+    title: Principles of Deep Representation Learning via Low-Dimensional Models
+    venue: Parkside 1 · ICC Sydney
+    items:
+    - speaker: Yi Ma
+      blurb: Tutorial presenter, with Qing Qu and Peng Wang.
+      source:
+        text: Tutorial page on neurips.cc
+        url: https://neurips.cc/virtual/2026/137741
+- id: dec-8
+  date: '8'
+  eyebrow: Main conference in Sydney
+  name: Tuesday
+  count: 50 papers
+  sessions:
+  - kind: poster
+    site: sydney
+    site_name: Sydney
+    time: 10:00 AM–1:00 PM
+    time_note: AEDT
+    id: sydney-poster-session-1
+    tag: Posters
+    short: Poster Session 1
+    title: Poster Session 1
+    venue: Hall 1 - 4 · ICC Sydney
+    items:
+    - paper: p154727
+      board: '#S407'
+    - paper: p139670
+      board: '#S415'
+    - paper: p140031
+      board: '#S416'
+    - paper: p140097
+      board: '#S417'
+    - paper: p148466
+      board: '#S507'
+    - paper: p139080
+      board: '#S603'
+    - paper: p139455
+      board: '#S605'
+    - paper: p153126
+      board: '#S702'
+    - paper: p154371
+      board: '#S712'
+    - paper: p154050
+      board: '#S713'
+    - paper: p152536
+      board: '#S1001'
+    - paper: p155289
+      board: '#S1010'
+    - paper: p149489
+      board: '#S1320'
+    - paper: p149167
+      board: '#S1420'
+    - paper: p149789
+      board: '#S1712'
+    - paper: p151598
+      board: '#S1719'
+    - paper: p138971
+      board: '#S1919'
+    - paper: p139485
+      board: '#S2307'
+    - paper: p139690
+      board: '#S2507'
+    - paper: p155143
+      board: '#S2903'
+    - paper: p153196
+      board: '#S2911'
+    - paper: p139386
+      board: '#S3803'
+    - paper: p154275
+      board: '#S4008'
+    - paper: p154021
+      board: '#S4114'
+    - paper: p150118
+      board: '#S4220'
+    - paper: p155378
+      board: '#S4303'
+    - paper: p155886
+      board: '#S4608'
+    - paper: p154877
+      board: '#S4703'
+    - paper: p154600
+      board: '#S4707'
+    - paper: p154137
+      board: '#S4710'
+    count: 30 papers
+  - kind: poster
+    site: sydney
+    site_name: Sydney
+    time: 5:00–8:00 PM
+    time_note: AEDT
+    id: sydney-poster-session-2
+    tag: Posters
+    short: Poster Session 2
+    title: Poster Session 2
+    venue: Hall 1 - 4 · ICC Sydney
+    items:
+    - paper: p149300
+      board: '#S210'
+    - paper: p151592
+      board: '#S506'
+    - paper: p139423
+      board: '#S816'
+    - paper: p149096
+      board: '#S1000'
+    - paper: p151843
+      board: '#S1419'
+    - paper: p140123
+      board: '#S1908'
+    - paper: p139560
+      board: '#S1909'
+    - paper: p151457
+      board: '#S2103'
+    - paper: p148995
+      board: '#S2120'
+    - paper: p139299
+      board: '#S2804'
+    - paper: p150132
+      board: '#S3209'
+    - paper: p153355
+      board: '#S3319'
+    - paper: p152177
+      board: '#S3414'
+    - paper: p154565
+      board: '#S3703'
+    - paper: p150125
+      board: '#S3910'
+    - paper: p156010
+      board: '#S4300'
+    - paper: p149913
+      board: '#S4415'
+    - paper: p151936
+      board: '#S4520'
+    - paper: p151720
+      board: '#S4615'
+    - paper: p139157
+      board: '#S4924'
+    count: 20 papers
+- id: dec-9
+  date: '9'
+  eyebrow: Main conference in Sydney, Paris and Atlanta
+  name: Wednesday
+  count: 67 papers
+  sessions:
+  - kind: poster
+    site: sydney
+    site_name: Sydney
+    time: 10:00 AM–1:00 PM
+    time_note: AEDT
+    id: sydney-poster-session-3
+    tag: Posters
+    short: Poster Session 3
+    title: Poster Session 3
+    venue: Hall 1 - 4 · ICC Sydney
+    items:
+    - paper: p154225
+      board: '#S412'
+    - paper: p138914
+      board: '#S413'
+    - paper: p139094
+      board: '#S416'
+    - paper: p139050
+      board: '#S515'
+    - paper: p150271
+      board: '#S605'
+    - paper: p150302
+      board: '#S606'
+    - paper: p151090
+      board: '#S608'
+    - paper: p152258
+      board: '#S817'
+    - paper: p148404
+      board: '#S1102'
+    - paper: p151107
+      board: '#S1106'
+    - paper: p150216
+      board: '#S1600'
+    - paper: p151391
+      board: '#S2504'
+    - paper: p151465
+      board: '#S2720'
+    - paper: p154687
+      board: '#S2809'
+    - paper: p152027
+      board: '#S3102'
+    - paper: p151846
+      board: '#S3103'
+    - paper: p148529
+      board: '#S3214'
+    - paper: p152878
+      board: '#S4203'
+    - paper: p149356
+      board: '#S4216'
+    - paper: p154849
+      board: '#S4503'
+    - paper: p154455
+      board: '#S4522'
+    count: 21 papers
+  - kind: poster
+    site: sydney
+    site_name: Sydney
+    time: 5:00–8:00 PM
+    time_note: AEDT
+    id: sydney-poster-session-4
+    tag: Posters
+    short: Poster Session 4
+    title: Poster Session 4
+    venue: Hall 1 - 4 · ICC Sydney
+    items:
+    - paper: p139856
+      board: '#S320'
+    - paper: p138963
+      board: '#S412'
+    - paper: p151226
+      board: '#S508'
+    - paper: p154430
+      board: '#S804'
+    - paper: p154987
+      board: '#S908'
+    - paper: p149663
+      board: '#S1019'
+    - paper: p139393
+      board: '#S2107'
+    - paper: p153546
+      board: '#S2220'
+    - paper: p149768
+      board: '#S2404'
+    - paper: p149939
+      board: '#S2406'
+    - paper: p150012
+      board: '#S3215'
+    - paper: p153340
+      board: '#S3619'
+    - paper: p154656
+      board: '#S3907'
+    - paper: p155889
+      board: '#S4012'
+    - paper: p156136
+      board: '#S4014'
+    - paper: p155548
+      board: '#S4110'
+    - paper: p155107
+      board: '#S4216'
+    - paper: p138924
+      board: '#S4901'
+    count: 18 papers
+  - kind: poster
+    site: paris
+    site_name: Paris
+    time: 11:00 AM–1:00 PM
+    time_note: CET
+    id: paris-poster-session-1
+    tag: Posters
+    short: Poster Session 1
+    title: Poster Session 1
+    venue: Palais des congrès Poster Hall
+    items:
+    - paper: p139753
+      board: '#P256'
+    - paper: p139677
+      board: '#P287'
+    count: 2 papers
+  - kind: poster
+    site: paris
+    site_name: Paris
+    time: 3:00–5:00 PM
+    time_note: CET
+    id: paris-poster-session-2
+    tag: Posters
+    short: Poster Session 2
+    title: Poster Session 2
+    venue: Palais des congrès Poster Hall
+    items:
+    - paper: p155877
+      board: '#P170'
+    - paper: p152869
+      board: '#P225'
+    - paper: p151310
+      board: '#P256'
+    - paper: p148758
+      board: '#P263'
+      also:
+      - 'Oral presentation: Oral Session 3 · Fri Dec 11, 10:15–10:30 AM CET · Grand Amphithéâtre'
+    - paper: p150280
+      board: '#P314'
+    count: 5 papers
+  - kind: poster
+    site: atlanta
+    site_name: Atlanta
+    time: 10:00 AM–1:00 PM
+    time_note: EST
+    id: atlanta-poster-session-1
+    tag: Posters
+    short: Poster Session 1
+    title: Poster Session 1
+    venue: Hall C1 · Georgia World Congress Center
+    items:
+    - paper: p139475
+      board: '#A300'
+    - paper: p140121
+      board: '#A323'
+    - paper: p155595
+      board: '#A409'
+    - paper: p153280
+      board: '#A520'
+    - paper: p148429
+      board: '#A618'
+    - paper: p148933
+      board: '#A907'
+    - paper: p149897
+      board: '#A1106'
+    - paper: p139071
+      board: '#A1203'
+    - paper: p139262
+      board: '#A1204'
+    count: 9 papers
+  - kind: oral
+    site: atlanta
+    site_name: Atlanta
+    time: 3:30–4:30 PM
+    time_note: EST
+    id: atlanta-orals-1b
+    tag: Oral
+    short: Orals 1B
+    title: 'Orals 1B · Theory: Online Algorithms, Dynamics & Complexity'
+    venue: C111-112 · Georgia World Congress Center
+    items:
+    - paper: p152757
+      board: 3:30–3:45 PM EST
+      also:
+      - 'Also at Poster Session 4 · Thu Dec 10, 4:30–7:30 PM EST · #A520'
+      url: https://neurips.cc/virtual/2026/oral/152758
+    count: 1 paper
+  - kind: poster
+    site: atlanta
+    site_name: Atlanta
+    time: 4:30–7:30 PM
+    time_note: EST
+    id: atlanta-poster-session-2
+    tag: Posters
+    short: Poster Session 2
+    title: Poster Session 2
+    venue: Hall C1 · Georgia World Congress Center
+    items:
+    - paper: p153721
+      board: '#A202'
+    - paper: p151737
+      board: '#A223'
+    - paper: p150949
+      board: '#A306'
+    - paper: p155794
+      board: '#A311'
+    - paper: p148959
+      board: '#A420'
+    - paper: p152039
+      board: '#A425'
+    - paper: p139017
+      board: '#A1111'
+    - paper: p150382
+      board: '#A1215'
+    - paper: p152469
+      board: '#A1219'
+    - paper: p151963
+      board: '#A1308'
+    - paper: p139626
+      board: '#A1317'
+      also:
+      - 'Oral presentation: Orals 3B · Fri Dec 11, 3:30–3:45 PM EST · C111-112'
+    count: 11 papers
+- id: dec-10
+  date: '10'
+  eyebrow: Main conference in Sydney, Paris and Atlanta
+  name: Thursday
+  count: 85 papers
+  sessions:
+  - kind: poster
+    site: sydney
+    site_name: Sydney
+    time: 10:00 AM–1:00 PM
+    time_note: AEDT
+    id: sydney-poster-session-5
+    tag: Posters
+    short: Poster Session 5
+    title: Poster Session 5
+    venue: Hall 1 - 4 · ICC Sydney
+    items:
+    - paper: p155558
+      board: '#S210'
+      also:
+      - 'Oral presentation: Orals 3F · Thu Dec 10, 4:30–4:45 PM AEDT · Grand Ballroom B1'
+    - paper: p139163
+      board: '#S319'
+    - paper: p154324
+      board: '#S403'
+    - paper: p148601
+      board: '#S818'
+    - paper: p149001
+      board: '#S820'
+    - paper: p148914
+      board: '#S920'
+    - paper: p139270
+      board: '#S1416'
+    - paper: p150162
+      board: '#S1418'
+    - paper: p139226
+      board: '#S2111'
+    - paper: p149925
+      board: '#S2212'
+    - paper: p152770
+      board: '#S2302'
+    - paper: p155778
+      board: '#S2920'
+    - paper: p155192
+      board: '#S3301'
+    - paper: p153071
+      board: '#S3507'
+    - paper: p152788
+      board: '#S3510'
+    - paper: p150560
+      board: '#S3616'
+    - paper: p139809
+      board: '#S3704'
+    - paper: p139546
+      board: '#S3706'
+    - paper: p138932
+      board: '#S3717'
+    - paper: p154615
+      board: '#S4107'
+    - paper: p154807
+      board: '#S4519'
+    - paper: p152196
+      board: '#S4614'
+    - paper: p148597
+      board: '#S4711'
+    - paper: p148436
+      board: '#S4713'
+    - paper: p148414
+      board: '#S4714'
+    count: 25 papers
+  - kind: oral
+    site: sydney
+    site_name: Sydney
+    time: 3:30–4:45 PM
+    time_note: AEDT
+    id: sydney-orals-3f
+    tag: Oral
+    short: Orals 3F
+    title: Orals 3F · Graphs, Sketching & Scalable Algorithms
+    venue: Grand Ballroom B1 · ICC Sydney
+    items:
+    - paper: p155558
+      board: 4:30–4:45 PM AEDT
+      also:
+      - 'Also at Poster Session 5 · Thu Dec 10, 10:00 AM–1:00 PM AEDT · #S210'
+      url: https://neurips.cc/virtual/2026/oral/155559
+    count: 1 paper
+  - kind: oral
+    site: sydney
+    site_name: Sydney
+    time: 3:30–4:45 PM
+    time_note: AEDT
+    id: sydney-orals-3a
+    tag: Oral
+    short: Orals 3A
+    title: Orals 3A · LLM Agents & Program Synthesis
+    venue: TikTok Entertainment Center · ICC Sydney
+    items:
+    - paper: p150230
+      board: 4:00–4:15 PM AEDT
+      also:
+      - 'Also at Poster Session 6 · Thu Dec 10, 5:00–8:00 PM AEDT · #S2317'
+      url: https://neurips.cc/virtual/2026/oral/150231
+    count: 1 paper
+  - kind: poster
+    site: sydney
+    site_name: Sydney
+    time: 5:00–8:00 PM
+    time_note: AEDT
+    id: sydney-poster-session-6
+    tag: Posters
+    short: Poster Session 6
+    title: Poster Session 6
+    venue: Hall 1 - 4 · ICC Sydney
+    items:
+    - paper: p152749
+      board: '#S306'
+    - paper: p139501
+      board: '#S309'
+    - paper: p155991
+      board: '#S507'
+    - paper: p155496
+      board: '#S509'
+    - paper: p152308
+      board: '#S515'
+    - paper: p139337
+      board: '#S718'
+    - paper: p153869
+      board: '#S720'
+    - paper: p148371
+      board: '#S817'
+    - paper: p155701
+      board: '#S912'
+    - paper: p155359
+      board: '#S914'
+    - paper: p153667
+      board: '#S1305'
+    - paper: p138981
+      board: '#S2106'
+    - paper: p139003
+      board: '#S2205'
+    - paper: p152163
+      board: '#S2216'
+    - paper: p150230
+      board: '#S2317'
+      also:
+      - 'Oral presentation: Orals 3A · Thu Dec 10, 4:00–4:15 PM AEDT · TikTok Entertainment Center'
+    - paper: p153281
+      board: '#S2402'
+    - paper: p139601
+      board: '#S2420'
+    - paper: p150300
+      board: '#S3019'
+    - paper: p155015
+      board: '#S3507'
+    - paper: p150665
+      board: '#S3517'
+    - paper: p149892
+      board: '#S3602'
+    - paper: p150483
+      board: '#S3603'
+    - paper: p153028
+      board: '#S3610'
+    - paper: p154663
+      board: '#S3801'
+    - paper: p152967
+      board: '#S4125'
+    - paper: p150763
+      board: '#S4204'
+    - paper: p148864
+      board: '#S4313'
+    count: 27 papers
+  - kind: poster
+    site: paris
+    site_name: Paris
+    time: 11:00 AM–1:00 PM
+    time_note: CET
+    id: paris-poster-session-3
+    tag: Posters
+    short: Poster Session 3
+    title: Poster Session 3
+    venue: Palais des congrès Poster Hall
+    items:
+    - paper: p154922
+      board: '#P126'
+    - paper: p152680
+      board: '#P180'
+    - paper: p139709
+      board: '#P222'
+    count: 3 papers
+  - kind: poster
+    site: paris
+    site_name: Paris
+    time: 3:00–5:00 PM
+    time_note: CET
+    id: paris-poster-session-4
+    tag: Posters
+    short: Poster Session 4
+    title: Poster Session 4
+    venue: Palais des congrès Poster Hall
+    items:
+    - paper: p151904
+      board: '#P124'
+    - paper: p154672
+      board: '#P160'
+    - paper: p139791
+      board: '#P169'
+    - paper: p148882
+      board: '#P193'
+    - paper: p151041
+      board: '#P212'
+    - paper: p155567
+      board: '#P300'
+    count: 6 papers
+  - kind: poster
+    site: atlanta
+    site_name: Atlanta
+    time: 10:00 AM–1:00 PM
+    time_note: EST
+    id: atlanta-poster-session-3
+    tag: Posters
+    short: Poster Session 3
+    title: Poster Session 3
+    venue: Hall C1 · Georgia World Congress Center
+    items:
+    - paper: p139720
+      board: '#A213'
+    - paper: p151290
+      board: '#A219'
+    - paper: p151928
+      board: '#A606'
+    - paper: p156011
+      board: '#A608'
+    - paper: p154456
+      board: '#A619'
+    - paper: p149292
+      board: '#A907'
+    - paper: p139106
+      board: '#A1014'
+    - paper: p139257
+      board: '#A1203'
+    - paper: p150008
+      board: '#A1209'
+    - paper: p153696
+      board: '#A1314'
+    - paper: p150317
+      board: '#A1321'
+    - paper: p139353
+      board: '#A1326'
+    count: 12 papers
+  - kind: poster
+    site: atlanta
+    site_name: Atlanta
+    time: 4:30–7:30 PM
+    time_note: EST
+    id: atlanta-poster-session-4
+    tag: Posters
+    short: Poster Session 4
+    title: Poster Session 4
+    venue: Hall C1 · Georgia World Congress Center
+    items:
+    - paper: p154235
+      board: '#A323'
+    - paper: p152757
+      board: '#A520'
+      also:
+      - 'Oral presentation: Orals 1B · Wed Dec 9, 3:30–3:45 PM EST · C111-112'
+    - paper: p154702
+      board: '#A612'
+    - paper: p151717
+      board: '#A721'
+    - paper: p155656
+      board: '#A809'
+    - paper: p139556
+      board: '#A906'
+    - paper: p149274
+      board: '#A910'
+    - paper: p153814
+      board: '#A913'
+    - paper: p140093
+      board: '#A1008'
+    - paper: p138973
+      board: '#A1115'
+    - paper: p139838
+      board: '#A1118'
+    - paper: p153833
+      board: '#A1312'
+    count: 12 papers
+- id: dec-11
+  date: '11'
+  eyebrow: Main conference in Paris and Atlanta · Workshops in Sydney
+  name: Friday
+  count: 25 papers + 1 workshop
+  sessions:
+  - kind: workshop
+    site: sydney
+    site_name: Sydney
+    time: 8:00 AM–5:00 PM
+    time_note: AEDT
+    id: sydney-workshop-137502
+    tag: Workshop
+    short: Workshop
+    title: NeurIPS 2026 Workshop on Dynamic Alignment in Human-AI Coupled Systems
+    venue: Cockle Bay Room 1 · ICC Sydney
+    items:
+    - speaker: Dawn Song
+      blurb: Workshop organizer, with Hua Shen, Divy Thakkar, Gordon Dai, Vivek Myers, Nick Haber, Joan Bruna and Yoshua Bengio.
+      source:
+        text: Workshop page on neurips.cc
+        url: https://neurips.cc/virtual/2026/workshop/137502
+  - kind: oral
+    site: paris
+    site_name: Paris
+    time: 10:00–11:00 AM
+    time_note: CET
+    id: paris-oral-session-3
+    tag: Oral
+    short: Oral Session 3
+    title: Oral Session 3
+    venue: Grand Amphithéâtre · Palais des Congrès de Paris
+    items:
+    - paper: p148758
+      board: 10:15–10:30 AM CET
+      also:
+      - 'Also at Poster Session 2 · Wed Dec 9, 3:00–5:00 PM CET · #P263'
+      url: https://neurips.cc/virtual/2026/oral/148759
+    count: 1 paper
+  - kind: poster
+    site: paris
+    site_name: Paris
+    time: 11:00 AM–1:00 PM
+    time_note: CET
+    id: paris-poster-session-5
+    tag: Posters
+    short: Poster Session 5
+    title: Poster Session 5
+    venue: Palais des congrès Poster Hall
+    items:
+    - paper: p154847
+      board: '#P136'
+    - paper: p151078
+      board: '#P243'
+    count: 2 papers
+  - kind: poster
+    site: paris
+    site_name: Paris
+    time: 3:00–5:00 PM
+    time_note: CET
+    id: paris-poster-session-6
+    tag: Posters
+    short: Poster Session 6
+    title: Poster Session 6
+    venue: Palais des congrès Poster Hall
+    items:
+    - paper: p138985
+      board: '#P172'
+    - paper: p148403
+      board: '#P295'
+    count: 2 papers
+  - kind: poster
+    site: atlanta
+    site_name: Atlanta
+    time: 10:00 AM–1:00 PM
+    time_note: EST
+    id: atlanta-poster-session-5
+    tag: Posters
+    short: Poster Session 5
+    title: Poster Session 5
+    venue: Hall C1 · Georgia World Congress Center
+    items:
+    - paper: p150144
+      board: '#A316'
+    - paper: p155629
+      board: '#A319'
+    - paper: p153144
+      board: '#A607'
+    - paper: p152873
+      board: '#A613'
+    - paper: p152099
+      board: '#A1019'
+    - paper: p139130
+      board: '#A1117'
+    count: 6 papers
+  - kind: oral
+    site: atlanta
+    site_name: Atlanta
+    time: 3:30–4:30 PM
+    time_note: EST
+    id: atlanta-orals-3b
+    tag: Oral
+    short: Orals 3B
+    title: Orals 3B · Benchmarks & Evaluation Methodology
+    venue: C111-112 · Georgia World Congress Center
+    items:
+    - paper: p139626
+      board: 3:30–3:45 PM EST
+      also:
+      - 'Also at Poster Session 2 · Wed Dec 9, 4:30–7:30 PM EST · #A1317'
+      url: https://neurips.cc/virtual/2026/oral/139627
+    count: 1 paper
+  - kind: poster
+    site: atlanta
+    site_name: Atlanta
+    time: 4:30–7:30 PM
+    time_note: EST
+    id: atlanta-poster-session-6
+    tag: Posters
+    short: Poster Session 6
+    title: Poster Session 6
+    venue: Hall C1 · Georgia World Congress Center
+    items:
+    - paper: p139650
+      board: '#A213'
+    - paper: p149660
+      board: '#A406'
+    - paper: p150545
+      board: '#A606'
+    - paper: p153181
+      board: '#A610'
+    - paper: p139632
+      board: '#A709'
+    - paper: p153008
+      board: '#A812'
+    - paper: p153745
+      board: '#A905'
+    - paper: p138930
+      board: '#A926'
+    - paper: p153928
+      board: '#A1022'
+    - paper: p152612
+      board: '#A1118'
+    - paper: p151320
+      board: '#A1125'
+    - paper: p139517
+      board: '#A1212'
+    - paper: p148578
+      board: '#A1218'
+    count: 13 papers
+- id: dec-12
+  date: '12'
+  eyebrow: Workshops
+  name: Saturday
+  count: 1 workshop
+  sessions:
+  - kind: workshop
+    site: atlanta
+    site_name: Atlanta
+    time: 8:00 AM–5:00 PM
+    time_note: EST
+    id: atlanta-workshop-137582
+    tag: Workshop
+    short: Workshop
+    title: Dynamics at the Frontiers of Optimization, Sampling, and Games
+    venue: C101 (Aud) · Georgia World Congress Center
+    items:
+    - speaker: Michael I. Jordan
+      blurb: Workshop organizer, with Zhiyu He, Jiaming Liang, Wenlong Mou, Michael Muehlebach, Purnamrita Sarkar, Molei Tao and Andre Wibisono.
+      source:
+        text: Workshop page on neurips.cc
+        url: https://neurips.cc/virtual/2026/workshop/137582
+papers:
+  p154727:
+    title: 'Predictive Concept Decoders: Training Scalable End-to-End Interpretability Assistants'
+    url: https://neurips.cc/virtual/2026/poster/154727
+    authors: Vincent Huang, Dami Choi, Daniel D Johnson, Sarah Schwettmann, Jacob Steinhardt
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=BTJs573Rly
+    first_at: Tuesday, Sydney Poster Session 1
+  p139670:
+    title: 'Political Neutrality as Balanced Approval: A Large-Scale Human Evaluation of AI Responses'
+    url: https://neurips.cc/virtual/2026/poster/139670
+    authors: Jonathan Stray, David Yang, Steven Luo, Miu N Takagi, Serina Chang
+    tier: Spotlight
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=BqLBsgGqSC
+    first_at: Tuesday, Sydney Poster Session 1
+  p140031:
+    title: AI Alignment Should Build Moral Autonomy
+    url: https://neurips.cc/virtual/2026/poster/140031
+    authors: Kaile Wang, Hantao Lou, Tianyi (Alex) Qiu, Sebastian Sunday-Grève, Sitong Fang, Xinxiong Wu, Jiaming Ji, Yaodong Yang
+    track: Position Paper Track
+    track_id: position
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=htzFr3tI5z
+    first_at: Tuesday, Sydney Poster Session 1
+  p140097:
+    title: 'Position: A Safe LLM and a Safe Harness Do Not Make a Safe Agent'
+    url: https://neurips.cc/virtual/2026/poster/140097
+    authors: Kyle Montgomery, Vincent Siu, Yujin Potter, Zhun Wang, Dawn Song, Chenguang Wang
+    track: Position Paper Track
+    track_id: position
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=FawL8cvevn
+    first_at: Tuesday, Sydney Poster Session 1
+  p148466:
+    title: Towards Anytime-Valid Statistical Watermarking
+    url: https://neurips.cc/virtual/2026/poster/148466
+    authors: Baihe Huang, Eric Xu, Kannan Ramchandran, Jiantao Jiao, Michael Jordan
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=xbsjNKS4Iq
+    first_at: Tuesday, Sydney Poster Session 1
+  p139080:
+    title: 'FraudBench: A Legal Evaluation of AI Deception'
+    url: https://neurips.cc/virtual/2026/poster/139080
+    authors: Kevin Wei, Sumaya N Adan, Stephan Llerena, Mark L Gitau, Jakob Merane, Anita Srinivasan, Colette Le Brannan, Keethan R. Kleiner, Alessandro Tacconelli, Michael T Tiu, Case Thomason, Kyle Emili, Natasza Gadowska, Alex Mark, Eric Ren, Umang Bhatt, Jatinder Singh, Jacy Anthis, Doni Bloomfield, Noam Kolt
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=mT6ZSlcSOx
+    first_at: Tuesday, Sydney Poster Session 1
+  p139455:
+    title: 'SudoBench: A Contextual Authorization Benchmark for LLM Agents'
+    url: https://neurips.cc/virtual/2026/poster/139455
+    authors: Vincent Siu, Tianneng Shi, Shangding Gu, Zhun Wang, Dawn Song, Chenguang Wang
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=OqnNJ4ruF0
+    first_at: Tuesday, Sydney Poster Session 1
+  p153126:
+    title: Complexity of Differentially Private Selection via Federated APIs
+    url: https://neurips.cc/virtual/2026/poster/153126
+    authors: Hilal Asi, Vitaly Feldman, Jelani Nelson, Huy Nguyen, Kunal Talwar, Samson Zhou
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=NjjTjmwMry
+    first_at: Tuesday, Sydney Poster Session 1
+  p154371:
+    title: Strategic Feature Selection
+    url: https://neurips.cc/virtual/2026/poster/154371
+    authors: Jivat Neet Kaur, Pratik Patil, Divya Shanmugam, Emma Pierson, Michael Jordan, Nika Haghtalab, Meena Jagadeesan, Ahmed Alaa, Serena Wang
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=E5F4jOGdsq
+    first_at: Tuesday, Sydney Poster Session 1
+  p154050:
+    title: 'Weird Generalization from Narrow Finetuning: Persona Shifts and Inductive Backdoors'
+    url: https://neurips.cc/virtual/2026/poster/154050
+    authors: Jan Betley, Jorio Cocola, Dylan Feng, James Chua, Andy Arditi, Anna Sztyber-Betley, Owain Evans
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=GaxSVzlXpM
+    first_at: Tuesday, Sydney Poster Session 1
+  p152536:
+    title: Phase Transitions in Heavy-Tailed Mean Estimation under $\ell_p$ Norms
+    url: https://neurips.cc/virtual/2026/poster/152536
+    authors: Ishaq Aden-Ali, Yeshwanth Cherapanamjeri, Mikael Møller Høgsgaard, Kasper Green Larsen, Nikita Zhivotovskiy
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=SQPGUFQdc1
+    first_at: Tuesday, Sydney Poster Session 1
+  p155289:
+    title: Posterior Sampling-based Online Learning for Episodic POMDPs
+    url: https://neurips.cc/virtual/2026/poster/155289
+    authors: Dengwang Tang, Dongze Ye, Rahul Jain, Ashutosh Nayyar, Pierluigi Nuzzo
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=6fR2Ocenmx
+    first_at: Tuesday, Sydney Poster Session 1
+  p149489:
+    title: 'ODEWorld: A Continuous Predictive Architecture via Physical-Time Flow'
+    url: https://neurips.cc/virtual/2026/poster/149489
+    authors: Dongxiu Liu, Haoyi Niu, Peng Cheng, Yuan Gao, Xirui Kang, Sangli Teng, Koushil Sreenath, Xianyuan Zhan
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=plec5728e3
+    first_at: Tuesday, Sydney Poster Session 1
+  p149167:
+    title: Uncovering Hidden Propensities in Language Models via Limited-Parameter Finetuning
+    url: https://neurips.cc/virtual/2026/poster/149167
+    authors: Boyd Kane, Jo Jiao, Bryce Woodworth, Elizabeth Donoway, Alex Cloud, Alexander Turner
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=sMHHHiNe0M
+    first_at: Tuesday, Sydney Poster Session 1
+  p149789:
+    title: 'Embedded Arena: Iterative Optimization via Hardware Feedback'
+    url: https://neurips.cc/virtual/2026/poster/149789
+    authors: Zhihan Zhang, Alexander Le Metzger, Jiuyang Lyu, Chun-Cheng Chang, Jiayi Shao, Yujia Liu, Emmanuel A Mensah, Edward Wang, Kurtis Heimerl, Gregory D Abowd, Shwetak Patel, Natasha Jaques, Vikram Iyer
+    tier: Spotlight
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=nJ0AEgMZGZ
+    first_at: Tuesday, Sydney Poster Session 1
+  p151598:
+    title: Bridging the Simulation-to-Experiment Gap with Generative Models using Adversarial Distribution Alignment
+    url: https://neurips.cc/virtual/2026/poster/151598
+    authors: Kai Nelson, Tobias Kreiman, Sergey Levine, Aditi Krishnapriyan
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=ZN3nHHOt4r
+    first_at: Tuesday, Sydney Poster Session 1
+  p138971:
+    title: 'ER-Reason: A Benchmark Dataset for LLM Clinical Reasoning in the Emergency Room'
+    url: https://neurips.cc/virtual/2026/poster/138971
+    authors: Nikita Mehandru, Niloufar Golchini, Namrata Garg, Kathy T LeSaint, Christopher J Nash, Anu Ramachandran, Travis Zack, Liam Greg McCoy, Adam Rodman, David Bamman, Melanie Molina, Ahmed Alaa
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=tI6dUEC7KR
+    first_at: Tuesday, Sydney Poster Session 1
+  p139485:
+    title: 'CME–SpectrumBench: Can LLMs Analyze Condensed Matter Spectral Data?'
+    url: https://neurips.cc/virtual/2026/poster/139485
+    authors: Jin Gene Wong, Anjney Midha, Joseph Tennyson, Wei-Lin Chiang, Ion Stoica, Zhi-Xun Shen
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=NHQBRaklRP
+    first_at: Tuesday, Sydney Poster Session 1
+  p139690:
+    title: 'SENTINEL: A Multi-Level Formal Framework for Safety Evaluation of Foundation Model-based Embodied Agents'
+    url: https://neurips.cc/virtual/2026/poster/139690
+    authors: Simon Zhan, Philip Wang, Yao Liu, Yiyan Peng, Yiqi Lyu, Zinan Wang, Qineng Wang, Zhian Ruan, Xiangyu Shi, Xinyu Cao, Frank Yang, Zhenyang Ni, Kangrui Wang, Ruohan Zhang, Huajie Shao, Manling Li, Qi Zhu
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=APzonK9omC
+    first_at: Tuesday, Sydney Poster Session 1
+  p155143:
+    title: 'EfficientRollout: System-Aware Self-Speculative Decoding for RL Rollouts'
+    url: https://neurips.cc/virtual/2026/poster/155143
+    authors: Minseo Kim, Minjae Lee, Seunghyuk Oh, Kevin Galim, Donghoon Kim, Coleman Hooper, Harman Singh, Amir Gholami, HYUNG IL KOO, Wonjun Kang
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=82Gs00xK62
+    first_at: Tuesday, Sydney Poster Session 1
+  p153196:
+    title: 'DUET: Optimize Token-Budget Allocation for Reinforcement Learning with Verifiable Rewards'
+    url: https://neurips.cc/virtual/2026/poster/153196
+    authors: Haoyu Hu, Xuandong Zhao, Xuhai "Orson" Xu, Nori Jacoby
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=N80WSnmidb
+    first_at: Tuesday, Sydney Poster Session 1
+  p139386:
+    title: 'Mind The Gap (MTG-AD): Dataset and Fine-grained Evaluation for End-to-End Inline Audio Descriptions'
+    url: https://neurips.cc/virtual/2026/poster/139386
+    authors: Subhashini Venugopalan, Yingwen Tan, Taylor Roper, Jimmy Tobin, Anton Kast, Alicia Martin, Sam Sepah, Amy Pavel
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=Ta6qlgEwjY
+    first_at: Tuesday, Sydney Poster Session 1
+  p154275:
+    title: 'LiFi: LiDAR Generation from Multi-View Images via Geometric and Semantic Collaborative Guidance'
+    url: https://neurips.cc/virtual/2026/poster/154275
+    authors: Sizhuo Zhou, Xiaosong Jia, Fanrui Zhang, Qifeng Li, Junjie Li, Zirui Wang, Yukang Feng, Yu Hong, Shaofeng Zhang, Wenlong Liao, Tao He, Juyong Zhang, Junchi Yan
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=F2uVwqvVoZ
+    first_at: Tuesday, Sydney Poster Session 1
+  p154021:
+    title: 'HuPER: A Human-Inspired Framework for Phonetic Perception'
+    url: https://neurips.cc/virtual/2026/poster/154021
+    authors: Chenxu Guo, Jiachen Lian, Louis Liu, Baihe Huang, Shriyaa Narayanan, Bixing Wu, Zoe Ezzes, Jet Vonk, Zachary Miller, Cheol Jun Cho, Maria Luisa Gorno Tempini, Gopala Anumanchipalli
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=Gq0mSArmWx
+    first_at: Tuesday, Sydney Poster Session 1
+  p150118:
+    title: 'Finetuning with Sampling: Make SFT Generalize, Not Forget'
+    url: https://neurips.cc/virtual/2026/poster/150118
+    authors: Aayush Karan, Sitan Chen, Yilun Du
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=kXgdaUrvBN
+    first_at: Tuesday, Sydney Poster Session 1
+  p155378:
+    title: The Unreasonable Effectiveness of Text Embedding Interpolation for Continuous Image Steering
+    url: https://neurips.cc/virtual/2026/poster/155378
+    authors: Yiğit Ekin, Yossi Gandelsman
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=654S7hINSk
+    first_at: Tuesday, Sydney Poster Session 1
+  p155886:
+    title: 'DiscoLoop: Looping Discrete Embeddings and Continuous Hidden States for Multi-hop Reasoning'
+    url: https://neurips.cc/virtual/2026/poster/155886
+    authors: Hengyu Fu, Tianyu Guo, Zixuan Wang, Hanlin Zhu, Jason Lee, Jiantao Jiao, Stuart J Russell, Song Mei
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=26R1JkrIyI
+    first_at: Tuesday, Sydney Poster Session 1
+  p154877:
+    title: 'SimWorld Studio: Automatic Environment Generation with Evolving Coding Agent for Embodied Agent Learning'
+    url: https://neurips.cc/virtual/2026/poster/154877
+    authors: Haoqiang Kang, Xiaokang Ye, Yuhan Liu, Siddhant Hitesh Mantri, Lingjun Mao, James Fleming, Drishti Regmi, Lianhui Qin
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=ADNeVcivNm
+    first_at: Tuesday, Sydney Poster Session 1
+  p154600:
+    title: Aligning AI Teams
+    url: https://neurips.cc/virtual/2026/poster/154600
+    authors: Siddarth Srinivasan, Morgan J Matthews, Jascha Sohl-Dickstein, Erik Jones
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=COJLsgVYoq
+    first_at: Tuesday, Sydney Poster Session 1
+  p154137:
+    title: Offline Materials Optimization with CliqueFlowmer
+    url: https://neurips.cc/virtual/2026/poster/154137
+    authors: Jakub Grudzien Kuba, Benjamin K Miller, Sergey Levine, Pieter Abbeel
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=FxdSdeIj0j
+    first_at: Tuesday, Sydney Poster Session 1
+  p149300:
+    title: Why Heavy-Tailed Weight Spectra Predict Model Quality
+    url: https://neurips.cc/virtual/2026/poster/149300
+    authors: Joseph Wilson, Chris van der Heide, Liam Hodgkinson, Zhichao Wang, Fred Roosta, Michael Mahoney
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=rEXrPkLsO4
+    first_at: Tuesday, Sydney Poster Session 2
+  p151592:
+    title: Prompt Optimization Makes Reward Hacking Legible
+    url: https://neurips.cc/virtual/2026/poster/151592
+    authors: Caleb Biddulph, Micah Carroll
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=ZPxaGH2zIv
+    first_at: Tuesday, Sydney Poster Session 2
+  p139423:
+    title: Benchmarking and Improving Monitors for Out-Of-Distribution Alignment Failure in LLMs
+    url: https://neurips.cc/virtual/2026/poster/139423
+    authors: Dylan Feng, Pragya Srivastava, Anca Dragan, Cassidy Laidlaw
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=Rba2NveuIm
+    first_at: Tuesday, Sydney Poster Session 2
+  p149096:
+    title: Integrating Digital Twins with Randomized Experiments
+    url: https://neurips.cc/virtual/2026/poster/149096
+    authors: Yanping Li, Xinwei Ma, Jingshen Wang
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=sweF37THPZ
+    first_at: Tuesday, Sydney Poster Session 2
+  p151843:
+    title: 'FrontierSmith: Synthesizing Open-Ended Coding Problems at Scale'
+    url: https://neurips.cc/virtual/2026/poster/151843
+    authors: Runyuan He, Qiuyang Mang, Shang Zhou, Kaiyuan Liu, Hanchen Li, Huanzhi Mao, Qizheng Zhang, Zerui Li, Bo Peng, Lufeng Cheng, Tianfu Fu, Yichuan Wang, Wenhao Chai, Jingbo Shang, Alex Dimakis, Joseph Gonzalez, Alvin Cheung
+    tier: Spotlight
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=XWrgnSu8qf
+    first_at: Tuesday, Sydney Poster Session 2
+  p140123:
+    title: 'Bigger Isn’t Better: Why the Indiscriminate Scaling of Foundation Models Can’t Solve Biology'
+    url: https://neurips.cc/virtual/2026/poster/140123
+    authors: Kathryne Metcalf, Lorin Crawford, Mary L Gray, Kevin K Yang, Alex X Lu
+    track: Position Paper Track
+    track_id: position
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=1SNf7AVj6d
+    first_at: Tuesday, Sydney Poster Session 2
+  p139560:
+    title: 'mRNABench: A curated benchmark for mature mRNA property and function prediction'
+    url: https://neurips.cc/virtual/2026/poster/139560
+    authors: Ruian (Ian) Shi, Taykhoom Dalal, Philip Fradkin, Divya Koyyalagunta, Simran Chhabria, Andrew Jung, Cyrus L Tam, Defne Ceyhan, Jessica Lin, Kaitlin U Laverty, Ilyes Baali, Bo Wang, Quaid Morris
+    tier: Spotlight
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=IY4QbYfFe4
+    first_at: Tuesday, Sydney Poster Session 2
+  p151457:
+    title: 'RAG in a Trenchcoat: When Minimal Memory Is Enough for Agentic Systems, and When It Isn’t'
+    url: https://neurips.cc/virtual/2026/poster/151457
+    authors: Jingyu Liu, Zongze Li, Zach Xu, Zhanhui Zhou, Tahseen Rabbani, Dawn Song, Ce Zhang
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=aUiKcKSG3t
+    first_at: Tuesday, Sydney Poster Session 2
+  p148995:
+    title: 'VisInteract: Towards Dynamic Interactive Text-to-Visualization under Imperfect Queries'
+    url: https://neurips.cc/virtual/2026/poster/148995
+    authors: Wenxin XU, Jinwei Lu, Hwanhee Kim, Chen J Zhang, Xiao-Yong Wei, Haoyang LI, Yuanfeng SONG
+    tier: Spotlight
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=taklyDq3WJ
+    first_at: Tuesday, Sydney Poster Session 2
+  p139299:
+    title: 'Formal Conjectures: An Open and Evolving Benchmark for Verified Discovery in Mathematics'
+    url: https://neurips.cc/virtual/2026/poster/139299
+    authors: Moritz Firsching, Paul Lezeau, Salvatore Mercuri, Miklós Z. Horváth, Yaël Dillies, Calle Sönne, Eric Wieser, Fred Zhang, Thomas Hubert, Blaise Aguera y Arcas, Pushmeet Kohli
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=YcOzhUo7z3
+    first_at: Tuesday, Sydney Poster Session 2
+  p150132:
+    title: When Does Interaction Help? Representational Tradeoffs in Value-Based Imitation Learning
+    url: https://neurips.cc/virtual/2026/poster/150132
+    authors: Luca Viano, Antoine Moulin, Audrey Huang, Volkan Cevher, Philip Amortila, Dylan J Foster
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=kRq9hKJYQU
+    first_at: Tuesday, Sydney Poster Session 2
+  p153355:
+    title: 'Gen-Searcher: Reinforcing Agentic Search for Image Generation'
+    url: https://neurips.cc/virtual/2026/poster/153355
+    authors: Kaituo Feng, Manyuan Zhang, Shuang Chen, Yunlong lin, Kaixuan Fan, Yilei Jiang, Hongyu Li, Dian Zheng, Chenyang Wang, Xiangyu Yue
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=M0ZcmOLHIp
+    first_at: Tuesday, Sydney Poster Session 2
+  p152177:
+    title: 'DreamWorld: Unified World Modeling in Video Generation'
+    url: https://neurips.cc/virtual/2026/poster/152177
+    authors: Boming Tan, Xiangdong Zhang, Ning Liao, Jingtao Zhang, 张雨晴, Xiaoqiu Zhong, Xiaosong Jia, Xue Yang, Yanyong Zhang, Shaofeng Zhang
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=UzN4X1bfUH
+    first_at: Tuesday, Sydney Poster Session 2
+  p154565:
+    title: 'Mental Imagery That Matters: Curing Latent Collapse in Multimodal Reasoning'
+    url: https://neurips.cc/virtual/2026/poster/154565
+    authors: Romy Luo, Rohan Dugad, Zihui Xue, Alex Dimakis, Kristen Grauman
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=Cf4YKBIond
+    first_at: Tuesday, Sydney Poster Session 2
+  p150125:
+    title: Visual Grounding First, Multimodal In-context Learning Follows
+    url: https://neurips.cc/virtual/2026/poster/150125
+    authors: Minhyuk Seo, Minjae Lee, Chaeeun Lee, Wei Lin, Muhammad Jehanzeb Mirza, Tinne Tuytelaars, Jonghyun Choi
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=kV8SXhn8yT
+    first_at: Tuesday, Sydney Poster Session 2
+  p156010:
+    title: 'M$^2$RNN: Non-Linear RNNs with Matrix-Valued States for Scalable Language Modeling'
+    url: https://neurips.cc/virtual/2026/poster/156010
+    authors: Mayank Mishra, Shawn Tan, Ion Stoica, Joseph Gonzalez, Tri Dao
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=1BghQYvh91
+    first_at: Tuesday, Sydney Poster Session 2
+  p149913:
+    title: 'Equilibrium Forcing: Adaptive Video Generation Without Noise Conditioning'
+    url: https://neurips.cc/virtual/2026/poster/149913
+    authors: Hansen Lillemark, Alex Rojas, Zachary Novack, Runqian (Ray) Wang, Yilun Du, Yian Ma, Taylor Berg-Kirkpatrick, Rose Yu
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=mH42nbVley
+    first_at: Tuesday, Sydney Poster Session 2
+  p151936:
+    title: On Differential Private $\ell_1$, $\ell_2$ and $\ell_p^p$ Distance Queries
+    url: https://neurips.cc/virtual/2026/poster/151936
+    authors: Erzhi Liu, Jerry Yao-Chieh Hu, Alex D Reneau, Zhao Song, Han Liu
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=WifaN44w16
+    first_at: Tuesday, Sydney Poster Session 2
+  p151720:
+    title: 'EMO: Pretraining Mixture of Experts for Emergent Modularity'
+    url: https://neurips.cc/virtual/2026/poster/151720
+    authors: Ryan Wang, Akshita Bhagia, Sewon Min
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=YavQQZ3cUM
+    first_at: Tuesday, Sydney Poster Session 2
+  p139157:
+    title: 'Freeing the Law with LOCUS: A Local Ordinance Corpus for the United States'
+    url: https://neurips.cc/virtual/2026/poster/139157
+    authors: Denis Peskoff, Joe Barrow, Christopher Vu, Diag Davenport
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=hii6QXh91j
+    first_at: Tuesday, Sydney Poster Session 2
+  p154225:
+    title: Autonomous Continual Learning for Environment Adaptation of Computer-Use Agents
+    url: https://neurips.cc/virtual/2026/poster/154225
+    authors: Tianci Xue, Zeyi Liao, Tianneng Shi, Zilu Wang, Kai Zhang, Dawn Song, Yu Su, Huan Sun
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=FHgXFf6vU1
+    first_at: Wednesday, Sydney Poster Session 3
+  p138914:
+    title: 'Harbor Adapters and Harbor-Index: Infrastructure and a Curated Meta-Dataset for Large-Scale Agentic Evaluation'
+    url: https://neurips.cc/virtual/2026/poster/138914
+    authors: Lin Shi, Haowei Lin, Zixuan Zhu, Xiaoyue Zhou, Xiang Li, Xiangning Lin, Yaxuan Deng, Han Xu, Yuangang Li, Shanda Li, Zizhao Chen, Hanwen Xing, Harsh Raj, Bo Chen, Quan Shi, Steven Dillmann, Yipeng Gao, Puneesh Khanna, Ruofan Lu, Chao Zhou, Michael Yang, Robert Zhang, Siyuan Chai, Jiayu Chang, Yizhao Chen, Xiaokun Chen, Yiwei Dai, Wenting Yang, Hange Liu, Minghao Liu, Zihan Wang, Adnan E Assadi, Benedikt Stroebl, Estefany Kelly Buchanan, Han Meng, Junwei He, Longxuan YU, Radin Shayanfar, Yukyung Lee, Zhikang Dong, Allen G Hart, Anjiang Wei, Anurag Kashyap, Arpandeep Khatua, Audrey J Zheng, Chengrui Ma, David Heineman, dubing, Hai-Anh Trinh, Haishuo Fang, Hefan Zhang, Hui Shen, Issa Sugiura, Jiankai Sun, Jiechao Gao, Junhong Lin, Junnan Li, Kai Yang, Lei Hsiung, Maoyu Wang, Mengze Tang, Nabil Omi, Negin Raoof, Nicholas Edwards, Ruohao Guo, Orfeas Menis Mastromichalakis, Ryan Ji, Przemysław Hejman, Qi Qi, Qunshu Lin, Richard Zhuang, Rui Yang, Ruichen Zheng, Ryan Marten, Shaghayegh Fazliani, Shizheng Hou, Sicong Jiang, Sijie Li, Song Bian, Terry Yue Zhuo, Tianqing Wu, Tom Tang, Wanjia Zhao, Weihao Xuan, Wenhua Liang, Xian Liu, Xin Lan, Ruby Zhang, Xuandong Zhao, Yanchuan Tang, Yifan Jiang, Yijiang Li, Yitong Guan, Yizhi Li, YONGHUI LIU, Yuheng Tang, Yujun Mao, Yunfei Zhao, Yuxin Wang, Yuxuan Tang, Zhenheng Tang, Zhifei Li, Ziruo Wang, Ziyu She, Kaiyuan Liu, Iheb Chaabane, Yuxin Tang, Xiangyi Li, Soroush Vosoughi, Sanmi Koyejo, Di He, Etash Guha, Benjamin Feuer, Andy Konwinski, Boxuan Li, Leon L Chen, Alex Dimakis, Nicholas Carlini, Mike Merrill, Ludwig Schmidt, Alex Shaw
+    authors_head: Lin Shi, Haowei Lin, Zixuan Zhu, Xiaoyue Zhou, Xiang Li, Xiangning Lin, Yaxuan Deng, Han Xu, Yuangang Li, Shanda Li
+    authors_rest: Zizhao Chen, Hanwen Xing, Harsh Raj, Bo Chen, Quan Shi, Steven Dillmann, Yipeng Gao, Puneesh Khanna, Ruofan Lu, Chao Zhou, Michael Yang, Robert Zhang, Siyuan Chai, Jiayu Chang, Yizhao Chen, Xiaokun Chen, Yiwei Dai, Wenting Yang, Hange Liu, Minghao Liu, Zihan Wang, Adnan E Assadi, Benedikt Stroebl, Estefany Kelly Buchanan, Han Meng, Junwei He, Longxuan YU, Radin Shayanfar, Yukyung Lee, Zhikang Dong, Allen G Hart, Anjiang Wei, Anurag Kashyap, Arpandeep Khatua, Audrey J Zheng, Chengrui Ma, David Heineman, dubing, Hai-Anh Trinh, Haishuo Fang, Hefan Zhang, Hui Shen, Issa Sugiura, Jiankai Sun, Jiechao Gao, Junhong Lin, Junnan Li, Kai Yang, Lei Hsiung, Maoyu Wang, Mengze Tang, Nabil Omi, Negin Raoof, Nicholas Edwards, Ruohao Guo, Orfeas Menis Mastromichalakis, Ryan Ji, Przemysław Hejman, Qi Qi, Qunshu Lin, Richard Zhuang, Rui Yang, Ruichen Zheng, Ryan Marten, Shaghayegh Fazliani, Shizheng Hou, Sicong Jiang, Sijie Li, Song Bian, Terry Yue Zhuo, Tianqing Wu, Tom Tang, Wanjia Zhao, Weihao Xuan, Wenhua Liang, Xian Liu, Xin Lan, Ruby Zhang, Xuandong Zhao, Yanchuan Tang, Yifan Jiang, Yijiang Li, Yitong Guan, Yizhi Li, YONGHUI LIU, Yuheng Tang, Yujun Mao, Yunfei Zhao, Yuxin Wang, Yuxuan Tang, Zhenheng Tang, Zhifei Li, Ziruo Wang, Ziyu She, Kaiyuan Liu, Iheb Chaabane, Yuxin Tang, Xiangyi Li, Soroush Vosoughi, Sanmi Koyejo, Di He, Etash Guha, Benjamin Feuer, Andy Konwinski, Boxuan Li, Leon L Chen, Alex Dimakis, Nicholas Carlini, Mike Merrill, Ludwig Schmidt, Alex Shaw
+    authors_more: 111
+    berkeley_authors: Negin Raoof, Xuandong Zhao, Andy Konwinski, Alex Dimakis
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=x9XghoOfwL
+    first_at: Wednesday, Sydney Poster Session 3
+  p139094:
+    title: 'BankerToolBench: Evaluating AI Agents in End-to-End Investment Banking Workflows'
+    url: https://neurips.cc/virtual/2026/poster/139094
+    authors: Elaine Lau, Markus Dücker, Ronak Chaudhary, Hui Wen Goh, Rosemary Wei, Vaibhav Kumar, Saed Qunbar, Guram Gogia, Yi Liu, Scott Millslagle, Nasim Borazjanizadeh, Ulyana Tkachenko, Samuel E Danquah, Collin Schweiker, Vijay Karumathil, Asrith Devalaraju, Andrew P Martin, Varsha Sandadi, Haemi Nam, Punit Arani, Ray Epps, Abdullah Arif, Sahil Bhaiwala, Curtis Northcutt, Skyler Wang, Anish Athalye, Jonas Mueller, Francisco Guzmán
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=lPjj0sxRGD
+    first_at: Wednesday, Sydney Poster Session 3
+  p139050:
+    title: 'The AI Observatory: A Public Measure of Real-World AI Use'
+    url: https://neurips.cc/virtual/2026/poster/139050
+    authors: Shayne Longpre, Anka Reuel-Lamparth, Dayeon Ki, Zhiping Zhang, Cathy Fang, Chuanyang Jin, Jennifer Mickel, Cedric Whitney, Niloofar Mireshghallah, Victor Ojewale, Megan Richards, Ariel N. Lee, Alex Pentland, Tianshi Li, Yuntian Deng, Sara Hooker, Mykel J Kochenderfer, Sanmi Koyejo
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=o5j63mCxIq
+    first_at: Wednesday, Sydney Poster Session 3
+  p150271:
+    title: 'Treat Bias as Noise: Training Bias-Robust LLM Reasoning via Reinforcement Learning'
+    url: https://neurips.cc/virtual/2026/poster/150271
+    authors: Qian Wang, Xuandong Zhao, Zirui Zhang, Zhanzhi Lou, Nuo Chen, Dawn Song, Bingsheng He
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=jPnZFyHo4X
+    first_at: Wednesday, Sydney Poster Session 3
+  p150302:
+    title: 'ThinkSafe: Self-Generated Safety Alignment for Reasoning Models'
+    url: https://neurips.cc/virtual/2026/poster/150302
+    authors: Seanie Lee, Sangwoo Park, Yumin Choi, Gyeongman Kim, Minki Kang, Jihun Yun, Sung Ju Hwang, Dongmin Park, Jongho Park
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=j99oLs1zyq
+    first_at: Wednesday, Sydney Poster Session 3
+  p151090:
+    title: 'Norm Enforcement for AI Agents: Robustly Shaping Behavior in Multi-Agent Systems'
+    url: https://neurips.cc/virtual/2026/poster/151090
+    authors: Yaowen Ye, Jacob Steinhardt
+    tier: Spotlight
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=d3KYxJNekT
+    first_at: Wednesday, Sydney Poster Session 3
+  p152258:
+    title: 'Correct, Route, Calibrate: Efficient Preference Optimization from Noisy, Heterogeneous Human Feedback'
+    url: https://neurips.cc/virtual/2026/poster/152258
+    authors: Zhongming Xie, Xinwei Ma, Jingshen Wang
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=UOoH4aqCJg
+    first_at: Wednesday, Sydney Poster Session 3
+  p148404:
+    title: Avoiding Obfuscation with Prover-Estimator Debate
+    url: https://neurips.cc/virtual/2026/poster/148404
+    authors: Jonah Brown-Cohen, Geoffrey Irving, Georgios Piliouras, Lijie Chen, Jiawei Li, Zhiyang Xun
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=y6MafkaOLE
+    first_at: Wednesday, Sydney Poster Session 3
+  p151107:
+    title: Large Language Models Enhanced Covariate-adjusted Response-adaptive Randomization Design
+    url: https://neurips.cc/virtual/2026/poster/151107
+    authors: Yanping Li, Xinrui Ruan, Jingshen Wang, Waverly Wei
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=cvfLpD9htA
+    first_at: Wednesday, Sydney Poster Session 3
+  p150216:
+    title: 'Z-AXIS: From Deterministic Ground to Agentic Depth for Enterprise Evaluation'
+    url: https://neurips.cc/virtual/2026/poster/150216
+    authors: Zifan Song, Mianzhi Chang, Ziyang Liao, haiyan xu, Yutong Liu, Cairong Zhao
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=jsW1UycJqY
+    first_at: Wednesday, Sydney Poster Session 3
+  p151391:
+    title: 'FlashPlanner: Real-Time Goal-Conditioned Flow-Matching Planning for Autonomous Driving with Online RL Fine-Tuning'
+    url: https://neurips.cc/virtual/2026/poster/151391
+    authors: Qifeng Li, Yubing Gao, Xiaosong Jia, Zhiliu Liu, Sizhuo Zhou, Wenlong Liao, Tao He, Junchi Yan
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=aztITR34On
+    first_at: Wednesday, Sydney Poster Session 3
+  p151465:
+    title: Diffusion Guidance Is a Controllable Policy Improvement Operator
+    url: https://neurips.cc/virtual/2026/poster/151465
+    authors: Kevin Frans, Seohong Park, Pieter Abbeel, Sergey Levine
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=aQYvs5JZpu
+    first_at: Wednesday, Sydney Poster Session 3
+  p154687:
+    title: 'From Chats to Markets: AgenticPay for LLM-Powered Negotiation in Multi-Agent Commerce'
+    url: https://neurips.cc/virtual/2026/poster/154687
+    authors: Xianyang Liu, Shangding Gu, Fan Xu, Manxi Wu, Boyi Li, Jun Wang, Costas J Spanos, Dawn Song
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=BjCh5p36da
+    first_at: Wednesday, Sydney Poster Session 3
+  p152027:
+    title: 'LaMo: Self-Supervised Latent Motion Priors for Physical Realism in Video Generation'
+    url: https://neurips.cc/virtual/2026/poster/152027
+    authors: Bo Jiang, Depu Meng, yihan hu, Yichen Xie, Tianshuo Xu, Wei Zhan
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=W5AJ1oTjlb
+    first_at: Wednesday, Sydney Poster Session 3
+  p151846:
+    title: Context-Aware Autoregressive Image Generation for Emerging Reasoning Properties
+    url: https://neurips.cc/virtual/2026/poster/151846
+    authors: Jixuan Ying, Haoyu Liu, Timing Yang, Tingyu Zhu, Predrag Neskovic, Anand Bhattad, Cihang Xie, Zeyu Zheng, Alan Yuille, Feng Wang
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=XS3R795hKo
+    first_at: Wednesday, Sydney Poster Session 3
+  p148529:
+    title: 'Equilibrium Matching: Generative Modeling with Implicit Energy-Based Models'
+    url: https://neurips.cc/virtual/2026/poster/148529
+    authors: Runqian (Ray) Wang, Yilun Du
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=xD7V6hlH9d
+    first_at: Wednesday, Sydney Poster Session 3
+  p152878:
+    title: Spectral Feedback for Test-Time Alignment of Protein Diffusion Models
+    url: https://neurips.cc/virtual/2026/poster/152878
+    authors: Shai Dickman, Mert Cemri, Landon Butler, Kannan Ramchandran
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=PhVaSdnP4b
+    first_at: Wednesday, Sydney Poster Session 3
+  p149356:
+    title: 'MAGE: All-[MASK] Block Already Knows Where to Look in Block Diffusion LLM'
+    url: https://neurips.cc/virtual/2026/poster/149356
+    authors: Omin Kwon, Yeonjae Kim, Doyeon Kim, Minseo Kim, Yeonhong Park, Jae W. Lee
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=qf4h7O2aYi
+    first_at: Wednesday, Sydney Poster Session 3
+  p154849:
+    title: Manifold-weighted neural networks
+    url: https://neurips.cc/virtual/2026/poster/154849
+    authors: Junyu Ren, Lek-Heng Lim
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=AS3nvwjiyw
+    first_at: Wednesday, Sydney Poster Session 3
+  p154455:
+    title: Neuron Populations Exhibit Divergent Selectivity with Scale
+    url: https://neurips.cc/virtual/2026/poster/154455
+    authors: Amil Dravid, Yasaman Bahri, Alexei Efros, Yossi Gandelsman
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=DSJ3gXMTGb
+    first_at: Wednesday, Sydney Poster Session 3
+  p139856:
+    title: Verifying Agents in Rubric-Graded Environments
+    url: https://neurips.cc/virtual/2026/poster/139856
+    authors: Markus Dücker, Vaibhav Kumar, Yi Liu, Ronak Chaudhary, Andreas Plesner, Francisco Guzmán, Anish Athalye
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=08X5C49LWf
+    first_at: Wednesday, Sydney Poster Session 4
+  p138963:
+    title: 'TwinRouterBench: Fast Static and Live Dynamic Evaluation for Realistic Agentic LLM Routing'
+    url: https://neurips.cc/virtual/2026/poster/138963
+    authors: Pei Yang, Wanyi Chen, Tongyun Yang, Pengbin Feng, Jiarong Xing, Wentao Guo, Yuhang Yao, Yuhang Han, Hanchen Li, Xu Wang, Jie Xiao, Anjie Yang, Lynn Ai, Eric Yang, TIANYU SHI
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=tku19umKQq
+    first_at: Wednesday, Sydney Poster Session 4
+  p151226:
+    title: Incorporating Hierarchical Semantics in Sparse Autoencoder Architectures
+    url: https://neurips.cc/virtual/2026/poster/151226
+    authors: Mark Muchane, Sean M Richardson, Kiho Park, Victor Veitch
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=bxzKrp5LXO
+    first_at: Wednesday, Sydney Poster Session 4
+  p154430:
+    title: Learning to Recommend in Unknown Games
+    url: https://neurips.cc/virtual/2026/poster/154430
+    authors: Arwa Alanqary, Zakaria Baba, Manxi Wu, Alexandre Bayen
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=DefOb2NMCe
+    first_at: Wednesday, Sydney Poster Session 4
+  p154987:
+    title: Pooling Versus Ensembling for Ridge Regression Under Covariate Shift
+    url: https://neurips.cc/virtual/2026/poster/154987
+    authors: Maya Ramchandran, Rajarshi Mukherjee
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=9QYohrmHKg
+    first_at: Wednesday, Sydney Poster Session 4
+  p149663:
+    title: Sharp Capacity Scaling of Spectral Optimizers in Learning Associative Memory
+    url: https://neurips.cc/virtual/2026/poster/149663
+    authors: Juno Kim, Eshaan Nichani, Denny Wu, Alberto Bietti, Jason Lee
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=oNlQTzdbf5
+    first_at: Wednesday, Sydney Poster Session 4
+  p139393:
+    title: 'Global PIQA: Evaluating Commonsense Reasoning Across 100+ Languages and Cultures'
+    url: https://neurips.cc/virtual/2026/poster/139393
+    authors: Tyler Chang, Catherine Arnett, Abdelrahman Sadallah, Abdelrahman Eldesokey, Abeer Kashar, Daud Abolade, Abosede G Olanihun, Adam Labaran M, Adhikarimayum Meerajita Sharma, Aditi Gupta, Adril P Merin, Adwoa A Bremang, Afitab Iyigun, Afonso Simplício, Ahmed Essouaied, Aicha Chorana, Akhil Eppa, Akintunde Oladipo, Akriti Kuri, Akshay Ramesh, Aleksei Dorkin, Alfred M Kondoro, Alham Aji, Ali E Çetintaş, Allan Hanbury, Alp Niksarli, Alvaro Arroyo, Amin Bajand, Amol Khanna, Ana Chkhaidze, Ana C Condez, Anamaria Roberta Hartl, Andiswa Mkhonto, Andrew Hoblitzell, Angelos Poulis, Anirban Majumder, Anjali Chaudhary, Anna Vacalopoulou, Annika Simonsen, Anton Kovalev, Anupam Nayak, Ashvanth.S, Ayodeji Lana, Ayu Purwarianti, Bashar Alhafni, C. Benedict C. Busole, Bernard Ghanem, Bharti Nathani, Biljana Stojanovska Đurić, Ogundipe B Funmilola, Bolaotan Agbonile, Bruce Torres Fischer, Burak Tutar, Burcu Çınar, Cade Kane, Can Udomcharoenchaikit, Chadi Helwe, Cecilia Liu, Chiamaka G Nwokolo, Christopher Homan, Clément Sampebgo, Cristina España-Bonet, Cynthia Amol, Daeyeop Lee, Dan Saattrup Smart, Dana Arad, Daniil Dzenhaliou, Dasol Choi, David Liu, David Semedo, David Anugraha, OLAOYE D Oluwaseun, Deborah Popoola, Deividas Mataciunas, Dennis Asamoah Owusu, Dhyuthy Krishna Kumar, Diogo Tavares, Diogo Glória-Silva, Divyanshu Goyal, DongGeon Lee, Estefany Kelly Buchanan, Ebele N Anajemba, Ngozi G Egonu, Elias Herranen, Eman Nisar, Emile Anand, Emuobonuvie M Ajiboye, Eryawan P Yulianrifat, Esther Adenuga, Ewa Rudnicka, Faith O Itiola, Fareeha Fayyaz Sheikh, Fathima Thekkekara, Fatima Haouari, Faustin NSENGIYUMVA, Fenal A Ilasariya, Filbert A Tjiaranata, Firas Laakom, Francesca Grasso, Francesco Periti, Francesco Orabona, Gbenga K Solomon, Genta Winata, Nghia G Ngo, Gloria Udhedhe-oze, Gonçalo Vinagre, Gopi N Challagolla, Gorka Urbizu-Garmendia, Gouthami Vadithya, Guijin Son, Gyan S Mohapatra, Hafeez Ullah, Hafsteinn Einarsson, Hai Hu, Hamidreza Saffari, Hamza Zaidi, Haopeng Zhang, Harethah Abu Shairah, Hele-Andra Kuulmets, Hitesh Patel, Houda Bouamor, Hwanjo Yu, Iben N Debess, İbrahim Ethem Deveci, Ikhlasul A Hanif, Ikhyun Cho, Inês Vieira, Inês Calvo, Ismail O Daud, Yusuf I Abayomi, Itay Itzhak, Ivan Zhelyazkov, Ivan Belashkin, Ivan Spada, Jacob Brinton, Jafar Isbarov, Jaka Čibej, Jan Kocon, Jan Cuhel, Jauza A Krito, Jebish Purbey, Jennifer Za, Jennifer Mickel, Jenny Kunz, Jessica Ratovondranto, Jeyarajalingam Varsha, Jihae Jeong, Jimena T Dávalos, Jinu Lee, Joao Magalhaes, John S Yi, Jongin Kim, Joseph Chataignon, Joseph Marvin Imperial, Jubeerathan Thevakumar, Judith Land, Iuliia Alekseenko, Jiang Junchen, Jungwhan Kim, Kairit Sirts, Kamesh R, Kanda Patrick Tshinu, Kätriin Kukk, Kaustubh Ponkshe, Kavsar Huseynova, Ke He, Kenneth Enevoldsen, Kent J Alvarez, Kerem Zaman, Khalil Mrini, Kian Kyars, Komal Gour, Krishnakumar Lainitha, Krister Kruusmaa, Kunal Mukherjee, Kusum Chouhan, Laura Castro, Laura M Porrino-Moscoso, Lenny S Nzambi, Leshem Choshen, Lilja Øvrelid, Lisa Alazraki, Lovina Ehimen-Ugbede, Luheerathan Thevakumar, Luxshan Thavarasa, Mamadou K KEITA, Mansi Jangid, Marco De Santis, Marcos Garcia, Marek Suppa, Mariam D'Ciofalo, Marii Ojastu, Marium Atta, Maryam Sikander, Maximos Skandalis, Mehak Soomro, Mehmet İlteriş Bozkurt, Melaku Bayu, Menan Velayuthan, Michael Leventhal, Michał Marcińczuk, Mina Almasi, Mirna Potočnjak, Mithil Bangera, Mohammadamin Shafiei, MOHIBA ANSARI, Mridul Sharma, Mrityunjaya Indoria, Mughees U Rehman, Muhammad Ravi Shulthan Habibi, Murat B Kınay, Nada Galant, Naina S Rathore, Narada Maugin, Nathalie H Norman, Nicholas Kluge Corrêa, Nikola Ljubešić, Nirmal Thomas, Nisansa de Silva, Nisheeth Joshi, Nitish Ponkshe, Nizar Habash, Nneoma C Udeze, Noel Thomas, Noémi Ligeti-Nagy, Odunayo Ogundepo, Odunayo K Buliaminu, God'spraise Okechukwu, Olanrewaju Samuel, Olga Snissarenko, Onyinye A Chiemezie, Orkun Kınay, osman tursun, Pablo Rodríguez, Pablo Gamallo, Pedro Valente, Peter Rupnik, Philip O. EKIUGBO, Prakhar Agarwal, Prokopis Prokopidis, Quadri Yahya, Rachele Mignone, Raghav Singhal, Rahul Raja, Ram Mohan Rao Kadiyala, Raphaël Merx, Rasmus Larsen, Ratnavel Rajalakshmi, Rishav Ghosh, Romina Oji, Rui P Guerra, Rushikesh Zawar, Sa'ad N Bashir, Saeed Alzaabi, Sahil Sandeep, Sai Sandeep Kantareddy, Saleha Muzammil, Salsabila Z Pranida, Sam Buchanan, Samuel Rutunda, Sander Land, Sarah Sulollari, Sardar Ali, Kengatharaiyer Sarveswaran, Saulius Tautvaisas, Sayambhu Sen, Sayantani Banerjee, Sebastien Diarra, Sewoong Lee, Shaan Shah, Shankar Venkitachalam, Sharifa Djurabaeva, Sharon Ibejih, Shivanya S Dutta, Siddhant Gupta, Silvia P Suárez, Sina Ahmadi, Sivasuthan Sukumar, Siyuan Song, Sokratis Sofianopoulos, Sona E Simon, Sonja Benčina, Sophie Gvasalia, Sphurti K More, Spyridon Konstantinos Dragazis, Stefan Milosavljević, Stephan Kaufhold, AlRashed, Surangika Ranathunga, Taiga Someya, Taja Kuzman Pungeršek, Tal Haklay, Tasi'u Jibril, Tatsuya Aoyama, Tea Abashidze, Terenz Jomar Dela Cruz, Terra Blevins, Themistoklis Nikas, Theresa D Idoko, Tilek Chubakov, Tina Munda, Tobiloba Moses Owoeye, Tommaso Gargiani, Uni Johannesen, Vallerie A Putra, Vanya BK, Varvara Arzt, Vasily Konovalov, Vasudevan Nedumpozhimana, Viktória Ondrejová, Viktoryia Horbik, Vuk Dinić, Walelign Sewunetie, Winston Wu, Xiaojing Zhao, Yacouba Diarra, Yaniv Nikankin, Yash Mathur, Yash Bagla, Yeshil Bangera, Yixi Chen, Yiyuan Li, Yolanda Xavier, Yonatan Belinkov, Zaid Alyafeai, Zhengyang Shan, Zhi Rui Tam, Zilu Tang, Zuzana Nadova, Baber Abbasi, Stella Biderman, David Stap, Duygu Ataman, Fabian D Schmidt, Hila Gonen, Jiayi Wang, David Adelani
+    authors_head: Tyler Chang, Catherine Arnett, Abdelrahman Sadallah, Abdelrahman Eldesokey, Abeer Kashar, Daud Abolade, Abosede G Olanihun, Adam Labaran M, Adhikarimayum Meerajita Sharma, Aditi Gupta
+    authors_rest: Adril P Merin, Adwoa A Bremang, Afitab Iyigun, Afonso Simplício, Ahmed Essouaied, Aicha Chorana, Akhil Eppa, Akintunde Oladipo, Akriti Kuri, Akshay Ramesh, Aleksei Dorkin, Alfred M Kondoro, Alham Aji, Ali E Çetintaş, Allan Hanbury, Alp Niksarli, Alvaro Arroyo, Amin Bajand, Amol Khanna, Ana Chkhaidze, Ana C Condez, Anamaria Roberta Hartl, Andiswa Mkhonto, Andrew Hoblitzell, Angelos Poulis, Anirban Majumder, Anjali Chaudhary, Anna Vacalopoulou, Annika Simonsen, Anton Kovalev, Anupam Nayak, Ashvanth.S, Ayodeji Lana, Ayu Purwarianti, Bashar Alhafni, C. Benedict C. Busole, Bernard Ghanem, Bharti Nathani, Biljana Stojanovska Đurić, Ogundipe B Funmilola, Bolaotan Agbonile, Bruce Torres Fischer, Burak Tutar, Burcu Çınar, Cade Kane, Can Udomcharoenchaikit, Chadi Helwe, Cecilia Liu, Chiamaka G Nwokolo, Christopher Homan, Clément Sampebgo, Cristina España-Bonet, Cynthia Amol, Daeyeop Lee, Dan Saattrup Smart, Dana Arad, Daniil Dzenhaliou, Dasol Choi, David Liu, David Semedo, David Anugraha, OLAOYE D Oluwaseun, Deborah Popoola, Deividas Mataciunas, Dennis Asamoah Owusu, Dhyuthy Krishna Kumar, Diogo Tavares, Diogo Glória-Silva, Divyanshu Goyal, DongGeon Lee, Estefany Kelly Buchanan, Ebele N Anajemba, Ngozi G Egonu, Elias Herranen, Eman Nisar, Emile Anand, Emuobonuvie M Ajiboye, Eryawan P Yulianrifat, Esther Adenuga, Ewa Rudnicka, Faith O Itiola, Fareeha Fayyaz Sheikh, Fathima Thekkekara, Fatima Haouari, Faustin NSENGIYUMVA, Fenal A Ilasariya, Filbert A Tjiaranata, Firas Laakom, Francesca Grasso, Francesco Periti, Francesco Orabona, Gbenga K Solomon, Genta Winata, Nghia G Ngo, Gloria Udhedhe-oze, Gonçalo Vinagre, Gopi N Challagolla, Gorka Urbizu-Garmendia, Gouthami Vadithya, Guijin Son, Gyan S Mohapatra, Hafeez Ullah, Hafsteinn Einarsson, Hai Hu, Hamidreza Saffari, Hamza Zaidi, Haopeng Zhang, Harethah Abu Shairah, Hele-Andra Kuulmets, Hitesh Patel, Houda Bouamor, Hwanjo Yu, Iben N Debess, İbrahim Ethem Deveci, Ikhlasul A Hanif, Ikhyun Cho, Inês Vieira, Inês Calvo, Ismail O Daud, Yusuf I Abayomi, Itay Itzhak, Ivan Zhelyazkov, Ivan Belashkin, Ivan Spada, Jacob Brinton, Jafar Isbarov, Jaka Čibej, Jan Kocon, Jan Cuhel, Jauza A Krito, Jebish Purbey, Jennifer Za, Jennifer Mickel, Jenny Kunz, Jessica Ratovondranto, Jeyarajalingam Varsha, Jihae Jeong, Jimena T Dávalos, Jinu Lee, Joao Magalhaes, John S Yi, Jongin Kim, Joseph Chataignon, Joseph Marvin Imperial, Jubeerathan Thevakumar, Judith Land, Iuliia Alekseenko, Jiang Junchen, Jungwhan Kim, Kairit Sirts, Kamesh R, Kanda Patrick Tshinu, Kätriin Kukk, Kaustubh Ponkshe, Kavsar Huseynova, Ke He, Kenneth Enevoldsen, Kent J Alvarez, Kerem Zaman, Khalil Mrini, Kian Kyars, Komal Gour, Krishnakumar Lainitha, Krister Kruusmaa, Kunal Mukherjee, Kusum Chouhan, Laura Castro, Laura M Porrino-Moscoso, Lenny S Nzambi, Leshem Choshen, Lilja Øvrelid, Lisa Alazraki, Lovina Ehimen-Ugbede, Luheerathan Thevakumar, Luxshan Thavarasa, Mamadou K KEITA, Mansi Jangid, Marco De Santis, Marcos Garcia, Marek Suppa, Mariam D'Ciofalo, Marii Ojastu, Marium Atta, Maryam Sikander, Maximos Skandalis, Mehak Soomro, Mehmet İlteriş Bozkurt, Melaku Bayu, Menan Velayuthan, Michael Leventhal, Michał Marcińczuk, Mina Almasi, Mirna Potočnjak, Mithil Bangera, Mohammadamin Shafiei, MOHIBA ANSARI, Mridul Sharma, Mrityunjaya Indoria, Mughees U Rehman, Muhammad Ravi Shulthan Habibi, Murat B Kınay, Nada Galant, Naina S Rathore, Narada Maugin, Nathalie H Norman, Nicholas Kluge Corrêa, Nikola Ljubešić, Nirmal Thomas, Nisansa de Silva, Nisheeth Joshi, Nitish Ponkshe, Nizar Habash, Nneoma C Udeze, Noel Thomas, Noémi Ligeti-Nagy, Odunayo Ogundepo, Odunayo K Buliaminu, God'spraise Okechukwu, Olanrewaju Samuel, Olga Snissarenko, Onyinye A Chiemezie, Orkun Kınay, osman tursun, Pablo Rodríguez, Pablo Gamallo, Pedro Valente, Peter Rupnik, Philip O. EKIUGBO, Prakhar Agarwal, Prokopis Prokopidis, Quadri Yahya, Rachele Mignone, Raghav Singhal, Rahul Raja, Ram Mohan Rao Kadiyala, Raphaël Merx, Rasmus Larsen, Ratnavel Rajalakshmi, Rishav Ghosh, Romina Oji, Rui P Guerra, Rushikesh Zawar, Sa'ad N Bashir, Saeed Alzaabi, Sahil Sandeep, Sai Sandeep Kantareddy, Saleha Muzammil, Salsabila Z Pranida, Sam Buchanan, Samuel Rutunda, Sander Land, Sarah Sulollari, Sardar Ali, Kengatharaiyer Sarveswaran, Saulius Tautvaisas, Sayambhu Sen, Sayantani Banerjee, Sebastien Diarra, Sewoong Lee, Shaan Shah, Shankar Venkitachalam, Sharifa Djurabaeva, Sharon Ibejih, Shivanya S Dutta, Siddhant Gupta, Silvia P Suárez, Sina Ahmadi, Sivasuthan Sukumar, Siyuan Song, Sokratis Sofianopoulos, Sona E Simon, Sonja Benčina, Sophie Gvasalia, Sphurti K More, Spyridon Konstantinos Dragazis, Stefan Milosavljević, Stephan Kaufhold, AlRashed, Surangika Ranathunga, Taiga Someya, Taja Kuzman Pungeršek, Tal Haklay, Tasi'u Jibril, Tatsuya Aoyama, Tea Abashidze, Terenz Jomar Dela Cruz, Terra Blevins, Themistoklis Nikas, Theresa D Idoko, Tilek Chubakov, Tina Munda, Tobiloba Moses Owoeye, Tommaso Gargiani, Uni Johannesen, Vallerie A Putra, Vanya BK, Varvara Arzt, Vasily Konovalov, Vasudevan Nedumpozhimana, Viktória Ondrejová, Viktoryia Horbik, Vuk Dinić, Walelign Sewunetie, Winston Wu, Xiaojing Zhao, Yacouba Diarra, Yaniv Nikankin, Yash Mathur, Yash Bagla, Yeshil Bangera, Yixi Chen, Yiyuan Li, Yolanda Xavier, Yonatan Belinkov, Zaid Alyafeai, Zhengyang Shan, Zhi Rui Tam, Zilu Tang, Zuzana Nadova, Baber Abbasi, Stella Biderman, David Stap, Duygu Ataman, Fabian D Schmidt, Hila Gonen, Jiayi Wang, David Adelani
+    authors_more: 327
+    berkeley_authors: Jennifer Mickel, Sam Buchanan
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=TGSeFxFoPi
+    first_at: Wednesday, Sydney Poster Session 4
+  p153546:
+    title: Fine-tuning speech models on slow fMRI improves prediction for fast ECoG
+    url: https://neurips.cc/virtual/2026/poster/153546
+    authors: Aditya R Vaidya, Richard Antonello, Alexander Huth
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=KZUkyYypaw
+    first_at: Wednesday, Sydney Poster Session 4
+  p149768:
+    title: 'World Motion Models: Flexible Sequence Modeling of SE(3) Trajectories'
+    url: https://neurips.cc/virtual/2026/poster/149768
+    authors: Jiahui Lei, Qianqian Wang, Trevor Darrell, Angjoo Kanazawa
+    tier: Spotlight
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=nTTIRxpVbW
+    first_at: Wednesday, Sydney Poster Session 4
+  p149939:
+    title: 'Large Discrete Policy: Advancing Explicit Behavior Modeling with Stochastic Iterative Scoring'
+    url: https://neurips.cc/virtual/2026/poster/149939
+    authors: Zhenxin Li, Nadine Chang, Xinglong Sun, Jingde Chen, Wenhao Yao, Zi Wang, Maying Shen, Yu-Gang Jiang, Zuxuan Wu, Shiyi Lan, Jose M. Alvarez
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=m3o019KH6Z
+    first_at: Wednesday, Sydney Poster Session 4
+  p150012:
+    title: 'Teaching Video Generators to Remember: Eliciting Dynamic Memory for Out-of-Sight State Evolution'
+    url: https://neurips.cc/virtual/2026/poster/150012
+    authors: Tianshuo Xu, Yichen Xie, Depu Meng, Chensheng Peng, Quentin HERAU, Bo Jiang, yihan hu, Wei Zhan
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=lRGzNHEyVe
+    first_at: Wednesday, Sydney Poster Session 4
+  p153340:
+    title: Do We Really Need Diffusion for Generative Object Detection? A Minimal Prototype Perspective
+    url: https://neurips.cc/virtual/2026/poster/153340
+    authors: Yu Hong, Xiaosong Jia, Yihan Wang, Wenlong Liao, Tao He, Junchi Yan
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=M42HRdwz6B
+    first_at: Wednesday, Sydney Poster Session 4
+  p154656:
+    title: 'MixForensics: Blend Before You Encode for Generalizable AI-Generated Video Detection'
+    url: https://neurips.cc/virtual/2026/poster/154656
+    authors: Ruiqi Liu, ZiAn Wang, Ruoxin Chen, Xuehai Bai, Manni Cui, Ziheng Qin, Zhiyuan Yan, Shu Wu, Wenhao Wang
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=BzzvL3RHzi
+    first_at: Wednesday, Sydney Poster Session 4
+  p155889:
+    title: 'SPECS: Faster Test-Time Scaling through Speculative Drafts and Dynamic Switching'
+    url: https://neurips.cc/virtual/2026/poster/155889
+    authors: Mert Cemri, Nived Rajaraman, Rishabh Tiwari, Xiaoxuan Liu, Kurt Keutzer, Ion Stoica, Kannan Ramchandran, Ahmad Beirami, Ziteng Sun
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=24r1YmB7zX
+    first_at: Wednesday, Sydney Poster Session 4
+  p156136:
+    title: 'AsyncOPD: How Stale Can On-Policy Distillation Be?'
+    url: https://neurips.cc/virtual/2026/poster/156136
+    authors: Wonjun Kang, Kevin Galim, Seunghyuk Oh, Minjun Kang, Sanghyun Park, Donghoon Kim, Minjae Lee, Minseo Kim, Rishabh Tiwari, Yuchen Zeng, HYUNG IL KOO, Kangwook Lee
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=09mcfBxsZ4
+    first_at: Wednesday, Sydney Poster Session 4
+  p155548:
+    title: 'RCSTAT: A Statistical Framework of Relative Contextualization in Transformers'
+    url: https://neurips.cc/virtual/2026/poster/155548
+    authors: Debabrata Mahapatra, Shubham Agarwal, Apoorv Saxena, Subrata Mitra
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=4kHWCwyprC
+    first_at: Wednesday, Sydney Poster Session 4
+  p155107:
+    title: 'VGB for Masked Diffusion Model: Efficient Test-time Scaling for Reward Satisfaction and Sample Editing'
+    url: https://neurips.cc/virtual/2026/poster/155107
+    authors: Kijung Jeon, Thuy-Duong Vuong, Molei Tao
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=8La5KkmM0T
+    first_at: Wednesday, Sydney Poster Session 4
+  p138924:
+    title: 'BioSafetyBench: Agentic Evaluation for Bio-AI Safety'
+    url: https://neurips.cc/virtual/2026/poster/138924
+    authors: Yang Cao, Xiaogeng Liu, Shengchao Liu, Chaowei Xiao
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=wblptYeXga
+    first_at: Wednesday, Sydney Poster Session 4
+  p139753:
+    title: Aligning Language Model Benchmarks with Pairwise Preferences
+    url: https://neurips.cc/virtual/2026/poster/139753
+    authors: Marco Gutierrez, Xinyi Leng, Hannah Chen, Jonathan Richard Schwarz, Ahmed Alaa, Tom Hartvigsen
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=6gX1eKoDVX
+    first_at: Wednesday, Paris Poster Session 1
+  p139677:
+    title: Evaluating Multimodal Narrative Understanding of Popular Hollywood Films
+    url: https://neurips.cc/virtual/2026/poster/139677
+    authors: David Bamman, Kent K Chang, Allison Cooper, Juishan Hsu, Reina Kushihashi, Madison Mar, Arnav Podichetty, Rachael G Samberg, Ipek N Sancak, Yuhan Shao
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=Awura1yDmq
+    first_at: Wednesday, Paris Poster Session 1
+  p155877:
+    title: 'The Grounding Gap: How LLMs Anchor the Meaning of Abstract Concepts Differently from Humans'
+    url: https://neurips.cc/virtual/2026/poster/155877
+    authors: Odysseas S. Chlapanis, Orfeas Menis Mastromichalakis, Christos H Papadimitriou
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=2A5nwxbEz2
+    first_at: Wednesday, Paris Poster Session 2
+  p152869:
+    title: 'P-EAGLE: Parallel-Drafting EAGLE with Scalable Training'
+    url: https://neurips.cc/virtual/2026/poster/152869
+    authors: Xin Huang, Mude Hui, Jaime Campos Salas, Yue Sun, Nathan Pemberton, Ashish Khetan, Xiang song, George Karypis
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=PlnpZsdFsg
+    first_at: Wednesday, Paris Poster Session 2
+  p151310:
+    title: Balancing Frequencies and Pixels in Flow Matching
+    url: https://neurips.cc/virtual/2026/poster/151310
+    authors: Lucas Degeorge, Paul Couairon, Arijit Ghosh, Alexei Efros, David Picard, Vicky Kalogeiton
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=bR1U2URUlk
+    first_at: Wednesday, Paris Poster Session 2
+  p148758:
+    title: 'Surflo: Consistent 3D Surface Flow Model with Global State'
+    url: https://neurips.cc/virtual/2026/poster/148758
+    authors: Antoine Guedon, Shu Nakamura, Nicolas Dufour, Jiahui Lei, Ko Nishino, Angjoo Kanazawa
+    tier: Oral
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=vGEOI5LZ5X
+    first_at: Wednesday, Paris Poster Session 2
+  p150280:
+    title: RubiConv - Efficient Boundary-Respecting Convolutions
+    url: https://neurips.cc/virtual/2026/poster/150280
+    authors: Linda Friso, Annie Marsden, Xinyi Chen, Arushi Gupta, Peter Bartlett, Mark Braverman, Elad Hazan
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=jKgfNj6zXV
+    first_at: Wednesday, Paris Poster Session 2
+  p139475:
+    title: 'SlackBench: Benchmarking Agents on Collaborative Projects Grounded in Real Code Repositories'
+    url: https://neurips.cc/virtual/2026/poster/139475
+    authors: Mingxuan (Aldous) Li, Huanzhi Mao, Ruitao Zheng, Jarod Stanbury James, Yunze Li, Natanya Anderson, Joseph Gonzalez, Alex Dimakis
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=Nc9EWtWWx4
+    first_at: Wednesday, Atlanta Poster Session 1
+  p140121:
+    title: Long-Context Language Models Require Extreme Sparsity in Context Dimension
+    url: https://neurips.cc/virtual/2026/poster/140121
+    authors: Prithvi Dixit, Sahil Joshi, Agniva Chowdhury, Anshumali Shrivastava, Joseph Gonzalez, Ion Stoica, Kumar Krishna Agrawal, Aditya Desai
+    track: Position Paper Track
+    track_id: position
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=1Zx0QQnAfD
+    first_at: Wednesday, Atlanta Poster Session 1
+  p155595:
+    title: 'Transformers Provably Learn Graph Search: Training Dynamics and the Exponential Power of Depth'
+    url: https://neurips.cc/virtual/2026/poster/155595
+    authors: Xutao Ma, Somayeh Sojoudi
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=4QZv5tGC5T
+    first_at: Wednesday, Atlanta Poster Session 1
+  p153280:
+    title: Sublinear Time Quantum Sensitivity Sampling
+    url: https://neurips.cc/virtual/2026/poster/153280
+    authors: Zhao Song, David Woodruff, Lichen Zhang
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=MR3GKoOm6C
+    first_at: Wednesday, Atlanta Poster Session 1
+  p148429:
+    title: 'Gradient Descent on Two ReLU Neurons: Global Landscape and Bifurcation Dynamics'
+    url: https://neurips.cc/virtual/2026/poster/148429
+    authors: Binghua Li, Mengzhe Li, Denny Wu, Tianhao Wang
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=xtpMOeOcPq
+    first_at: Wednesday, Atlanta Poster Session 1
+  p148933:
+    title: On Neural Scaling Laws for Weather Emulation through Continual Training
+    url: https://neurips.cc/virtual/2026/poster/148933
+    authors: Shashank Subramanian, Alexander Kiefer, Arnur Nigmetov, Amir Gholami, Dmitriy Morozov, Michael Mahoney
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=u9jpPYohUA
+    first_at: Wednesday, Atlanta Poster Session 1
+  p149897:
+    title: Do Reasoning LLMs Refuse What They Infer in Long Contexts?
+    url: https://neurips.cc/virtual/2026/poster/149897
+    authors: Yu Fu, Haz Sameen Shahgir, Zhipeng Wei, Huanli Gong, N. Benjamin Erichson, Yue Dong
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=mPkcux3knp
+    first_at: Wednesday, Atlanta Poster Session 1
+  p139071:
+    title: 'TherapyGym: Evaluating and Aligning Clinical Fidelity and Safety in Therapy Chatbots'
+    url: https://neurips.cc/virtual/2026/poster/139071
+    authors: Fangrui Huang, Souhad Chbeir, Arpandeep Khatua, Sheng Wang, Sijun Tan, Kenan Ye, Lillian A Bailey, Merryn Daniel, Ryan Louie, Sanmi Koyejo, Ehsan Adeli
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=mzFFA3ZcQd
+    first_at: Wednesday, Atlanta Poster Session 1
+  p139262:
+    title: 'ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks?'
+    url: https://neurips.cc/virtual/2026/poster/139262
+    authors: Zhun Wang, Nico Schiller, Hongwei Li, Srijiith S Narayana, Milad Nasr, Nicholas Carlini, Xiangyu Qi, Eric Wallace, Elie Bursztein, Luca Invernizzi, Kurt Thomas, Yan Shoshitaishvili, Wenbo Guo, Jingxuan He, Thorsten Holz, Dawn Song
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=bHDry6csia
+    first_at: Wednesday, Atlanta Poster Session 1
+  p152757:
+    title: The Power of a Random Sample in Online Algorithms
+    url: https://neurips.cc/virtual/2026/poster/152757
+    authors: Omer Wasim, Sami Davies, Shallu Tomer, Rathish Das
+    tier: Oral
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=QaYdB3AQtP
+    first_at: Wednesday, Atlanta Orals 1B
+  p153721:
+    title: 'I-PTC: Interactive Programmatic Tool Calling for Stateful Tool-Augmented Agents'
+    url: https://neurips.cc/virtual/2026/poster/153721
+    authors: Huanzhi Mao, Chengkun Cao, Shuo Yuan, Joseph Gonzalez
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=JGKsz3cGPf
+    first_at: Wednesday, Atlanta Poster Session 2
+  p151737:
+    title: 'BenchEvolver: Frontier Task Synthesis Via Solution-Centric Evolution'
+    url: https://neurips.cc/virtual/2026/poster/151737
+    authors: Yangzhen Wu, Aaron Li, Wenjie Ma, Li Cao, Ziheng Zhou, Mert Cemri, Shu Liu, Yuran Xiu, Chenxiao Yan, Haikun Zhao, Bin Yu, Ion Stoica, Dawn Song
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=YT5exYsQq0
+    first_at: Wednesday, Atlanta Poster Session 2
+  p150949:
+    title: Nearest-Neighbor Radii under Dependent Sampling
+    url: https://neurips.cc/virtual/2026/poster/150949
+    authors: Yuanyuan Gao, Yilong Hou, Zhexiao Lin
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=e6OkacBDBI
+    first_at: Wednesday, Atlanta Poster Session 2
+  p155794:
+    title: Fast Accurate Quantum Monte Carlo without Metropolis Adjustment
+    url: https://neurips.cc/virtual/2026/poster/155794
+    authors: Reuben Cohn-Gordon, Gabriel Pescia, Sumner N Hearth, Jakob Robnik, Uros Seljak, Peter Lunts
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=2qZHSkdQpV
+    first_at: Wednesday, Atlanta Poster Session 2
+  p148959:
+    title: 'Reject, Resample, Repeat: Understanding Parallel Reasoning in Language Model Inference'
+    url: https://neurips.cc/virtual/2026/poster/148959
+    authors: Noah Golowich, Fan Chen, Dhruv Rohatgi, Raghav Singhal, Carles Domingo i Enrich, Dylan J Foster, Akshay Krishnamurthy
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=tsudCyj5ju
+    first_at: Wednesday, Atlanta Poster Session 2
+  p152039:
+    title: 'GenEnv: Difficulty-Aligned Co-Evolution Between LLM Agents and Environment Simulators'
+    url: https://neurips.cc/virtual/2026/poster/152039
+    authors: Jiacheng Guo, Ling Yang, Peter Chen, Qixin Xiao, Yinjie Wang, Xinzhe Juan, Ke Shen, Mengdi Wang
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=W0Cx9tJ1x9
+    first_at: Wednesday, Atlanta Poster Session 2
+  p139017:
+    title: 'Precise Debugging Benchmark: Is Your LLM Debugging or Regenerating Code?'
+    url: https://neurips.cc/virtual/2026/poster/139017
+    authors: Miaosen Chai, Wang B Zhu, Shangshang Wang, Yejia Liu, Song Bian, Honghua Dong, Willie Neiswanger, Robin Jia
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=qBuOrD12Mv
+    first_at: Wednesday, Atlanta Poster Session 2
+  p150382:
+    title: Learning to Follow In-Context Watermark Instructions via Self-Distillation
+    url: https://neurips.cc/virtual/2026/poster/150382
+    authors: Yepeng Liu, Tianyi Chen, Xuandong Zhao, Dawn Song, Yuheng Bu
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=iRs3boK4tO
+    first_at: Wednesday, Atlanta Poster Session 2
+  p152469:
+    title: Is Decentralized LLM Agent RL Robust to Heterogeneity? An Asymmetric Tale
+    url: https://neurips.cc/virtual/2026/poster/152469
+    authors: Canyu Chen, Kangyu Zhu, Zhaorun Chen, Zhanhui Zhou, Shizhe Diao, Yiping Lu, Tian Li, Manling Li, Dawn Song
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=SsF2kYJfYC
+    first_at: Wednesday, Atlanta Poster Session 2
+  p151963:
+    title: 'Flash-KMeans: Fast and Memory-Efficient Exact K-Means'
+    url: https://neurips.cc/virtual/2026/poster/151963
+    authors: Shuo Yang, Haocheng Xi, Yilong Zhao, Muyang Li, Xiaoze Fan, Jintao Zhang, Han Cai, Yujun Lin, Xiuyu Li, Kurt Keutzer, Song Han, Chenfeng Xu, Ion Stoica
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=WVswOFOoe5
+    first_at: Wednesday, Atlanta Poster Session 2
+  p139626:
+    title: 'MLS-Bench: A Holistic and Rigorous Assessment of AI Systems on Building Better AI'
+    url: https://neurips.cc/virtual/2026/poster/139626
+    authors: Bohan Lyu, Yucheng Yang, Siqiao Huang, Jiaru Zhang, Qixin Xu, Xinghan Li, Xinyang Han, Yicheng Zhang, Huaqing Zhang, Runhan Huang, Kaicheng Yang, Zitao Chen, Wentao Guo, Junlin Yang, Xinyue Ai, Wenhao Chai, Yadi Cao, Ziran Yang, Kun Wang, Dapeng Jiang, Huan-ang Gao, Shange Tang, Chengshuai Shi, Simon Du, Max Simchowitz, Jiantao Jiao, Dawn Song, Chi Jin
+    tier: Oral
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=EaF7FneBfZ
+    first_at: Wednesday, Atlanta Poster Session 2
+  p155558:
+    title: Free Decompression with Algebraic Spectral Curves
+    url: https://neurips.cc/virtual/2026/poster/155558
+    authors: Siavash Ameli, Chris van der Heide, Liam Hodgkinson, Michael Mahoney
+    tier: Oral
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=4fadvXVZXs
+    first_at: Thursday, Sydney Poster Session 5
+  p139163:
+    title: 'Frontier-Eng: Benchmarking Self-Evolving Agents on Real-World Engineering with Generative Optimization'
+    url: https://neurips.cc/virtual/2026/poster/139163
+    authors: Dapeng Jiang, Yizhe Chi, Kaisen Yang, Tianwei Luo, Boshi Zhang, Deyao Hong, Dianqiao Lei, Yifan Zhou, Weiyang Jin, Xiaoyan Fan, Han Hao, Zhe Cao, Qian Houde, Qingle Liu, Bohan Lyu, Bowen Wang, Situ Wang, Youjie Zheng, Bingxiang He, Eren Cai, Calvin Xiao, Qinhuai Na
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=hXNx575zFR
+    first_at: Thursday, Sydney Poster Session 5
+  p154324:
+    title: Extracting Search Trees from LLM Reasoning Traces Reveals Myopic Planning
+    url: https://neurips.cc/virtual/2026/poster/154324
+    authors: Sixing Chen, Ji-An Li, Saner Cakir, Sinan Akcali, Kayla Lee, Marcelo G Mattar
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=EWoL9QIbhS
+    first_at: Thursday, Sydney Poster Session 5
+  p148601:
+    title: Inadvertent Context Leakage in Language Models
+    url: https://neurips.cc/virtual/2026/poster/148601
+    authors: Jaiden Fairoze, Neal Mangaokar, Kamalika Chaudhuri, Sanjam Garg, Saeed Mahloujifar
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=wWnXkSFoza
+    first_at: Thursday, Sydney Poster Session 5
+  p149001:
+    title: 'Beyond the Training Distribution: Evaluating Predictions Under Distribution Shift and Selection Bias'
+    url: https://neurips.cc/virtual/2026/poster/149001
+    authors: Annie Ulichney, Amanda L Coston
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=tZ71MZ096G
+    first_at: Thursday, Sydney Poster Session 5
+  p148914:
+    title: 'Assistive Dueling Bandits: No-Regret Algorithms for Assisting No-Regret Users'
+    url: https://neurips.cc/virtual/2026/poster/148914
+    authors: Mark Bedaywi, Cassidy Laidlaw, Austin Tripp, Nika Haghtalab
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=uEhuh3zcvR
+    first_at: Thursday, Sydney Poster Session 5
+  p139270:
+    title: 'Continual Learning Bench: Evaluating Frontier AI Systems in Real-World Stateful Environments'
+    url: https://neurips.cc/virtual/2026/poster/139270
+    authors: Parth Asawa, Christopher M Glaze, Gabriel Orlanski, Ramya Ramakrishnan, Benji Xu, Asim Biswal, Vincent Chen, Frederic Sala, Matei A Zaharia, Joseph Gonzalez
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=ajW4TqUrCd
+    first_at: Thursday, Sydney Poster Session 5
+  p150162:
+    title: Online Quantile Omniprediction for Proper Losses
+    url: https://neurips.cc/virtual/2026/poster/150162
+    authors: Hyunsuk Kim, Isaac Gibbs, Michael Mahoney, Ryan Tibshirani
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=kCmdx0LpMU
+    first_at: Thursday, Sydney Poster Session 5
+  p139226:
+    title: 'PitchBench: Measuring Pitch Hearing in Audio-Language Models'
+    url: https://neurips.cc/virtual/2026/poster/139226
+    authors: Milan Liessens Dujardin, Song-Ze Yu, Craver C Thomas-Smith, David Chan, Karina Nguyen
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=dlSvqHjTE4
+    first_at: Thursday, Sydney Poster Session 5
+  p149925:
+    title: What Is Worth Representing? Representational Empowerment for Continual Model Construction
+    url: https://neurips.cc/virtual/2026/poster/149925
+    authors: Fei Dai, Hanqi Zhou, Alison Gopnik, Charley M Wu
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=m9oKQZGDlw
+    first_at: Thursday, Sydney Poster Session 5
+  p152770:
+    title: 'Learning the Entropic Relaxation: Stable Coarse-Grid Emulation with Neural Discrete Equilibrium'
+    url: https://neurips.cc/virtual/2026/poster/152770
+    authors: Jose Antonio Lara Benitez, Kareem Hegazy, Anastasis Kratsios, Ivan Dokmanić, Maarten V. de Hoop, Michael Mahoney
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=QVYzAlckz5
+    first_at: Thursday, Sydney Poster Session 5
+  p155778:
+    title: 'GramStatTexNet: Efficient, Interpretable, and Neuro-Inspired Texture Analysis-by-Synthesis'
+    url: https://neurips.cc/virtual/2026/poster/155778
+    authors: Vasha DuTell, Zeyu Yun, Anne Harrington, Yuan Sheng Fang, Mark Hamilton, Christian Koevesdi, Edward Adelson, Bill Freeman, Ruth Rosenholtz
+    tier: Spotlight
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=2wrNMRgCc2
+    first_at: Thursday, Sydney Poster Session 5
+  p155192:
+    title: Resolving Representation Ambiguity in Feedforward Novel View Synthesis Transformer via Semantic-Spatial Decoupling
+    url: https://neurips.cc/virtual/2026/poster/155192
+    authors: Yihang Wu, Yihang Sun, Shaofeng Zhang, Zuxuan Wu, Junchi Yan, Xiaosong Jia, Yu-Gang Jiang
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=7aQyn669sE
+    first_at: Thursday, Sydney Poster Session 5
+  p153071:
+    title: 'GRASP: Learning to Ground Social Reasoning in Multi-Person Non-Verbal Interactions'
+    url: https://neurips.cc/virtual/2026/poster/153071
+    authors: Junho Kim, Xu Cao, Houze Yang, Bikram Boote, Ana Jojic, Fiona Ryan, Bolin Lai, Sangmin Lee, James Rehg
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=OCToX2DQjz
+    first_at: Thursday, Sydney Poster Session 5
+  p152788:
+    title: 'The Many Senses of Visual Similarity: A Text-Prompted Image Perceptual Metric'
+    url: https://neurips.cc/virtual/2026/poster/152788
+    authors: Sheng-Yu Wang, Yotam Nitzan, Aaron Hertzmann, Jun-Yan Zhu, Eli Shechtman, Alexei Efros, Richard Zhang
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=QKvTvdH8iS
+    first_at: Thursday, Sydney Poster Session 5
+  p150560:
+    title: 'FusionNeXt: Sequence-First 3D Multi-Modal Fusion in the Era of LLMs'
+    url: https://neurips.cc/virtual/2026/poster/150560
+    authors: Yu Hong, Songbur Wong, Yanhao Liu, Wenlong Liao, Tao He, Xiaosong Jia, Junchi Yan
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=hEoPVPh3pb
+    first_at: Thursday, Sydney Poster Session 5
+  p139809:
+    title: 'VisGym: Diverse, Customizable, Scalable Environments for Multimodal Agents'
+    url: https://neurips.cc/virtual/2026/poster/139809
+    authors: Zirui Wang, Junyi Zhang, Jiaxin Ge, Long Lian, Max Fu, Lisa Dunlap, Ken Goldberg, XuDong Wang, Ion Stoica, David Chan, Sewon Min, Joseph Gonzalez
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=3F3t3dn3iI
+    first_at: Thursday, Sydney Poster Session 5
+  p139546:
+    title: 'LAION-BVD: A 13-Million-Hour Open Video Dataset for Multimodal Pre-training'
+    url: https://neurips.cc/virtual/2026/poster/139546
+    authors: Andreas Hochlehnert, Marianna Nezhurina, Mehdi Cherti, Andrej Radonjic, Thaddäus Wiedemer, Christoph Schuhmann, Romain Beaumont, Wieland Brendel, Bernhard Schölkopf, A. Sophia Koepke, Jenia Jitsev, Matthias Bethge
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=Je8i8HBecl
+    first_at: Thursday, Sydney Poster Session 5
+  p138932:
+    title: 'Animation2Code: Evaluating Temporal Visual Reasoning in Video-to-Code Generation'
+    url: https://neurips.cc/virtual/2026/poster/138932
+    authors: Anya Ji, Abhijith Varma Mudunuri, David Chan, Alane Suhr
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=veADXfstkO
+    first_at: Thursday, Sydney Poster Session 5
+  p154615:
+    title: 'SpargeAttention2: Trainable Sparse Attention via Hybrid Top-k+Top-p Masking and Distillation Fine-Tuning'
+    url: https://neurips.cc/virtual/2026/poster/154615
+    authors: Jintao Zhang, Kai Jiang, Chendong Xiang, Weiqi Feng, Yuezhou Hu, Haocheng Xi, Shuo Yang, Mengfei Xia, Jianfei Chen, Jun Zhu
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=CHKbRr1YwB
+    first_at: Thursday, Sydney Poster Session 5
+  p154807:
+    title: Interleaved Head Attention
+    url: https://neurips.cc/virtual/2026/poster/154807
+    authors: Sai Surya Duvvuri, Chanakya Ekbote, Rachit Bansal, Rishabh Tiwari, Devvrit Khatri, David Brandfonbrener, Paul Liang, Inderjit Dhillon, Manzil Zaheer
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=AoSjvxQp5K
+    first_at: Thursday, Sydney Poster Session 5
+  p152196:
+    title: Looped Diffusion Language Models
+    url: https://neurips.cc/virtual/2026/poster/152196
+    authors: Sanghyun Lee, Chunsan Hong, Seungryong Kim, Jonghyun Lee, Jongho Park, Dongmin Park
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=UqgMsw7AZH
+    first_at: Thursday, Sydney Poster Session 5
+  p148597:
+    title: Ad-Hoc Teamwork from Human Demonstrations
+    url: https://neurips.cc/virtual/2026/poster/148597
+    authors: Darius Muglich, Niklas Lauffer, Tin Dizdarević, Jakob Foerster
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=wYE8NC5FXe
+    first_at: Thursday, Sydney Poster Session 5
+  p148436:
+    title: Near-Optimal Affine-Equivariant Robust Mean Estimation
+    url: https://neurips.cc/virtual/2026/poster/148436
+    authors: Zihao Chen, Yeshwanth Cherapanamjeri
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=xpGyDKUODu
+    first_at: Thursday, Sydney Poster Session 5
+  p148414:
+    title: Asymmetric Hierarchical Anchoring for Robust Audio–Visual Cross-Modal Generalization
+    url: https://neurips.cc/virtual/2026/poster/148414
+    authors: Bixing Wu, Yuhong Zhao, Zongli Ye, Jiachen Lian, Xiangyu Yue, Gopala Anumanchipalli
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=y12FDZrZbA
+    first_at: Thursday, Sydney Poster Session 5
+  p150230:
+    title: 'Inductive Deductive Synthesis: Co-Evolving Code-and-Proof Generation'
+    url: https://neurips.cc/virtual/2026/poster/150230
+    authors: Shubham Agarwal, Alexander Krentsel, Shu Liu, Mert Cemri, Audrey Cheng, Rui Meng, Tomas Pfister, Chun-Liang Li, Sylvia Ratnasamy, Aditya Parameswaran, Matei A Zaharia, Ion Stoica, Mohsen Lesani
+    tier: Oral
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=jp8UqwXlAw
+    first_at: Thursday, Sydney Orals 3A
+  p152749:
+    title: 'The Piggyback Hypothesis of Generalization: Explaining and Mitigating Emergent Misalignment'
+    url: https://neurips.cc/virtual/2026/poster/152749
+    authors: Jiachen Zhao, Zhengxuan Wu, Aryaman Arora, Yiyou Sun, David Bau, Weiyan Shi
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=QcDWdHgd06
+    first_at: Thursday, Sydney Poster Session 6
+  p139501:
+    title: 'SCDBench: A Benchmark for LLM-Based Smart Contract Decompilers'
+    url: https://neurips.cc/virtual/2026/poster/139501
+    authors: Kaihua Qin, Dawn Song, Arthur Gervais
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=M1QDaACV7f
+    first_at: Thursday, Sydney Poster Session 6
+  p155991:
+    title: Long-Term Risks of Risk-Based Allocation
+    url: https://neurips.cc/virtual/2026/poster/155991
+    authors: Jivat Neet Kaur, Jane Lee, Manolis Zampetakis
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=1LHT6frSus
+    first_at: Thursday, Sydney Poster Session 6
+  p155496:
+    title: Self-Modeling Interventions Modulate Emergent Misalignment
+    url: https://neurips.cc/virtual/2026/poster/155496
+    authors: Arush Tagade, Shaoheng Zhou, Jiaxin Wen, Shi Feng
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=59CXcl41Fa
+    first_at: Thursday, Sydney Poster Session 6
+  p152308:
+    title: An Axiomatic Analysis of DPO and NLHF as Reference-Dependent Probabilistic Voting Rules
+    url: https://neurips.cc/virtual/2026/poster/152308
+    authors: Wesley H Holliday, Adam Lesnikowski, Roberto-Rafael Maura-Rivero
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=U33O5GzkG8
+    first_at: Thursday, Sydney Poster Session 6
+  p139337:
+    title: 'IntegrityBench: Can LLMs Be Trusted as Co-Scientists? A Research Integrity Benchmark'
+    url: https://neurips.cc/virtual/2026/poster/139337
+    authors: Sai Sidhanth Manoharan Jayanthi, Yash Tripathi, Silu Sharma, Shivank Garg, Lin Li
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=W5vETfjQkH
+    first_at: Thursday, Sydney Poster Session 6
+  p153869:
+    title: When Does Online Imitation Learning Help in LLM Post-Training? The Role of (Non-)Realizability Beyond Horizon
+    url: https://neurips.cc/virtual/2026/poster/153869
+    authors: Huaqing Zhang, Jingchu Gai, Juno Kim, Bingbin Liu, Andrej Risteski
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=I9Lk9swTfx
+    first_at: Thursday, Sydney Poster Session 6
+  p148371:
+    title: Where Should Society Draw the Line? A Social Choice Approach to Collective Consent
+    url: https://neurips.cc/virtual/2026/poster/148371
+    authors: Chris Dong, Sonja Kraiczy, Rohit Prashanth Vasishta, Markus Brill, Wesley H Holliday, Niclas Boehmer
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=yN7Ut6Ttu7
+    first_at: Thursday, Sydney Poster Session 6
+  p155701:
+    title: Explaining and Preventing Alignment Collapse in Iterative RLHF
+    url: https://neurips.cc/virtual/2026/poster/155701
+    authors: Etienne Gauthier, Francis Bach, Michael Jordan
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=3azE5mTgC1
+    first_at: Thursday, Sydney Poster Session 6
+  p155359:
+    title: Spectral Estimation with Deformed Decompression
+    url: https://neurips.cc/virtual/2026/poster/155359
+    authors: Siavash Ameli, Chris van der Heide, Liam Hodgkinson, Michael Mahoney
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=6C8mx74erl
+    first_at: Thursday, Sydney Poster Session 6
+  p153667:
+    title: A Unifying View of Anchoring via Operator-Side Tikhonov Regularization
+    url: https://neurips.cc/virtual/2026/poster/153667
+    authors: Zihao Chen
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=Jf0hmlMAUC
+    first_at: Thursday, Sydney Poster Session 6
+  p138981:
+    title: 'InformedXRD: Reproducible Benchmarks and Physics-Informed Evaluation for Powder Diffraction Symmetry Classification'
+    url: https://neurips.cc/virtual/2026/poster/138981
+    authors: Edward G Friedman, Elizabeth J Baggett, Abhishek Shetty, Derrick Chan-Sew, Vanellsa Acha, Harshitha Dwaracherla, P. A Kienzle, William Ratcliff
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=snum235vrK
+    first_at: Thursday, Sydney Poster Session 6
+  p139003:
+    title: 'HandEdit: A Unified Benchmark for Egocentric Human-to-Robot Dexterous Hand Image Editing'
+    url: https://neurips.cc/virtual/2026/poster/139003
+    authors: Zhenjie Yang, Xingyu Jiao, Guopeng Zhong, Shuzhe Yang, Shi Che, Chao Wu, Chenyu Jiang, Dongjie Zhang, Yideng Zhang, Zheng Zhang, Muyun Jiang, Haisheng Su, Shuang Jin, Donghang Zhang, Chao Yang, Li Chen, Hongyang Li, Zuxuan Wu, Yu-Gang Jiang, Xiaosong Jia, Junchi Yan
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=rd5iXeQ5SH
+    first_at: Thursday, Sydney Poster Session 6
+  p152163:
+    title: 'WorldComposer: Generative High-Fidelity Simulation with Digital Cousins for Generalizable Robot Learning and Evaluation'
+    url: https://neurips.cc/virtual/2026/poster/152163
+    authors: Jasper Lu, Zhenhao Shen, Yuanfei Wang, Shugao Liu, Shengqiang Xu, Shawn Xie, Jingkai Xu, Feng Jiang, Jade Yang, Chen Xie, Ruihai Wu
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=V3CffBnlPI
+    first_at: Thursday, Sydney Poster Session 6
+  p153281:
+    title: When Does Non-Uniform Replay Matter in Reinforcement Learning?
+    url: https://neurips.cc/virtual/2026/poster/153281
+    authors: Michal Korniak, Mikołaj Czarnecki, Yarden As, Piotr Miłoś, Pieter Abbeel, Michal Nauman
+    tier: Spotlight
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=MQaqQTPeHp
+    first_at: Thursday, Sydney Poster Session 6
+  p139601:
+    title: 'WiREBench: Evaluating AI Agents'' Capabilities in Reverse-Engineering Black-Box Applications in the Real World'
+    url: https://neurips.cc/virtual/2026/poster/139601
+    authors: Alexandra Maxwell, Robin Rheem, Mona Wang, Benjamin Mixon-Baca, Tianneng Shi, Jeffrey Knockel, Ali Aldakheel, Basel Alomair, Prateek Mittal, Dawn Song
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=GAGiMuRFqW
+    first_at: Thursday, Sydney Poster Session 6
+  p150300:
+    title: 'Attention Itself Could Retrieve. RetrieveVGGT: Training-Free Long Context Streaming 3D Reconstruction via Query-Key Similarity Retrieval'
+    url: https://neurips.cc/virtual/2026/poster/150300
+    authors: Zichen Zou, Xiaosong Jia, Zuxuan Wu, Yu-Gang Jiang
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=jAIfluCaNL
+    first_at: Thursday, Sydney Poster Session 6
+  p155015:
+    title: 'ReGuidance: Diffusion Steering with Strong Latent Initializations Solves Hard Inverse Problems'
+    url: https://neurips.cc/virtual/2026/poster/155015
+    authors: Aayush Karan, Kulin Shah, Sitan Chen
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=9Cq7vYEYym
+    first_at: Thursday, Sydney Poster Session 6
+  p150665:
+    title: 'AlphaQ: Calibration-Free Bit Allocation for Mixture-of-Experts Quantization'
+    url: https://neurips.cc/virtual/2026/poster/150665
+    authors: Wanqi Yang, Yuexiao Ma, Alexander Conzelmann, Xiawu Zheng, Michael Mahoney, T. Konstantin Rusch, Shiwei Liu
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=gNcuTCbBdm
+    first_at: Thursday, Sydney Poster Session 6
+  p149892:
+    title: 'SLA2: Sparse-Linear Attention with Learnable Routing and Quantization-aware Training'
+    url: https://neurips.cc/virtual/2026/poster/149892
+    authors: Jintao Zhang, Haoxu Wang, Kai Jiang, Kaiwen Zheng, Youhe Jiang, Ion Stoica, Jianfei Chen, Jun Zhu, Joseph Gonzalez
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=mTASL9d9xh
+    first_at: Thursday, Sydney Poster Session 6
+  p150483:
+    title: 'No More Free Lunch: Corpus Task Complexity Matters as Corpora Grow'
+    url: https://neurips.cc/virtual/2026/poster/150483
+    authors: Prasann Singhal, Amanda Bertsch, Jacob Steinhardt, Sewon Min
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=hjbm3ZwK8d
+    first_at: Thursday, Sydney Poster Session 6
+  p153028:
+    title: Can Language Models Actually Retrieve In-Context? Drowning in Documents at Million Token Scale
+    url: https://neurips.cc/virtual/2026/poster/153028
+    authors: Siddharth Gollapudi, Prasann Singhal, Nilesh Gupta, Sewon Min
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=OYj8yMVkLx
+    first_at: Thursday, Sydney Poster Session 6
+  p154663:
+    title: Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples
+    url: https://neurips.cc/virtual/2026/poster/154663
+    authors: Alexandra Souly, Javier Rando, Ed Chapman, Xander Davies, Burak Hasircioglu, Ezzeldin Shereen, Carlos Mougan, Vasilios Mavroudis, Erik Jones, Chris Hicks, Nicholas Carlini, Yarin Gal, Robert Kirk
+    tier: Spotlight
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=BxdDYMEfcZ
+    first_at: Thursday, Sydney Poster Session 6
+  p152967:
+    title: Training Language Models to Explain Their Own Computations
+    url: https://neurips.cc/virtual/2026/poster/152967
+    authors: Belinda Z Li, Zifan Carl Guo, Vincent Huang, Jacob Steinhardt, Jacob Andreas
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=P0tEbOYZ6N
+    first_at: Thursday, Sydney Poster Session 6
+  p150763:
+    title: 'Natural Language Actor-Critic: Scalable Off-Policy Learning in Language Space'
+    url: https://neurips.cc/virtual/2026/poster/150763
+    authors: Joey Hong, Kang Liu, Zhan Ling, Jiecao Chen, Sergey Levine
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=fZBF1ilOob
+    first_at: Thursday, Sydney Poster Session 6
+  p148864:
+    title: On-Policy Counterfactual Influence
+    url: https://neurips.cc/virtual/2026/poster/148864
+    authors: Rhys Gould, Yaowen Ye, Stuart J Russell, Jacob Steinhardt
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=uca0HSKmnM
+    first_at: Thursday, Sydney Poster Session 6
+  p154922:
+    title: On the Existence of Uniformly Optimal Policies in MDPs under Epistemic Uncertainty
+    url: https://neurips.cc/virtual/2026/poster/154922
+    authors: Axel Benyamine, Julien Grand-Clément, Marek Petrik, Michael Jordan, Alain Durmus
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=9yHl2FSNUT
+    first_at: Thursday, Paris Poster Session 3
+  p152680:
+    title: 'Recon: Reconstruction-Guided Reasoning Synthesis for User Modeling'
+    url: https://neurips.cc/virtual/2026/poster/152680
+    authors: Alan Zhu, Mihran Miroyan, Carolyn Wang, Andrew Zhou, Lisa Dunlap, Narges Norouzi, Joseph Gonzalez
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=RDVTaTGEKI
+    first_at: Thursday, Paris Poster Session 3
+  p139709:
+    title: 'CalArena: A Large Scale Post-Hoc Calibration Benchmark'
+    url: https://neurips.cc/virtual/2026/poster/139709
+    authors: Eugène Berta, David Holzmüller, Francis Bach, Michael Jordan
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=97NdFtMyZ3
+    first_at: Thursday, Paris Poster Session 3
+  p151904:
+    title: Your Group-Relative Advantage Is Biased
+    url: https://neurips.cc/virtual/2026/poster/151904
+    authors: Fengkai Yang, Zherui Chen, Xiaohan Wang, Xiaodong Lu, Jiajun Chai, Guojun Yin, Wei Lin, Fuzhen Zhuang, Shuai Ma, deqing wang, Yaodong Yang, Yikun Ban
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=X4PMPm6QA7
+    first_at: Thursday, Paris Poster Session 4
+  p154672:
+    title: Momentum Smooths the Path to Gradient Equilibrium
+    url: https://neurips.cc/virtual/2026/poster/154672
+    authors: João Vitor Romano, Margaux Zaffran, Ryan Tibshirani
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=BtK0caAJ21
+    first_at: Thursday, Paris Poster Session 4
+  p139791:
+    title: 'TabBioMed: A Large-Scale Benchmark for Biomedical Tabular Learning'
+    url: https://neurips.cc/virtual/2026/poster/139791
+    authors: Pau Mateo-Bernadó, Saivenkata Nagavyjayanthi Polapragada, David Bonet, Pol Arbiol Rakuljic, Laia M Pladevall, Marçal Comajoan Cara, Jesus Gonzalez Ferrer, Jordi Abante, Daniel Mas Montserrat, David Haussler, Alexander Ioannidis
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=4WpEeaOeGW
+    first_at: Thursday, Paris Poster Session 4
+  p148882:
+    title: 'AgentRoom: Concurrent Multi-Agent Coding in a CRDT-Backed Shared Workspace'
+    url: https://neurips.cc/virtual/2026/poster/148882
+    authors: Seonglae Cho, Donghyun Lee
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=uTjkLPcoGn
+    first_at: Thursday, Paris Poster Session 4
+  p151041:
+    title: 'GradShield: Alignment Preserving Finetuning'
+    url: https://neurips.cc/virtual/2026/poster/151041
+    authors: Zhanhao Hu, Xiao Huang, Patrick Mendoza, Emad A Alghamdi, Basel Alomair, Raluca Popa, David Wagner
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=dQFVIxjyvV
+    first_at: Thursday, Paris Poster Session 4
+  p155567:
+    title: 'Qrita: High-performance Top-k and Top-p Algorithm for GPUs using Pivot-based Truncation and Selection'
+    url: https://neurips.cc/virtual/2026/poster/155567
+    authors: Jongseok Park, Sunga Kim, Alvin Cheung, Ion Stoica
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=4dnBXjV4Za
+    first_at: Thursday, Paris Poster Session 4
+  p139720:
+    title: 'HERO: Improving the Reliability and Sensitivity of Generative Model Evaluation Using Historical Data'
+    url: https://neurips.cc/virtual/2026/poster/139720
+    authors: Xinrui Ruan, Zhenyu Zhao, Waverly Wei, Yueshan Zhang, Zeyu Zheng, Sui Huang, Jingshen Wang
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=8YiaoJ83Yi
+    first_at: Thursday, Atlanta Poster Session 3
+  p151290:
+    title: 'VICO: Visual Environments Co-Evolving for Vision-Language Model Reasoning'
+    url: https://neurips.cc/virtual/2026/poster/151290
+    authors: Meng Lu, Ligeng Zhu, Olivia Xiao, Yuchen Zhuang, Zihan Wang, Kuncheng Wu, Bangya Liu, Yu Wang, Charles Fleming, Wenqi Shi, Xuan Wang
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=bWQSO81TTf
+    first_at: Thursday, Atlanta Poster Session 3
+  p151928:
+    title: Reward-Conditioned Reinforcement Learning
+    url: https://neurips.cc/virtual/2026/poster/151928
+    authors: Michal Nauman, Marek Cygan, Pieter Abbeel
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=WpXOM0WTKa
+    first_at: Thursday, Atlanta Poster Session 3
+  p156011:
+    title: 'SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning'
+    url: https://neurips.cc/virtual/2026/poster/156011
+    authors: Peng Xia, Jianwen Chen, Hanyang Wang, Jiaqi Liu, Kaide Zeng, Yu Wang, Siwei Han, Yiyang Zhou, Xujiang Zhao, Haifeng Chen, Zeyu Zheng, Cihang Xie, Huaxiu Yao
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=1BZdDrOyJH
+    first_at: Thursday, Atlanta Poster Session 3
+  p154456:
+    title: Is $\sqrt{d}$ Separation Necessary for Gradient EM to Learn Gaussian Mixtures in High Dimensions?
+    url: https://neurips.cc/virtual/2026/poster/154456
+    authors: Yiran Zhang, Mo Zhou, Weihang Xu, Maryam Fazel, Simon Du
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=DS5MgFKJIb
+    first_at: Thursday, Atlanta Poster Session 3
+  p149292:
+    title: 'MIRROR: Manifold Ideal Reference ReconstructOR for AI-Generated Image Detection'
+    url: https://neurips.cc/virtual/2026/poster/149292
+    authors: Ruiqi Liu, Manni Cui, Ziheng Qin, Zhiyuan Yan, Ruoxin Chen, Yi Han, Zhiheng Li, Junkai Chen, ZhiJin Chen, Kaiqing Lin, Jialiang Shen, Lubin Weng, Yan Wang, Shu Wu
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=rNJxI4kA0N
+    first_at: Thursday, Atlanta Poster Session 3
+  p139106:
+    title: Measuring and Mitigating the Distributional Gap Between Real and Simulated User Behaviors
+    url: https://neurips.cc/virtual/2026/poster/139106
+    authors: Shuhaib Mehri, Philippe Laban, Sumuk Shashidhar, Marwa Abdulhai, Sergey Levine, Michel Galley, Dilek Hakkani-Tur
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=kkKJ6xTPMS
+    first_at: Thursday, Atlanta Poster Session 3
+  p139257:
+    title: 'MetaPI: Constructing Prompt Injection Benchmarks from Any Agent Benchmarks'
+    url: https://neurips.cc/virtual/2026/poster/139257
+    authors: Peiran Wang, Chong Xiang, Wenjie Qu, Ying Li, Jiaheng Zhang, G. Edward Suh, Yuan Tian
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=blZs0Iw2sU
+    first_at: Thursday, Atlanta Poster Session 3
+  p150008:
+    title: Response Time Enhances Alignment with Heterogeneous Preferences
+    url: https://neurips.cc/virtual/2026/poster/150008
+    authors: Federico Echenique, Alireza Fallah, Baihe Huang, Michael Jordan
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=lSacVQkH6p
+    first_at: Thursday, Atlanta Poster Session 3
+  p153696:
+    title: 'Learning What to Remember: Test-Time Training via Context Distillation'
+    url: https://neurips.cc/virtual/2026/poster/153696
+    authors: Zixuan Wang, Xingyu Dang, Rui-Jie Zhu, Zixin Wen, Hengyu Fu, Wenhao Chai, Jason Lee
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=JSruMJtXkx
+    first_at: Thursday, Atlanta Poster Session 3
+  p150317:
+    title: 'Prompt Driven Exploration: Language as an Exploration Space for VLA Reinforcement Learning'
+    url: https://neurips.cc/virtual/2026/poster/150317
+    authors: Sunshine Jiang, John Marangola, David Zhang, Raghuram Kowdeed, Ruiyang Luo, Nitish Dashora, Richard Li, Pulkit Agrawal, Zhang-Wei Hong
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=izyPP7UWKU
+    first_at: Thursday, Atlanta Poster Session 3
+  p139353:
+    title: 'SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks'
+    url: https://neurips.cc/virtual/2026/poster/139353
+    authors: Xiangyi Li, Yimin Liu, Wenbo Chen, Bingran You, Yifeng He, Binxu Li, Kyoung Whan Choe, Jiankai Sun, Chujun Tao, Shuyi Wang, Zonglin Di, Shenghan Zheng, Xuandong Zhao, Hejia Geng, Junwei Zhou, Xiaokun Chen, Hanwen Xing, Yubo Li, Qunhong Zeng, Di Wang, Yuanli Wang, Roey B Chaim, Penghao Jiang, Haotian Shen, Chris Kong, Xinyi Liu, Runhui Wang, Xuanqing Liu, Jiachen Li, Xin Lan, Yueqian Lin, Wengao Ye, Junwei He, Songlin Li, Yue Zhang, Yipeng Gao, Yijiang Li, Ze Ma, Liqiang Jing, Tianyu Wang, Kaixin Li, Yiqi Xue, Yizhuo He, Yuchen Tian, Yixuan Gao, Bo Chen, Litong Liu, Sikai Cheng, Jiajun Bao, Shuaicheng Tong, Shuwen Xu, Terry Yue Zhuo, Tinghan Ye, Qi Qi, Miao Li, Longtai Liao, Zelin Tan, Chang Shi, Zhikang Dong, Steven Dillmann, Han-chung Lee
+    authors_head: Xiangyi Li, Yimin Liu, Wenbo Chen, Bingran You, Yifeng He, Binxu Li, Kyoung Whan Choe, Jiankai Sun, Chujun Tao, Shuyi Wang
+    authors_rest: Zonglin Di, Shenghan Zheng, Xuandong Zhao, Hejia Geng, Junwei Zhou, Xiaokun Chen, Hanwen Xing, Yubo Li, Qunhong Zeng, Di Wang, Yuanli Wang, Roey B Chaim, Penghao Jiang, Haotian Shen, Chris Kong, Xinyi Liu, Runhui Wang, Xuanqing Liu, Jiachen Li, Xin Lan, Yueqian Lin, Wengao Ye, Junwei He, Songlin Li, Yue Zhang, Yipeng Gao, Yijiang Li, Ze Ma, Liqiang Jing, Tianyu Wang, Kaixin Li, Yiqi Xue, Yizhuo He, Yuchen Tian, Yixuan Gao, Bo Chen, Litong Liu, Sikai Cheng, Jiajun Bao, Shuaicheng Tong, Shuwen Xu, Terry Yue Zhuo, Tinghan Ye, Qi Qi, Miao Li, Longtai Liao, Zelin Tan, Chang Shi, Zhikang Dong, Steven Dillmann, Han-chung Lee
+    authors_more: 51
+    berkeley_authors: Xuandong Zhao
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=Utmr8dZbrt
+    first_at: Thursday, Atlanta Poster Session 3
+  p154235:
+    title: Expanding LLM Reasoning
+    url: https://neurips.cc/virtual/2026/poster/154235
+    authors: Rian Atri, Evan Luo
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=FDeJvVyqif
+    first_at: Thursday, Atlanta Poster Session 4
+  p154702:
+    title: Signature Approach for Contextual Bandits with Nonlinear and Path-dependent Rewards
+    url: https://neurips.cc/virtual/2026/poster/154702
+    authors: Xin Guo, Grace He, Xinyu Li
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=BfjQPRAfuN
+    first_at: Thursday, Atlanta Poster Session 4
+  p151717:
+    title: '2FFS: 2-fidelity best-arm identification for minimax tree search'
+    url: https://neurips.cc/virtual/2026/poster/151717
+    authors: Peter Chen, Xi Chen
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=YbPKvD833D
+    first_at: Thursday, Atlanta Poster Session 4
+  p155656:
+    title: Aligning Forest and Trees in Images & Long Captions for Visually Grounded Understanding
+    url: https://neurips.cc/virtual/2026/poster/155656
+    authors: Byeongju Woo, Zilin Wang, Byeonghyun Pak, Sangwoo Mo, Stella X. Yu
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=3zxG6gSB4n
+    first_at: Thursday, Atlanta Poster Session 4
+  p139556:
+    title: 'Acting Without Knowing: Multimodal Models Do Not Yet Understand the Consequences of Their Actions'
+    url: https://neurips.cc/virtual/2026/poster/139556
+    authors: Eunice Yiu, Shiry Ginosar, Alison Gopnik, Kevin Murphy, Kelsey Allen
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=IoODzTVUwp
+    first_at: Thursday, Atlanta Poster Session 4
+  p149274:
+    title: 'Rethinking the Readout: Unlocking Video Backbones for AI-Generated Video Detection'
+    url: https://neurips.cc/virtual/2026/poster/149274
+    authors: Manni Cui, Ziheng Qin, ZiAn Wang, Ruiqi Liu, Dianyuan Zou, Jianglan Wei, Han Zhou, Yu Liu, Xu Jingrui, Wenhao Wang, Zhenyu Zhang
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=rXN1Faijz6
+    first_at: Thursday, Atlanta Poster Session 4
+  p153814:
+    title: Dense Flow from Adaptive Correspondence
+    url: https://neurips.cc/virtual/2026/poster/153814
+    authors: Cheng-Lin Hsieh, Stella X. Yu
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=IWagPCbpdp
+    first_at: Thursday, Atlanta Poster Session 4
+  p140093:
+    title: Introspection Tools Help LLMs Understand and Control Themselves
+    url: https://neurips.cc/virtual/2026/poster/140093
+    authors: Xiao Liu, Junsol Kim, Shiyang Lai, Jacy Anthis, Siyang Wu, Chenhao Tan, James Evans
+    track: Position Paper Track
+    track_id: position
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=GgN3oK68Eu
+    first_at: Thursday, Atlanta Poster Session 4
+  p138973:
+    title: 'Vero: Can AI Agents Build Formally Verified Software Repositories?'
+    url: https://neurips.cc/virtual/2026/poster/138973
+    authors: Zhe Ye, Hantao Lou, Yuechun Sun, Peiyang Song, Zhengxu Yan, Timothe Kasriel, Qingyang Zhang, Kaiyu Yang, Soonho Kong, Jingxuan He, Dawn Song
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=t8dhCODfJz
+    first_at: Thursday, Atlanta Poster Session 4
+  p139838:
+    title: 'MT-JailBench: A Modular Benchmark for Understanding Multi-Turn Jailbreak Attacks'
+    url: https://neurips.cc/virtual/2026/poster/139838
+    authors: Xinkai Zhang, Zhipeng Wei, Huanli Gong, Jing Ting Zheng, Yuchen Zhang, Yue Dong, N. Benjamin Erichson
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=1McUwg92V6
+    first_at: Thursday, Atlanta Poster Session 4
+  p153833:
+    title: 'StyleStream 2.0: Fast and Controllable Streaming Voice Style Conversion'
+    url: https://neurips.cc/virtual/2026/poster/153833
+    authors: Louis Liu, Nicholas Lee, Gopala Anumanchipalli
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=INH2UOxLz1
+    first_at: Thursday, Atlanta Poster Session 4
+  p154847:
+    title: 'Super-Level-Set Regression: Conditional Quantiles via Volume Minimization'
+    url: https://neurips.cc/virtual/2026/poster/154847
+    authors: Sacha Braun, Michael Jordan, Francis Bach
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=ASsB7ycA7e
+    first_at: Friday, Paris Poster Session 5
+  p151078:
+    title: 'NTK Regression under dual power-law model: Deterministic Equivalents via SDE and PDE Methods'
+    url: https://neurips.cc/virtual/2026/poster/151078
+    authors: Collin Cranston, Zhichao Wang, Todd Kemp
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=d7UcR23Mnc
+    first_at: Friday, Paris Poster Session 5
+  p138985:
+    title: 'PieArena: Ranking and Profiling Language Agents in Realistic Negotiation Scenarios'
+    url: https://neurips.cc/virtual/2026/poster/138985
+    authors: Yu Zhu, Sasha Cui, Will S Dufallo, Runzhi Jin, Zhen Xu, Linjun Zhang, Daylian M Cain
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=sODMs3VRWj
+    first_at: Friday, Paris Poster Session 6
+  p148403:
+    title: Learning to Discover Iterative Spectral Algorithms
+    url: https://neurips.cc/virtual/2026/poster/148403
+    authors: Zihang Liu, Oleg Balabanov, Yaoqing Yang, Michael Mahoney
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=y7Sb7T9UI9
+    first_at: Friday, Paris Poster Session 6
+  p150144:
+    title: 'Frontier Language Models Struggle to Copy: Text Can Be Better Viewed in 2D'
+    url: https://neurips.cc/virtual/2026/poster/150144
+    authors: Haodong Wen, Yiran Zhang, Yingfa Chen, Kaifeng Lyu
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=kLtPKaSPni
+    first_at: Friday, Atlanta Poster Session 5
+  p155629:
+    title: 'Demystifying Numerical Errors in LLM Inference: Achieving Reproducible Inference for Mission-Critical Tasks with HEAL'
+    url: https://neurips.cc/virtual/2026/poster/155629
+    authors: Zhenting Zhu, Lucas Thai, Shan Yu, Yicheng Liu, Yifan Qiao, Chenxi Wang, Harry Xu, Junyi Shu
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=49aQ53Ipde
+    first_at: Friday, Atlanta Poster Session 5
+  p153144:
+    title: Test-Time Gradient Guidance of Flow Policies in Reinforcement Learning
+    url: https://neurips.cc/virtual/2026/poster/153144
+    authors: Zhiyuan (Paul) Zhou, Andy Peng, Charles Xu, Qiyang Li, Jost Springenberg, Kevin Frans, Sergey Levine
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=NYzL9idgNU
+    first_at: Friday, Atlanta Poster Session 5
+  p152873:
+    title: Approximation Algorithms for GPU Pricing under Finite Capacity
+    url: https://neurips.cc/virtual/2026/poster/152873
+    authors: Yaolong Yu, Hanrui Zhang, Zeyu Zheng, Kirthevasan Kandasamy
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=PjMPnWAPNr
+    first_at: Friday, Atlanta Poster Session 5
+  p152099:
+    title: Language Model Goal Selection Differs from Humans' in a Self-Directed Learning Task
+    url: https://neurips.cc/virtual/2026/poster/152099
+    authors: Gaia Molinaro, Dave August, Danielle Perszyk, Anne Collins
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=VXGZ2512rF
+    first_at: Friday, Atlanta Poster Session 5
+  p139130:
+    title: 'EVALUATION CARDS: An Interpretive Layer for AI Evaluation Reporting'
+    url: https://neurips.cc/virtual/2026/poster/139130
+    authors: Avijit Ghosh, Anka Reuel-Lamparth, Wm. Matthew Kennedy, Jenny Chim, Yilin Huang, Srishti Yadav, Anastassia Kornilova, Damian Stachura, Kevin Klyman, Jennifer Mickel, Felix Friedrich, Max Lamparth, Jan Batzner, Anoop Mishra, Jeba Sania, Eliya Habba, Nathan Heath, Shalaleh Rismani, Usman Gohar, Andrea Loehr, David Manheim, Ruchira Dhar, Sree Harsha Nelaturu, Aarush Sinha, Leshem Choshen, Yixiong Hao, Yanan Long, Andrew Tran, Drishti Sharma, Ishan Khire, Amit Saha, Subramanyam Sahoo, Michael Hardy, Michael A. Riegler, Kabir Manghnani, Michelle Lin, Nancy Jiang, Asaf Yehudai, Nuno Moniz, Yacine Jernite, Zeerak Talat, Stella Biderman, Mubashara Akhtar, Jessica Ji, Aris Hofmann, Mykel J Kochenderfer, Sanmi Koyejo, Irene Solaiman
+    authors_head: Avijit Ghosh, Anka Reuel-Lamparth, Wm. Matthew Kennedy, Jenny Chim, Yilin Huang, Srishti Yadav, Anastassia Kornilova, Damian Stachura, Kevin Klyman, Jennifer Mickel
+    authors_rest: Felix Friedrich, Max Lamparth, Jan Batzner, Anoop Mishra, Jeba Sania, Eliya Habba, Nathan Heath, Shalaleh Rismani, Usman Gohar, Andrea Loehr, David Manheim, Ruchira Dhar, Sree Harsha Nelaturu, Aarush Sinha, Leshem Choshen, Yixiong Hao, Yanan Long, Andrew Tran, Drishti Sharma, Ishan Khire, Amit Saha, Subramanyam Sahoo, Michael Hardy, Michael A. Riegler, Kabir Manghnani, Michelle Lin, Nancy Jiang, Asaf Yehudai, Nuno Moniz, Yacine Jernite, Zeerak Talat, Stella Biderman, Mubashara Akhtar, Jessica Ji, Aris Hofmann, Mykel J Kochenderfer, Sanmi Koyejo, Irene Solaiman
+    authors_more: 38
+    berkeley_authors: Jennifer Mickel
+    tier: Spotlight
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=jGvGY7wh7Q
+    first_at: Friday, Atlanta Poster Session 5
+  p139650:
+    title: 'MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers'
+    url: https://neurips.cc/virtual/2026/poster/139650
+    authors: Chaithanya Bandi, Razvan-Gabriel Dumitru, Ben Hertzberg, Divyansh Agarwal, Geobio Boo, Tejas Polakam, Jeff Da, HiJae Kim, Vipul Gupta, Manasi Sharma, Andrew Park, Martin Villanueva Dimakis, Ernesto G Montoya, Rafael Cruz, MohammadHossein Rezaei, Chetan Rane, Daniel Y Zhang, Brad Kenstler, Bing Liu
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=DQUoAWBrpJ
+    first_at: Friday, Atlanta Poster Session 6
+  p149660:
+    title: Continuity Laws for Sequential Models
+    url: https://neurips.cc/virtual/2026/poster/149660
+    authors: Annan Yu, Dongwei Lyu, N. Benjamin Erichson
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=oQ3dzYdHDJ
+    first_at: Friday, Atlanta Poster Session 6
+  p150545:
+    title: Learning Process Rewards via Visitation Matching for Efficient RL
+    url: https://neurips.cc/virtual/2026/poster/150545
+    authors: Raymond Tsao, Andrew Wagenmaker, Sergey Levine
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=hKhu9x83el
+    first_at: Friday, Atlanta Poster Session 6
+  p153181:
+    title: Evolving Agent Teams
+    url: https://neurips.cc/virtual/2026/poster/153181
+    authors: Shiyi Cao, Ziming Mao, Dacheng Li, Joseph Gonzalez, Ion Stoica
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=NCRt7BmX5a
+    first_at: Friday, Atlanta Poster Session 6
+  p139632:
+    title: 'GPT-Image-Edit-1M: An Auditable Million-Scale Dataset for Instruction-Guided Image Editing'
+    url: https://neurips.cc/virtual/2026/poster/139632
+    authors: Yuhan Wang, Siwei Yang, Bingchen Zhao, Letian Zhang, Jiawei Mao, Juncheng Wu, Zeyu Zheng, Huaxiu Yao, Qing Liu, Cihang Xie, Yuyin Zhou
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=EL9b5Y17no
+    first_at: Friday, Atlanta Poster Session 6
+  p153008:
+    title: 'PM1: A Multimodal Foundation Model for Genomes, Phenotypes, and Images at Biobank Scale'
+    url: https://neurips.cc/virtual/2026/poster/153008
+    authors: Christophe Thomassin, Marçal Comajoan Cara, Margarita Geleta, David Bonet, Benet O Sabat, Daniel Mas Montserrat, Alexander Ioannidis
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=Of5xLFFgUA
+    first_at: Friday, Atlanta Poster Session 6
+  p153745:
+    title: 'Prototypes of the Mind: A Unified Framework for Probing the Visual Brain'
+    url: https://neurips.cc/virtual/2026/poster/153745
+    authors: Shi Chen, Seoyoung Ahn, Doris Tsao
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=J3DGy43GZZ
+    first_at: Friday, Atlanta Poster Session 6
+  p138930:
+    title: 'JobBench: Aligning Agent Work With Human Will'
+    url: https://neurips.cc/virtual/2026/poster/138930
+    authors: Yuetai Li, Yichen Feng, Zhangchen Xu, Zixian Ma, Kaiyuan Zheng, Fengqing Jiang, Xinghua Sun, Rulin Shao, Zichen Chen, Yue Huang, Xinyang Han, Brian Lee, Kayla Xu, Shenglai Zeng, Hang Hua, Xiangliang Zhang, Basel Alomair, Ranjay Krishna, Luke Zettlemoyer, Pang Wei Koh, Bhaskar Ramasubramanian, Luyao Niu, Xiang Yue, Radha Poovendran
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=vnyibVJpri
+    first_at: Friday, Atlanta Poster Session 6
+  p153928:
+    title: 'How to Have a Sensitive Debate: An Instance-Optimal Protocol for AI Debate'
+    url: https://neurips.cc/virtual/2026/poster/153928
+    authors: Jiawei Li, Zhiyang Xun, Lijie Chen, Jonah Brown-Cohen
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=HacMapwQZZ
+    first_at: Friday, Atlanta Poster Session 6
+  p152612:
+    title: 'AstraFlow: Dataflow-Oriented Reinforcement Learning for Agentic LLMs'
+    url: https://neurips.cc/virtual/2026/poster/152612
+    authors: Haizhong Zheng, Yizhuo Di, Jiahui Wang, Shuowei Jin, Xueshen Liu, Yongji Wu, Zhuoqing Morley Mao, Ion Stoica, Jiawei Zhao, Beidi Chen
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=RpK5dbpUYw
+    first_at: Friday, Atlanta Poster Session 6
+  p151320:
+    title: 'Arena-T2I Hard: Benchmarking and Improving Faithfulness with Dependency-Aware Checklist Rewards'
+    url: https://neurips.cc/virtual/2026/poster/151320
+    authors: Yuanhao Ban, Tong Xie, Sohyun An, Yunqi Hong, Evan Frick, I-Hung Hsu, Wei-Lin Chiang, Ion Stoica, Cho-Jui Hsieh
+    tier: Spotlight
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=bNK3Svyy8O
+    first_at: Friday, Atlanta Poster Session 6
+  p139517:
+    title: Agents' Last Exam
+    url: https://neurips.cc/virtual/2026/poster/139517
+    authors: Yiyou Sun, Xinyang Han, Weichen Zhang, Yuanbo Pang, Tianyu Wang, Yuhan Cao, Yixiao Huang, Christopher Duroiu, Haoyun Zhang, Jeffrey Lin, Weishu Zhang, Tianren Zeng, Ying Yan, Bo Liu, Hanson Wen, Mingyang Xu, Xiaoyuan Liu, Zimeng Chen, Weiyan Shi, Amanda Dsouza, Vincent Chen, Yushan Li, Wenxi Deng, Huiqi Wang, Justin Xu, Tao Sun, Zhun Wang, Chris Liu, Yafei Cheng, Rongwang Hu, Aras Bacho, Shengcao Cao, Zengyi Qin, Yixiong Chen, Hengduan Fan, Hao Liu, Lin Zeng, Shashank M Bharadwaj, Litian Gong, Maojia Song, Ruheng Wang, Zongzheng Zhang, Jianhong Tu, Zhonghua Wang, Zheng Zhang, Zijiao Chen, Yanqiong Jiang, Zhendong Li, Bohan Lyu, Ma Chang, Peiran Xu, Benran Zhang, Shangding Gu, Haoyue Hua, Haoyang Li, Wanzhe Liao, Chengzhi Liu, Junbo Peng, Zechen Xu, Bo Chen, Jiayi Cheng, Yi Jiang, Maggie Kuang, Yuan Li, Youbang Pan, Ziyan Rao, Alexander Schubert, Ivan Shen, Vincent Siu, Xiatao Sun, Xiaopan Zhang, Yuchen Zhu, Ishaan S Chandok, Lei Ding, Jingxuan Fan, Andrew Glover, Jiaming Hu, Yiran HU, Wenbo Huang, Haoran Jin, Lukas Kim, Ming Liu, Alireza Rafiei, Kunyang Sun, Ting Sun, Yingze Wang, Yixin Wang, Hanwen Xing, Sihan Xu, Yuzheng Xu, Zhongxing Xu, Zhiling Yan, Boqin Yuan, Ruiqi Zhang, Yifan Zhang, Zibo Zhao, Haoyue Bai, Carlo Bosio, Joe Cavanagh, Tianxing Chen, Yipu Chen, CHENYU ZHU, Chen Dai, Stefano De Castro, Yunfu Deng, Kaustubh Dhole, Jiayuan Ding, Chenchen Du, Zhehang Du, Hao Fan, Run-Ze Fan, Hengyu Fu, Shi Gu, Yifan Gu, Baihe Huang, Baixiang Huang, Ran Jin, Xin Lan, Joseph Lee, Deren Lei, Chenyu Li, Daofeng Li, Jingyan Li, Yi Li, Yuangang Li, Zhixu Li, Yinsheng Li, Wenyu Liang, Longtai Liao, Kevin Qinghong Lin, Zeyi (Andy) Liu, Jiaming Liu, Kaiyuan Liu, Xuan Liu, Pan Lu, Yicheng Lyu, Qiuyang Mang, Kyle Montgomery, Ruoxi Ning, Jorin Overwiening, Xu Pan, Core Francisco Park, Justin Purnomo, Scott Rankin, Bixuan Ren, HaoYang Shang, Hejia Shen, JIAWEI SHEN, Shi Qiu, Tianneng Shi, Jonah So, Vladislav Susoy, Haocheng Wang, Jialu Wang, Wei Wang, Xinyu J Wang, Zehao Wang, Ruoxi Wu, Dehao Wu, Fangyu Wu, Mengyuan Wu, Yu Wu, Yuchen Wu, Yuhao Wu, Qingpo Wuwu, Weihang Xiao, Yongyi Xiong, Fan Xu, Ruiling Xu, Mingxuan Yan, Benjamin Yang, Jirong Yang, Xiaoli Yang, Yushi Yang, Haoran Ye, Xiaohu Yu, Zhengming Yu, Chenlong Zhang, Chi Zhang, Hanning Zhang, Hanwen Zhang, Junge Zhang, Kunpeng Zhang, Song Zhang, Wenjin Zhang, Wenshuo Zhang, Qijian Zhao, Yimin Zhao, Yuhaohua Zheng, Liwei Zhou, Tianyue Zhou, Sichen Zhu, Yan Zhu, Yishu Zhu, Jerry Zuo, Chonghao Cai, Helena Casademunt, Cheng Cheng, Nawen Deng, Rao Fu, Yifan Han, He Ren, Zhenyu He, Qiao Jin, Langlang Li, Yuetai Li, Lu Lu, Luqing Zhou, Subhabrata Mukherjee, Yunqi Ouyang, Yin Ren, Dawei Shi, Haoran Wu, Zhiyue Wu, Hannah Yao, Zhuoran Yi, Jenny Yu, Rhea Zhan, Hang Zhou, Shiqiao Zhu, Junfan Zhu, Zhen Dong, Ali Emami, Yanjun Gao, Haimin Hu, Erika J Schneider, Zhenglu Li, Jiachen Li, Lihui Liu, Murphy Niu, Yi Shao, Wenqi Shi, Lichao Sun, Jianxin Sun, Chenguang Wang, Xuhai "Orson" Xu, Huaxiu Yao, Aylin Caliskan, Jing Huang, Yang Liu, Mark W Mueller, Russell Poldrack, Sanjiv R Das, Zhiyong Lu, Radha Poovendran, Somayeh Sojoudi, Costas J Spanos, Molei Tao, Mikko Tolonen, Ting Wang, Alan Yuille, Patrick Bryant, Carl Boettiger, Arvind Rao, Tapio Schneider, Georgios N Yannakakis, Laure Zanna, Ida Sim, Tarek Zohdi, Jack Gallant, Teresa Head-Gordon, Dawn Song
+    authors_head: Yiyou Sun, Xinyang Han, Weichen Zhang, Yuanbo Pang, Tianyu Wang, Yuhan Cao, Yixiao Huang, Christopher Duroiu, Haoyun Zhang, Jeffrey Lin
+    authors_rest: Weishu Zhang, Tianren Zeng, Ying Yan, Bo Liu, Hanson Wen, Mingyang Xu, Xiaoyuan Liu, Zimeng Chen, Weiyan Shi, Amanda Dsouza, Vincent Chen, Yushan Li, Wenxi Deng, Huiqi Wang, Justin Xu, Tao Sun, Zhun Wang, Chris Liu, Yafei Cheng, Rongwang Hu, Aras Bacho, Shengcao Cao, Zengyi Qin, Yixiong Chen, Hengduan Fan, Hao Liu, Lin Zeng, Shashank M Bharadwaj, Litian Gong, Maojia Song, Ruheng Wang, Zongzheng Zhang, Jianhong Tu, Zhonghua Wang, Zheng Zhang, Zijiao Chen, Yanqiong Jiang, Zhendong Li, Bohan Lyu, Ma Chang, Peiran Xu, Benran Zhang, Shangding Gu, Haoyue Hua, Haoyang Li, Wanzhe Liao, Chengzhi Liu, Junbo Peng, Zechen Xu, Bo Chen, Jiayi Cheng, Yi Jiang, Maggie Kuang, Yuan Li, Youbang Pan, Ziyan Rao, Alexander Schubert, Ivan Shen, Vincent Siu, Xiatao Sun, Xiaopan Zhang, Yuchen Zhu, Ishaan S Chandok, Lei Ding, Jingxuan Fan, Andrew Glover, Jiaming Hu, Yiran HU, Wenbo Huang, Haoran Jin, Lukas Kim, Ming Liu, Alireza Rafiei, Kunyang Sun, Ting Sun, Yingze Wang, Yixin Wang, Hanwen Xing, Sihan Xu, Yuzheng Xu, Zhongxing Xu, Zhiling Yan, Boqin Yuan, Ruiqi Zhang, Yifan Zhang, Zibo Zhao, Haoyue Bai, Carlo Bosio, Joe Cavanagh, Tianxing Chen, Yipu Chen, CHENYU ZHU, Chen Dai, Stefano De Castro, Yunfu Deng, Kaustubh Dhole, Jiayuan Ding, Chenchen Du, Zhehang Du, Hao Fan, Run-Ze Fan, Hengyu Fu, Shi Gu, Yifan Gu, Baihe Huang, Baixiang Huang, Ran Jin, Xin Lan, Joseph Lee, Deren Lei, Chenyu Li, Daofeng Li, Jingyan Li, Yi Li, Yuangang Li, Zhixu Li, Yinsheng Li, Wenyu Liang, Longtai Liao, Kevin Qinghong Lin, Zeyi (Andy) Liu, Jiaming Liu, Kaiyuan Liu, Xuan Liu, Pan Lu, Yicheng Lyu, Qiuyang Mang, Kyle Montgomery, Ruoxi Ning, Jorin Overwiening, Xu Pan, Core Francisco Park, Justin Purnomo, Scott Rankin, Bixuan Ren, HaoYang Shang, Hejia Shen, JIAWEI SHEN, Shi Qiu, Tianneng Shi, Jonah So, Vladislav Susoy, Haocheng Wang, Jialu Wang, Wei Wang, Xinyu J Wang, Zehao Wang, Ruoxi Wu, Dehao Wu, Fangyu Wu, Mengyuan Wu, Yu Wu, Yuchen Wu, Yuhao Wu, Qingpo Wuwu, Weihang Xiao, Yongyi Xiong, Fan Xu, Ruiling Xu, Mingxuan Yan, Benjamin Yang, Jirong Yang, Xiaoli Yang, Yushi Yang, Haoran Ye, Xiaohu Yu, Zhengming Yu, Chenlong Zhang, Chi Zhang, Hanning Zhang, Hanwen Zhang, Junge Zhang, Kunpeng Zhang, Song Zhang, Wenjin Zhang, Wenshuo Zhang, Qijian Zhao, Yimin Zhao, Yuhaohua Zheng, Liwei Zhou, Tianyue Zhou, Sichen Zhu, Yan Zhu, Yishu Zhu, Jerry Zuo, Chonghao Cai, Helena Casademunt, Cheng Cheng, Nawen Deng, Rao Fu, Yifan Han, He Ren, Zhenyu He, Qiao Jin, Langlang Li, Yuetai Li, Lu Lu, Luqing Zhou, Subhabrata Mukherjee, Yunqi Ouyang, Yin Ren, Dawei Shi, Haoran Wu, Zhiyue Wu, Hannah Yao, Zhuoran Yi, Jenny Yu, Rhea Zhan, Hang Zhou, Shiqiao Zhu, Junfan Zhu, Zhen Dong, Ali Emami, Yanjun Gao, Haimin Hu, Erika J Schneider, Zhenglu Li, Jiachen Li, Lihui Liu, Murphy Niu, Yi Shao, Wenqi Shi, Lichao Sun, Jianxin Sun, Chenguang Wang, Xuhai "Orson" Xu, Huaxiu Yao, Aylin Caliskan, Jing Huang, Yang Liu, Mark W Mueller, Russell Poldrack, Sanjiv R Das, Zhiyong Lu, Radha Poovendran, Somayeh Sojoudi, Costas J Spanos, Molei Tao, Mikko Tolonen, Ting Wang, Alan Yuille, Patrick Bryant, Carl Boettiger, Arvind Rao, Tapio Schneider, Georgios N Yannakakis, Laure Zanna, Ida Sim, Tarek Zohdi, Jack Gallant, Teresa Head-Gordon, Dawn Song
+    authors_more: 252
+    berkeley_authors: Yiyou Sun, Xinyang Han, Yuanbo Pang, Yuhan Cao, Yixiao Huang, Jeffrey Lin, Weishu Zhang, Tianren Zeng, Hanson Wen, Xiaoyuan Liu, Yushan Li, Wenxi Deng, Huiqi Wang, Tao Sun, Zhun Wang, Bohan Lyu, Maggie Kuang, Alexander Schubert, Lukas Kim, Kunyang Sun, Yingze Wang, Ruiqi Zhang, Carlo Bosio, Joe Cavanagh, Stefano De Castro, Hengyu Fu, Yi Li, Qiuyang Mang, Justin Purnomo, Scott Rankin, Tianneng Shi, Haocheng Wang, Ruoxi Wu, Fan Xu, Tianyue Zhou, Yan Zhu, Yishu Zhu, Rao Fu, Zhenyu He, Langlang Li, Lu Lu, Rhea Zhan, Mark W Mueller, Somayeh Sojoudi, Costas J Spanos, Carl Boettiger, Ida Sim, Tarek Zohdi, Teresa Head-Gordon, Dawn Song
+    track: Evaluations & Datasets Track
+    track_id: ed
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=L1pAwhCE4k
+    first_at: Friday, Atlanta Poster Session 6
+  p148578:
+    title: 'NitroBox: Lightning-Fast Sandbox for Large-Scale RL Training'
+    url: https://neurips.cc/virtual/2026/poster/148578
+    authors: Yuzhou Nie, Ruilin Zhou, Zhaorun Chen, Jingyang Zhang, Yan Shao, Hongwei Li, Bo Li, Dawn Song, Wenbo Guo
+    sources:
+    - text: OpenReview
+      url: https://openreview.net/forum?id=wmjiv6thuV
+    first_at: Friday, Atlanta Poster Session 6
+footer:
+- Schedule compiled from the official NeurIPS 2026 program on neurips.cc (the orals and posters data feed, the tutorial and workshop listings, and the dates and committees pages), retrieved December 2, 2026. Session times, rooms and poster positions may change; check the official program on the day.
+- Coverage includes 224 papers accepted to the main track, the Evaluations & Datasets Track and the Position Paper Track. Workshop papers, workshop speakers, competitions and expo events are not covered. The program lists tutorial presenters and workshop organizers by name only, so BAIR faculty were identified there by matching names against the BAIR faculty list.
+- Affiliations come from each author's NeurIPS profile as published in the program data. 24 of the 2,366 author entries on these papers have no affiliation listed, and a paper whose Berkeley authors list a different institution, or none, will be missing from this page.
+footer_links:
+- text: NeurIPS 2026
+  url: https://neurips.cc/Conferences/2026
+- text: Official dates
+  url: https://neurips.cc/Conferences/2026/Dates
+- text: Official paper list
+  url: https://neurips.cc/virtual/2026/papers.html
+- text: BAIR faculty
+  url: https://bair.berkeley.edu/people/faculty
