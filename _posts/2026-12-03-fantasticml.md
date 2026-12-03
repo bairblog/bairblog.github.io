@@ -189,7 +189,6 @@ Every evaluation fixes its environment to some degree, and the degree decides wh
 
 ---
 
-<!-- Add the paper link here once it is live on arXiv. -->
-**Website:** [fantastic-ml.com](https://fantastic-ml.com) &nbsp;·&nbsp; **Code:** [github.com/imbernoulli/fantastic-ml](https://github.com/imbernoulli/fantastic-ml)
+**Paper:** [arXiv:2612.03329](https://arxiv.org/pdf/2612.03329) &nbsp;·&nbsp; **Website:** [fantastic-ml.com](https://fantastic-ml.com) &nbsp;·&nbsp; **Code:** [github.com/imbernoulli/fantastic-ml](https://github.com/imbernoulli/fantastic-ml)
 
 *This post is based on the paper "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research" by Bohan Lyu\*, Hengyu Fu\*, Zhifei Li\*, Siqiao Huang\*, Jiaru Zhang\*, Fang Wu\*, Wenduo Cheng\*, Wenkun He\*, Zichen Wang\*, Ji Xie\*, Shuaike Shen\*, Bingda Tang\*, Qixin Xu\*, Haozhe Jiang\*, Zixuan Wang\*, Xingyu Dang\*, Jingxu Xie\*, Zhining Zhang\*, Yucheng Yang\*, Haixu Wu, Kazusato Oko, Gan Luo, Ruogu Chen, Ming Liu, Jayden Teoh, Kunjun Li, Zirui Wang, Sumanth Varambally, Salva Rühling Cachay, Kun Wang, Zeyun Deng, Hantao Lou, Yihan Geng, Hermann Kumbong, Yichuan Wang, Xingyang Li, Runhan Huang, Xiangcheng Zhang, Wenhao Chai, Yanay Rosen, Xinyue Ai, Zeyuan Hu, Evan Trop, Benhao Huang, Fan Nie, Yiran Zhang, Rushi Qiang, Xinghan Li, Xinyang Han, Chengshuai Shi, Yunjia He, Yadi Cao, Ruqi Zhang, Ziran Wang, Chao Beyond Zhou\*, Kannan Ramchandran, Yilun Du, Max Simchowitz, Jose Blanchet, Louis-Philippe Morency, Trevor Darrell, Jian Ma, Jason D. Lee, Pieter Abbeel, Jure Leskovec, Tri Dao, Jiantao Jiao, Ion Stoica and Dawn Song (\*core contributors).*
