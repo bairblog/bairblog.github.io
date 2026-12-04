@@ -6,7 +6,7 @@ author:     Brian Cheung
 visible:    True
 excerpt_separator: <!--more-->
 show_comments: True
-img: /assets/fovea/translate_only.png
+img: https://bair.berkeley.edu/static/blog/fovea/translate_only.png
 ---
 
 ## Why we need Attention

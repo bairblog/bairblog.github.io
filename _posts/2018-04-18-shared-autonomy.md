@@ -3,7 +3,7 @@ layout:             post
 title:              "Shared Autonomy via Deep Reinforcement Learning"
 date:               2018-04-18 9:00:00
 author:             <a href="https://people.eecs.berkeley.edu/~reddy/">Siddharth Reddy</a>
-img:                /assets/shared-autonomy/javdani.png
+img:                https://bair.berkeley.edu/static/blog/shared-autonomy/javdani.png
 excerpt_separator:  <!--more-->
 visible:            True
 show_comments:      True

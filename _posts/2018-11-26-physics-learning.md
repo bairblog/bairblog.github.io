@@ -5,7 +5,7 @@ date:               2018-11-26 9:00:00
 author:             <a href="http://people.eecs.berkeley.edu/~kellman/">Michael Kellman</a>,
                     <a href="https://emrahbostan.com/">Emrah Bostan</a>, and
                     <a href="http://www.laurawaller.com/">Laura Waller</a><br>
-img:                /assets/physics/figure4.png
+img:                https://bair.berkeley.edu/static/blog/physics/figure4.png
 excerpt_separator:  <!--more-->
 visible:            True
 show_comments:      True

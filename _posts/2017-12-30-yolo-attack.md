@@ -3,7 +3,7 @@ layout:             post
 title:              "Physical Adversarial Examples Against Deep Neural Networks"
 date:               2017-12-30 9:00:00
 author:             Ivan Evtimov, Kevin Eykholt, Earlence Fernandes, and Bo Li 
-img:                /assets/yolo/image1.png
+img:                https://bair.berkeley.edu/static/blog/yolo/image1.png
 excerpt_separator:  <!--more-->
 visible:            True
 show_comments:      True

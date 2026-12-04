@@ -1,0 +1,31 @@
+{%- comment -%}
+  Standard note about a post: small grey text, worded the same way in every post.
+  _layouts/post.html prints it directly above "Paper and links" (so above "Citation"),
+  or at the end of the article when the post has neither.
+
+  Front matter, every field optional:
+
+    based_on:
+      title:      "Title of the paper"
+      authors:    "First Author, Second Author and Third Author"
+      url:        "https://arxiv.org/abs/..."
+      written_by: "Who wrote the post"   # only when they differ from the paper's authors
+    disclosure:   "Anything readers should know: AI use, funding, conflicts of interest."
+
+  which prints:
+
+    About this post
+    Based on the paper “Title” by Authors. Written for the BAIR Blog by Who.
+    Disclosure. Anything readers should know.
+{%- endcomment -%}
+{%- if page.based_on or page.disclosure %}
+<aside class="post-disclosure" aria-labelledby="about-this-post">
+  <h2 class="post-disclosure__title" id="about-this-post">About this post</h2>
+  {%- if page.based_on %}
+  <p>Based on the paper {% if page.based_on.url %}<a href="{{ page.based_on.url | escape }}">{% endif %}“{{ page.based_on.title }}”{% if page.based_on.url %}</a>{% endif %}{% if page.based_on.authors %} by {{ page.based_on.authors }}{% endif %}.{% if page.based_on.written_by %} Written for the BAIR Blog by {{ page.based_on.written_by }}.{% endif %}</p>
+  {%- endif %}
+  {%- if page.disclosure %}
+  <p><span class="post-disclosure__label">Disclosure.</span> {{ page.disclosure }}</p>
+  {%- endif %}
+</aside>
+{% endif -%}

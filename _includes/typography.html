@@ -1,0 +1,17 @@
+{%- assign typography = site.data.typography -%}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+{% for stylesheet in typography.stylesheets %}
+<link rel="stylesheet" href="{{ stylesheet | escape }}">
+{% endfor %}
+<style id="site-typography">
+  :root {
+    --font-body: {{ typography.body }};
+    --font-headings: {{ typography.headings }};
+    --font-captions: {{ typography.captions }};
+    --font-ui: {{ typography.ui }};
+    --font-navigation: {{ typography.navigation }};
+    --font-footer: {{ typography.footer }};
+    --font-code: {{ typography.code }};
+  }
+</style>

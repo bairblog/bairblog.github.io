@@ -3,7 +3,7 @@ layout:             post
 title:              "On the Stepwise Nature of <br> Self-Supervised Learning"
 date:               2023-07-10  9:00:00
 author:             <a href="https://james-simon.github.io/">Jamie Simon</a>
-img:                /assets/eigenlearning/eigenlearning_blog_post_fig1.mp4
+img:                https://bair.berkeley.edu/static/blog/eigenlearning/eigenlearning_blog_post_fig1.mp4
 excerpt_separator:  <!--more-->
 visible:            True
 show_comments:      False

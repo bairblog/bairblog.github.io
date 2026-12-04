@@ -37,6 +37,79 @@ sup.author-affiliation-mark {
   font-size: 0.95rem;
 }
 
+.fcs2-compare-table {
+  margin: 1.5em 0;
+  overflow-x: auto;
+}
+
+.fcs2-compare-table table {
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.fcs2-compare-table th,
+.fcs2-compare-table td {
+  padding: 0.5rem 0.65rem;
+}
+
+/*
+ * FrontierCS 2 post. The byline names the post's author at the normal byline
+ * size. The paper's 61 authors (front matter `paper_authors`) and their 19
+ * affiliations follow as one smaller, quieter credit block. Sizes are in em,
+ * relative to the byline, with a pixel floor so the list stays legible.
+ * `.post-date` (every post) keeps the date from splitting across two lines.
+ */
+.fcs2-author,
+.post-date {
+  white-space: nowrap;
+}
+
+.post-paper-authors {
+  margin-top: 0.85em;
+  font-size: max(0.7em, 12px);
+  line-height: 1.6;
+}
+
+.post-paper-authors a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(0, 0, 0, 0.2);
+  text-underline-offset: 0.18em;
+}
+
+.post-paper-authors a:hover,
+.post-paper-authors a:focus {
+  color: #0076df;
+  text-decoration: underline;
+}
+
+.post-paper-authors + .post-affiliations {
+  margin-top: 0.7em;
+  font-size: max(0.62em, 11px);
+  line-height: 1.7;
+}
+
+.fcs2-aff {
+  display: inline-block;
+  margin: 0 0.55em;
+  white-space: nowrap;
+}
+
+.fcs2-legend {
+  display: block;
+  margin-top: 0.35em;
+}
+
+@media screen and (max-width: 32em) {
+  .post-paper-authors {
+    font-size: max(0.62em, 12px);
+  }
+
+  .post-paper-authors + .post-affiliations {
+    font-size: max(0.56em, 11px);
+  }
+}
+
 .cuda-mlx-fig-caption {
   margin: 0.6em auto 1.6em;
   max-width: 45em;
@@ -98,25 +171,13 @@ sup.author-affiliation-mark {
   padding: 1em 1.1em;
 }
 
-/*
-Styles for home page logo and nav
-*/
-
-.bair-logo {
-    width: 90%;
-}
-
-.bair-blog-site-nav {
-    margin-top: 30px;
-}
-
-@media screen and (min-width: 32em){
-    .bair-logo {
-        width: 57%;
-    }
-    .site-nav.bair-blog-site-nav {
-        margin-top:-30px;
-    }
+/* A BibTeX entry wraps inside the column. A long author list is one line in
+   the source and would otherwise scroll sideways for thousands of pixels;
+   copying the block still gives the original, unwrapped entry. */
+.language-bibtex pre,
+.language-bibtex pre code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
 .videoWrapper {
@@ -201,6 +262,20 @@ Styles for home page logo and nav
     height: 170px;
 }
 
+/*
+ * Conference round-up posts ("BAIR at CoRL 2026", "BAIR at NeurIPS 2026"):
+ * the conference's own logo, shown as a bordered card rather than a
+ * full-width picture. The file itself stays 1600x837 for social previews.
+ */
+img.conf-card {
+  width: 100%;
+  max-width: 600px;
+  box-sizing: border-box;
+  border: 1px solid #e2e6ea;
+  border-radius: 10px;
+  background: #fff;
+}
+
 /* Suppress "View on alphaXiv" badges injected by browser extensions / userscripts */
 a[href*="alphaxiv.org"],
 a[href*="alphaXiv"],
@@ -217,4 +292,80 @@ a[aria-label*="alphaXiv" i] {
   display: none !important;
   visibility: hidden !important;
   pointer-events: none !important;
+}
+
+/* Editors page: photo cards, three to a row, one grid per section
+   (Editorial Board, Faculty Advisor, Website Support, Social Media). */
+.editor-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px 16px;
+  margin: 20px 0 32px;
+}
+
+.editor-card {
+  min-width: 0;
+  font-size: 14.5px;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.editor-photo {
+  display: block;
+  width: 80px;
+  aspect-ratio: 1 / 1;
+  margin: 0 0 10px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.editor-name {
+  font-weight: 600;
+}
+
+.editor-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 6px;
+  margin-top: 2px;
+  font-size: 13px;
+  color: #6b6b6b;
+}
+
+.editor-x {
+  margin: -4px -6px;
+  padding: 4px 6px;
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Phones: one person per line, the photo beside the name. */
+@media screen and (max-width: 480px) {
+  .editor-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .editor-card {
+    display: grid;
+    grid-template-columns: 56px minmax(0, 1fr);
+    column-gap: 14px;
+    align-items: center;
+  }
+
+  .editor-photo {
+    grid-row: 1 / span 2;
+    width: 56px;
+    margin: 0;
+  }
+
+  .editor-name {
+    align-self: end;
+  }
+
+  .editor-meta {
+    align-self: start;
+    margin-top: 0;
+  }
 }

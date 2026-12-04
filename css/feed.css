@@ -1,0 +1,59 @@
+/* How /feed.xml looks when a person opens it in a browser. Feed readers ignore this
+   file. Without it a browser shows the raw XML, which reads as a broken page. */
+rss {
+  display: block;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 20px 72px;
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  color: #333B43;
+}
+
+/* Hide everything first; the rule after it shows the parts to keep. Both match
+   <item> with the same weight, so the order decides. */
+channel > *,
+item > * {
+  display: none;
+}
+
+channel,
+channel > title,
+channel > item,
+item > title,
+item > pubDate {
+  display: block;
+}
+
+channel > title {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #04203C;
+}
+
+channel > title::after {
+  content: "This is the blog's RSS feed. To subscribe, copy this page's address into a feed reader. The posts in the feed are listed below, newest first.";
+  display: block;
+  margin: 14px 0 28px;
+  padding: 14px 16px;
+  background: #EFF5FB;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #29333C;
+}
+
+item {
+  padding: 12px 0;
+  border-top: 1px solid #E5E5E5;
+}
+
+item > title {
+  font-weight: 600;
+  color: #04203C;
+}
+
+item > pubDate {
+  font-size: 14px;
+  color: #5A6570;
+}

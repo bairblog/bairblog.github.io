@@ -5,7 +5,7 @@ date:               2018-11-14 9:00:00
 author:             <a href="https://people.eecs.berkeley.edu/~erolf/">Esther Rolf</a>$^*$,
                     <a href="https://people.eecs.berkeley.edu/~dfk/">David Fridovich-Keil</a>$^*$, and
                     <a href="http://people.eecs.berkeley.edu/~msimchow/index.html">Max Simchowitz</a><br>
-img:                /assets/adasearch/adasearch.png
+img:                https://bair.berkeley.edu/static/blog/adasearch/adasearch.png
 excerpt_separator:  <!--more-->
 visible:            True
 show_comments:      True

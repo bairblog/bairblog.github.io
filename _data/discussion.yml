@@ -1,0 +1,44 @@
+# Posts on X, Bluesky and LinkedIn attached to an article. Read by _includes/discussion.html.
+#
+# Every post gets the Discussion block without an entry here: share links, and
+# (when bluesky_search is on in _data/discussion_settings.yml) the public Bluesky
+# posts that link to the article. Add an entry only to attach an announcement
+# post, to list a thread first, or to hide something.
+#
+# The key is the post's slug: the file name in _posts/ without the date and ".md"
+# (2024-02-16-compound-ai-systems.md -> compound-ai-systems). Slugs are unique.
+#
+#   <slug>:
+#     x:
+#       post: https://x.com/berkeley_ai/status/<id>   # the announcement on X: embedded, gets "Reply on X"
+#                                                     # and "Repost on X" in place of "Share on X"
+#       replies: []                                   # optional: URLs or quoted IDs of replies to embed
+#     bluesky:
+#       post: https://bsky.app/profile/<handle>/post/<id>   # the announcement on Bluesky: listed first, gets "Reply on Bluesky"
+#                                                           # in place of "Share on Bluesky"
+#       threads: []                                         # other Bluesky posts to list first
+#     linkedin:
+#       post: https://www.linkedin.com/posts/<id>   # the announcement on LinkedIn: only linked, as "Comment on LinkedIn";
+#                                                   # must start with https://www.linkedin.com/
+#       embed: urn:li:share:<digits>                # optional: shows that post in a "LinkedIn" group, in LinkedIn's own
+#                                                   # frame. Copy it from the post's "Embed this post" code (the part
+#                                                   # after /embed/feed/update/); urn:li:activity:<digits> and
+#                                                   # urn:li:ugcPost:<digits> also work. Anything else is ignored.
+#     hidden: []   # never shown: Bluesky post URLs, https://bsky.app/profile/<handle> (everything by
+#                  # that account), X status URLs / quoted IDs, or Hacker News threads as
+#                  # https://news.ycombinator.com/item?id=<id>
+#
+# A reader's own post needs no entry to be found: a Bluesky post or a Hacker News story that
+# links to the article is listed by the reader's browser. Posts on X and LinkedIn cannot be
+# found that way, so add the ones worth showing here (x.replies, linkedin.embed).
+#
+# Always put X IDs in quotes (they are too long to be numbers).
+
+prompt-injection-defense:
+  x:
+    post: https://x.com/berkeley_ai/status/1910758028191928556
+
+compound-ai-systems:
+  bluesky:
+    threads:
+      - https://bsky.app/profile/tedunderwood.com/post/3kltumcsm3g2u

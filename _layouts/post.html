@@ -6,10 +6,13 @@ layout: default
   <h1>{{ page.title }}</h1>
   <div class="post-meta">
   {% if page.author %}
-  {{ page.author }} &nbsp;&nbsp;
+  {% if page.author == "Berkeley AI Research Editors" %}<a class="post-meta__editors post-authors" href="{{ site.baseurl }}/about/">Berkeley AI Research Editors</a>{% else %}<span class="post-authors">{{ page.author }}</span>{% endif %} &nbsp;&nbsp;
   {% endif %}
   {% if page.date %}
-  {{ page.date | date: site.date_format }}
+  <span class="post-date">{{ page.date | date: site.date_format }}</span>
+  {% endif %}
+  {% if page.paper_authors %}
+  <div class="post-paper-authors">{{ page.paper_authors }}</div>
   {% endif %}
   {% if page.affiliations %}
   <div class="post-affiliations">{{ page.affiliations }}</div>
@@ -23,39 +26,33 @@ layout: default
     </script>
 {% endfor %}
 
-<article class="post-content">
+{%- include figure_gate.html text=content flag=page.figure_numbers %}
+<article class="post-content"{% if fig_auto %} data-figure-numbers{% endif %}>
+  {%- if page.originally_at %}
+  <p class="post-origin">This post originally appeared on <a href="{{ page.originally_at.url | escape }}">{{ page.originally_at.name }}</a>.</p>
+  {%- endif %}
+  {%- if page.presented_at %}
+  <p class="post-origin">Work from {% if page.presented_at.url %}<a href="{{ page.presented_at.url | escape }}">{{ page.presented_at.venue }}</a>{% else %}{{ page.presented_at.venue }}{% endif %}{% if page.presented_at.session %}, presented at the {{ page.presented_at.session }}{% endif %}.</p>
+  {%- endif %}
+  {% if page.links or page.based_on or page.disclosure or page.presented_at.thread %}
+    {% capture links_block %}{% include post_disclosure.html %}{% include post_links.html %}{% endcapture %}
+    {% assign citation_heading = '<h2 id="citation">' %}
+    {% if content contains citation_heading %}
+      {% assign links_and_heading = links_block | append: citation_heading %}
+      {{ content | replace_first: citation_heading, links_and_heading }}
+    {% else %}
+      {{ content }}
+      {{ links_block }}
+    {% endif %}
+  {% else %}
   {{ content }}
+  {% endif %}
 </article>
 
-<div class="generic-box">
-Subscribe to our <a href="{{ site.baseurl }}/feed.xml">RSS feed</a>.
-{% if site.show_sharing_icons %}
-  {% include share_buttons.html %}
-{% endif %}
-</div>
+{% include standard_footer.html %}
 
 {% if site.show_post_footers %}
   {% include post_footer.html %}
-{% endif %}
-
-{% if site.disqus_shortname and page.show_comments %}
-  {% assign disqus_page_url = page.url | replace: 'index.html', '' | prepend: site.baseurl | prepend: site.url %}
-  <h1>Comments</h1>
-  <div id="disqus_thread"></div>
-  <script type="text/javascript">
-    var disqus_shortname = '{{ site.disqus_shortname }}';
-    var disqus_config = function () {
-      this.page.url = {{ disqus_page_url | jsonify }};
-      this.page.identifier = {{ page.id | jsonify }};
-      this.page.title = {{ page.title | strip_html | jsonify }};
-    };
-    (function() {
-      var dsq = document.createElement('script'); dsq.type = 'text/javascript'; dsq.async = true;
-      dsq.src = '//' + disqus_shortname + '.disqus.com/embed.js';
-      (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(dsq);
-    })();
-  </script>
-  <noscript>Please enable JavaScript to view the <a href="http://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
 {% endif %}
 
 {% if site.show_related_posts %}

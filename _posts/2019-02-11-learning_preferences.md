@@ -4,7 +4,7 @@ title:              "Learning Preferences by Looking at the World"
 date:               2019-02-11 9:00:00
 author:             <a href="https://rohinshah.com/">Rohin Shah</a> and 
                     <a href="https://krasheninnikov.github.io/about/">Dmitrii Krasheninnikov</a>
-img:                /assets/preferences/room.png
+img:                https://bair.berkeley.edu/static/blog/preferences/room.png
 excerpt_separator:  <!--more-->
 visible:            True
 show_comments:      True

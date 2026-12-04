@@ -5,6 +5,15 @@ date:               2026-01-10  09:00:00
 author:             <a href="https://henrypinkard.github.io/">Henry Pinkard</a>, <a href="https://Lakabuli.github.io/">Leyla Kabuli</a>, <a href="https://emarkley.github.io/">Eric Markley</a>, Tiffany Chien, <a href="https://people.eecs.berkeley.edu/~jiantao/">Jiantao Jiao</a>, <a href="https://www2.eecs.berkeley.edu/Faculty/Homepages/waller.html">Laura Waller</a><br>
 img:                https://bair.berkeley.edu/static/blog/information-driven-imaging/info_estimation_overview.png
 excerpt_separator:  <!--more-->
+links:
+  - label: Paper
+    url: "https://arxiv.org/abs/2405.20559"
+  - label: Code
+    url: "https://github.com/Waller-Lab/EncodingInformation"
+  - label: Project website
+    url: "https://waller-lab.github.io/EncodingInformationWebsite/"
+  - label: Follow-on paper
+    url: "https://arxiv.org/abs/2507.07789"
 visible:            True
 show_comments:      True
 ---

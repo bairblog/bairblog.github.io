@@ -3,7 +3,7 @@ layout: post
 title: "Generating 3D Molecular Conformers via Equivariant Coarse-Graining and Aggregated Attention"
 date: 2023-06-29  08:00:00
 author: <a href="https://www.linkedin.com/in/daniel-reidenbach/">Danny Reidenbach</a>, and <a href="https://a1k12.github.io/">Aditi S. Krishnapriyan</a>
-img: /assets/coarsenconf/schematic.png
+img: https://bair.berkeley.edu/static/blog/coarsenconf/schematic.png
 excerpt_separator: <!--more-->
 visible: True
 show_comments: False
@@ -12,7 +12,7 @@ show_comments: False
 <!-- twitter -->
 <meta name="twitter:title" content="Generating 3D Molecular Conformers via Equivariant Coarse-Graining and Aggregated Attention">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="/assets/coarsenconf/schematic.pdf">
+<meta name="twitter:image" content="https://bair.berkeley.edu/static/blog/coarsenconf/schematic.png">
 
 <meta name="keywords" content="equivariance, gnn, molecule, coarse, hierachical, geometric deep learning, conditional generation">
 <meta name="description" content="The BAIR Blog">

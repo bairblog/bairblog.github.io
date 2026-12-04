@@ -20,6 +20,17 @@ Contents:
 - [References](#references)
 
 
+## Global typography
+
+Edit `_data/typography.yml` to change the site's font families in one place:
+`body` controls article text and homepage excerpts; `headings`, `captions`,
+`ui` (bylines and controls), `navigation`, `footer`, and `code` control the
+other shared styles. Each value is a CSS font stack. To use a new web font,
+add its CSS URL to `stylesheets` in that same file, including the needed
+weights and italics. System fonts such as Georgia need no stylesheet.
+Jekyll rebuilds these settings automatically during local preview; refresh
+the browser to see the change. Article-specific font flags are not needed.
+
 # Quick Pipeline
 
 A quick TL;DR for the entire pipeline:
@@ -49,6 +60,26 @@ section is intended as a guide for members of the blog editorial board when they
 have to convert posts in Google Doc form (from the student/postdoc/faculty
 authors) to Markdown.
 
+## Paper, Code and Data Links
+
+Keep links to the paper, code, data and project page out of the teaser (the
+text above `<!--more-->`, which the home page shows) and out of the byline.
+List them in the post's front matter instead:
+
+```yaml
+links:
+  - label: Paper
+    url: "https://arxiv.org/abs/XXXX.XXXXX"
+  - label: Code
+    url: "https://github.com/..."
+```
+
+The post layout prints them as a "Paper and links" section in the same place
+under every article: directly above the post's `## Citation` heading, or at the
+end of the article if the post has none. End the post with `## Citation` and
+the BibTeX entry in a fenced block marked `bibtex`, so that the entry wraps on
+phones instead of scrolling sideways.
+
 ## Images
 
 To avoid putting all images and gifs into this GitHub repository, and to avoid
@@ -57,6 +88,11 @@ images inside the folder `/project/eecs/bair/www-bair/static/blog`.
 (Notice that the old location was /eecs/interact but now it should be /eecs/bair.) 
 To upload images to the server, see instructions [here](#push-to-the-server) and [here](#setting-permissions).
 Each blog post gets its own folder of images/gifs, even if it has only one.
+
+To upload the current checkout's assets, run `bash upload-assets.sh YOUR_EECS_USERNAME`.
+The script stages a fresh copy, uploads it to `/project/eecs/bair/www-bair/static/blog/`,
+and applies group `bair-www` and mode `775` only to the uploaded paths that need changes.
+It retains unrelated server files. Your EECS account must belong to `bair-www`.
 
 Make sure you avoid using the `site.url` and `site.baseurl` liquid tags. That
 is, earlier we used the following code:
@@ -174,14 +210,19 @@ should have gotten confirmation from the student authors that the preview on
   url:         "http://bair.berkeley.edu"
   ```
 
-  Don't forget to also deal with comments! See next bullet point.
+- Comments: every post ends with a Discussion block
+  (`_includes/discussion.html`). Readers reply on X and Bluesky. Public Bluesky
+  posts that link to the article are listed in the reader's browser; nothing is
+  set up per post. Settings are in `_data/discussion_settings.yml`.
 
-- Set comments to be False (by setting `show_comments: False`) on the master
-  branch, and during any development. Set it to be True only when we first
-  publish it live. Disqus is tracking the first instance when it sees the
-  comments section being generated, so these comment alert emails Disqus is
-  sending redirects to posts under /jacky or /jane. (Note: this was before when
-  we had separate folders for previewing the BAIR Blog.)
+  - To attach the announcement post to an article, add the post's slug (its
+    file name in `_posts/` without the date and `.md`) to
+    `_data/discussion.yml`, with `x: post:` and/or `bluesky: post:` set to the
+    address of the announcement. The file starts with a commented example.
+  - To hide a reply, add its address to `hidden:` under the same slug. A
+    Bluesky profile address hides everything by that account.
+  - Disqus is no longer used. `show_comments` in a post's front matter has no
+    effect.
 
 - Make posts invisible (by setting `visible: False`) until we are ready for them
   to be pushed live. This isn't a problem if it's the master branch, but if it's
