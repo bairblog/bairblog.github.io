@@ -3,8 +3,8 @@ layout:             post
 title:              "SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model"
 date:               2026-12-27  9:00:00
 author:             <a href="https://qiayuanl.github.io/">Qiayuan Liao</a>, Yiyang Shao, <a href="https://junfeng-long.github.io/">Junfeng Long</a>, <a href="https://kzakka.com/">Kevin Zakka</a>, Roberto Horowitz, <a href="https://people.eecs.berkeley.edu/~pabbeel/">Pieter Abbeel</a> and <a href="https://hybrid-robotics.berkeley.edu/">Koushil Sreenath</a>
-img:                /assets/supermimic/card.jpg
-card_video:         /assets/supermimic/wm_on.mp4
+img:                https://bair.berkeley.edu/static/blog/supermimic/card.jpg
+card_video:         https://bair.berkeley.edu/static/blog/supermimic/wm_on.mp4
 excerpt_separator:  <!--more-->
 links:
   - label: Paper
@@ -35,7 +35,7 @@ Tracking large libraries of human motion capture is currently the main route to 
 <!--more-->
 
 <p style="text-align:center;">
-<video autoplay loop muted playsinline preload="metadata" poster="/assets/supermimic/real_bay.jpg" src="/assets/supermimic/real_bay.mp4" width="100%"></video>
+<video autoplay loop muted playsinline preload="metadata" poster="https://bair.berkeley.edu/static/blog/supermimic/real_bay.jpg" src="https://bair.berkeley.edu/static/blog/supermimic/real_bay.mp4" width="100%"></video>
 <br>
 <i><b>One tracker on a real Unitree G1.</b> Every real-robot clip in this post uses the same policy, with no per-motion tuning.</i>
 </p>
@@ -55,7 +55,7 @@ SuperMimic trains a world model and a policy together. Each iteration has three 
 3. **Improve the policy.** Starting from states in the buffer, the policy acts for 32 steps inside the frozen world model. Because the model is differentiable, the gradient of the tracking reward with respect to the policy parameters is computed analytically, by backpropagation through time. A critic estimates the return beyond the 32nd step.
 
 <p style="text-align:center;">
-<img src="/assets/supermimic/loop.png" width="100%" alt="Diagram of the training loop in three panels over a shared replay buffer. Collect data: the policy acts in the simulator. Fit world model: the model is trained on buffer windows. Improve policy: the policy is updated through the frozen world model.">
+<img src="https://bair.berkeley.edu/static/blog/supermimic/loop.png" width="100%" alt="Diagram of the training loop in three panels over a shared replay buffer. Collect data: the policy acts in the simulator. Fit world model: the model is trained on buffer windows. Improve policy: the policy is updated through the frozen world model.">
 <br>
 <i><b>The training loop.</b> The policy collects simulator transitions, the world model is fit to them, and the policy is improved by gradients through the frozen world model. Both networks update every iteration.</i>
 </p>
@@ -65,19 +65,19 @@ Two properties of this loop matter in practice. First, gradients never pass thro
 The three clips below compare the simulator with the world model's prediction for the same motion.
 
 <p style="text-align:center;">
-<video autoplay loop muted playsinline preload="metadata" poster="/assets/supermimic/wm_on.jpg" src="/assets/supermimic/wm_on.mp4" width="100%"></video>
+<video autoplay loop muted playsinline preload="metadata" poster="https://bair.berkeley.edu/static/blog/supermimic/wm_on.jpg" src="https://bair.berkeley.edu/static/blog/supermimic/wm_on.mp4" width="100%"></video>
 <br>
 <i><b>Policy on.</b> The policy acts on the world model's predicted states (blue), and the prediction stays close to the simulator.</i>
 </p>
 
 <p style="text-align:center;">
-<video autoplay loop muted playsinline preload="metadata" poster="/assets/supermimic/wm_off.jpg" src="/assets/supermimic/wm_off.mp4" width="100%"></video>
+<video autoplay loop muted playsinline preload="metadata" poster="https://bair.berkeley.edu/static/blog/supermimic/wm_off.jpg" src="https://bair.berkeley.edu/static/blog/supermimic/wm_off.mp4" width="100%"></video>
 <br>
 <i><b>Policy off.</b> The policy is switched off mid-motion. The robot falls, and the world model predicts the fall.</i>
 </p>
 
 <p style="text-align:center;">
-<video autoplay loop muted playsinline preload="metadata" poster="/assets/supermimic/wm_slip.jpg" src="/assets/supermimic/wm_slip.mp4" width="100%"></video>
+<video autoplay loop muted playsinline preload="metadata" poster="https://bair.berkeley.edu/static/blog/supermimic/wm_slip.jpg" src="https://bair.berkeley.edu/static/blog/supermimic/wm_slip.mp4" width="100%"></video>
 <br>
 <i><b>Slippery floor.</b> The friction drops as the robot brakes. The world model is told the new friction and predicts the slide.</i>
 </p>
@@ -87,7 +87,7 @@ The three clips below compare the simulator with the world model's prediction fo
 We evaluate on the 129,514 motions of the filtered BONES-SEED training set, 264.56 hours in total. Each motion is played once from its first frame, and we report the normalized return (the episode's reward sum divided by its maximum) and the number of motions on which the robot falls. SONIC's released checkpoint scores a normalized return of 0.90 on this benchmark.
 
 <p style="text-align:center;">
-<img src="/assets/supermimic/compute_chart.png" width="100%" alt="Left: normalized return against GPU-hours on a log axis. SuperMimic on one and on two H100 GPUs crosses the SONIC checkpoint's 0.90 at about 3 GPU-hours, against about 21,000 GPU-hours for SONIC. Right: GPU-hours to a target return and 8-step world-model prediction error against dataset length from 1 to 264 hours.">
+<img src="https://bair.berkeley.edu/static/blog/supermimic/compute_chart.png" width="100%" alt="Left: normalized return against GPU-hours on a log axis. SuperMimic on one and on two H100 GPUs crosses the SONIC checkpoint's 0.90 at about 3 GPU-hours, against about 21,000 GPU-hours for SONIC. Right: GPU-hours to a target return and 8-step world-model prediction error against dataset length from 1 to 264 hours.">
 <br>
 <i><b>Return against compute.</b> Left: SuperMimic on one and two H100 GPUs, against the return of SONIC's released checkpoint (dashed). Right: as the dataset grows from 1 to 264 hours, the compute needed to reach a target return grows much more slowly than the data, and the world model's 8-step prediction error stays between 0.007 and 0.011.</i>
 </p>
@@ -103,7 +103,7 @@ On one H100, SuperMimic passes 0.90 within 3 hours. Against SONIC's reported run
 The failures are concentrated in the most dynamic motions. SONIC's checkpoint fails all 44 flips, all 22 side rolls, all 8 clips of one dance routine and 15 of the 24 broad jumps. The one-GPU SuperMimic policy fails one flip and two side rolls, and the two-GPU policy fails nothing.
 
 <p style="text-align:center;">
-<video autoplay loop muted playsinline preload="metadata" poster="/assets/supermimic/grid.jpg" src="/assets/supermimic/grid.mp4" width="100%"></video>
+<video autoplay loop muted playsinline preload="metadata" poster="https://bair.berkeley.edu/static/blog/supermimic/grid.jpg" src="https://bair.berkeley.edu/static/blog/supermimic/grid.mp4" width="100%"></video>
 <br>
 <i><b>Benchmark motions.</b> A sample of the motions in the benchmark, played in simulation.</i>
 </p>
@@ -120,7 +120,7 @@ This comparison has limits, and they should be read alongside the numbers.
 To remove those differences we also ran a controlled comparison on 40 LAFAN1 clips (2.45 hours). The baseline, PPO-Sim, is PPO trained in the simulator. It shares SuperMimic's motions, observations, reward, termination, domain randomization, network sizes and evaluation protocol, and it uses BeyondMimic's PPO hyperparameters with 8,192 environments per GPU, twice SuperMimic's.
 
 <p style="text-align:center;">
-<img src="/assets/supermimic/ppo_critic.png" width="100%" alt="Left: normalized return against wall-clock hours. SuperMimic on one GPU reaches 0.82 in about an hour, while PPO-Sim on 1, 4 and 8 GPUs plateaus between 0.60 and 0.72 over 18 hours. Right: final return and hours to return 0.82 against imagination horizon from 8 to 128, with and without the critic.">
+<img src="https://bair.berkeley.edu/static/blog/supermimic/ppo_critic.png" width="100%" alt="Left: normalized return against wall-clock hours. SuperMimic on one GPU reaches 0.82 in about an hour, while PPO-Sim on 1, 4 and 8 GPUs plateaus between 0.60 and 0.72 over 18 hours. Right: final return and hours to return 0.82 against imagination horizon from 8 to 128, with and without the critic.">
 <br>
 <i><b>Controlled comparison and the role of the critic.</b> Left: SuperMimic on one GPU against PPO-Sim on 1, 4 and 8 GPUs. Right: final return and time to a return of 0.82 as the imagination horizon changes, with and without the critic.</i>
 </p>
@@ -138,7 +138,7 @@ We see three sources, and each can be measured separately.
 **First-order gradients use those rollouts efficiently.** To separate this from the previous point, we ran PPO on rollouts from the same world model (PPO-WM). SuperMimic reaches PPO-WM's best training return with about 64× fewer imagined steps.
 
 <p style="text-align:center;">
-<img src="/assets/supermimic/rollouts.png" width="100%" alt="Left: steps per second against the number of parallel environments for the world model and for MuJoCo Warp, with ratios of 11, 26 and 62 times marked. Right: training return against imagined steps for SuperMimic and four PPO-WM configurations.">
+<img src="https://bair.berkeley.edu/static/blog/supermimic/rollouts.png" width="100%" alt="Left: steps per second against the number of parallel environments for the world model and for MuJoCo Warp, with ratios of 11, 26 and 62 times marked. Right: training return against imagined steps for SuperMimic and four PPO-WM configurations.">
 <br>
 <i><b>Rollout speed and sample efficiency.</b> Left: steps per second of the world model and of MuJoCo Warp, measured on an H100. Right: training return against the number of imagined steps for SuperMimic and for PPO on world-model rollouts.</i>
 </p>
@@ -154,13 +154,13 @@ The critic also changes how the policy behaves under disturbance. We applied vel
 The policy transfers to a Unitree G1 without per-motion tuning. The motions we ran on hardware include a skipping jump, a side roll, a 90° flip and an in-place 360° flip.
 
 <p style="text-align:center;">
-<video autoplay loop muted playsinline preload="metadata" poster="/assets/supermimic/real_mosaic.jpg" src="/assets/supermimic/real_mosaic.mp4" width="100%"></video>
+<video autoplay loop muted playsinline preload="metadata" poster="https://bair.berkeley.edu/static/blog/supermimic/real_mosaic.jpg" src="https://bair.berkeley.edu/static/blog/supermimic/real_mosaic.mp4" width="100%"></video>
 <br>
 <i><b>One policy, many motions.</b> Real-robot clips of a single SuperMimic tracker on the Unitree G1.</i>
 </p>
 
 <p style="text-align:center;">
-<video controls playsinline preload="none" poster="/assets/supermimic/film.jpg" src="/assets/supermimic/film.mp4" width="100%"></video>
+<video controls playsinline preload="none" poster="https://bair.berkeley.edu/static/blog/supermimic/film.jpg" src="https://bair.berkeley.edu/static/blog/supermimic/film.mp4" width="100%"></video>
 <br>
 <i><b>Project video.</b> The full video from the project page.</i>
 </p>

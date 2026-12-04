@@ -7,7 +7,7 @@ author:             <a href="https://people.eecs.berkeley.edu/~seita/">Daniel Se
                     <a href="https://mjd3.github.io/">Mike Danielczuk</a>,
                     <a href="https://mmatl.github.io/">Matthew Matl</a>, and 
                     <a href="http://goldberg.berkeley.edu/">Ken Goldberg</a><br>
-img:                /assets/depth_sensing/two_cubes_side_by_side_v01.png
+img:                https://bair.berkeley.edu/static/blog/depth_sensing/two_cubes_side_by_side_v01.png
 excerpt_separator:  <!--more-->
 visible:            True
 show_comments:      True

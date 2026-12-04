@@ -16,13 +16,13 @@ show_comments:      False
 <meta name="twitter:title" content="BAIR at NeurIPS 2026">
 <meta name="twitter:card" content="summary_large_image">
 <!-- PRODUCTION: <meta name="twitter:image" content="https://bair.berkeley.edu/static/blog/bair-at-neurips-2026/cover.jpg"> -->
-<meta name="twitter:image" content="https://bairblog.github.io/assets/bair-at-neurips-2026/cover.jpg">
+<meta name="twitter:image" content="https://bair.berkeley.edu/static/blog/bair-at-neurips-2026/cover.jpg">
 
 <meta name="keywords" content="NeurIPS, machine learning, conference, schedule, BAIR">
 <meta name="description" content="BAIR at NeurIPS 2026: a day-by-day schedule of Berkeley faculty, student and postdoc research, December 6–13 in Sydney, Atlanta and Paris, with full author lists.">
 <meta name="author" content="Berkeley AI Research Editors">
 
-<p style="text-align:center;"><img class="conf-card" src="{{ site.baseurl }}/assets/bair-at-neurips-2026/cover.jpg" alt="The NeurIPS logo: an arc of purple, neuron-like connected dots beside the words Neural Information Processing Systems" width="100%"></p>
+<p style="text-align:center;"><img class="conf-card" src="https://bair.berkeley.edu/static/blog/bair-at-neurips-2026/cover.jpg" alt="The NeurIPS logo: an arc of purple, neuron-like connected dots beside the words Neural Information Processing Systems" width="100%"></p>
 
 The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See below for the full schedule of sessions with BAIR members, including papers co-authored with collaborators at other universities and companies.
 

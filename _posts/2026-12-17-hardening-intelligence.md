@@ -3,8 +3,8 @@ layout:             post
 title:              "Hardening Neural Networks for Space"
 date:               2026-12-17  9:00:00
 author:             <a href="https://peterma.ca/">Peter Ma</a> and <a href="https://joshbloom.org/">Joshua S. Bloom</a>
-img:                /assets/hardening-intelligence/card.jpg
-cover:              '<p style="text-align:center;"><img src="/assets/hardening-intelligence/image1.jpg" alt="Three extreme environments for neural networks, side by side. The ATLAS detector at CERN, a nuclear reactor core and the James Webb Space Telescope" width="100%"><br><i><b>Extreme environments for fault-tolerant neural networks.</b> The ATLAS detector at CERN (left), a nuclear reactor core (center), and the James Webb Space Telescope (right).</i></p>'
+img:                https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg
+cover:              '<p style="text-align:center;"><img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image1.jpg" alt="Three extreme environments for neural networks, side by side. The ATLAS detector at CERN, a nuclear reactor core and the James Webb Space Telescope" width="100%"><br><i><b>Extreme environments for fault-tolerant neural networks.</b> The ATLAS detector at CERN (left), a nuclear reactor core (center), and the James Webb Space Telescope (right).</i></p>'
 excerpt_separator:  <!--more-->
 links:
   - label: Paper
@@ -32,7 +32,7 @@ Radiation flips bits in memory, and a neural network whose weights have been sil
 <!--more-->
 
 <p style="text-align:center;">
-<img src="/assets/hardening-intelligence/image1.jpg" width="100%">
+<img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image1.jpg" width="100%">
 <br>
 <i><b>Extreme environments for fault-tolerant neural networks.</b> The ATLAS detector at CERN (left), a nuclear reactor core (center), and the James Webb Space Telescope (right).</i>
 </p>
@@ -42,7 +42,7 @@ Decades of work and hundreds of PhD theses have been devoted to hardening instru
 The common denominator of these environments is radiation, and the vulnerable component is the High Bandwidth Memory (HBM) used to serve these models. HBM achieves its performance by vertically stacking memory dies, in some cases up to 12 layers high, to store a model’s weights.
 
 <p style="text-align:center;">
-<img src="/assets/hardening-intelligence/image2.png" width="80%">
+<img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image2.png" width="80%">
 <br>
 <i><b>Stacked High Bandwidth Memory.</b> HBM reaches its bandwidth by stacking DRAM dies and connecting them with through-silicon vias. Source: Semiconductor Engineering.</i>
 </p>
@@ -58,7 +58,7 @@ A prevalent hypothesis for the effectiveness of neural networks is manifold lear
 Consider a random bit flip, which can corrupt the arithmetic and produce meaningless outputs. The difficulty is recognizing such outputs at inference time, when no ground truth is available. If the data and a model’s intermediate representations lie on a low-dimensional manifold, a small perturbation will readily push a representation off that manifold, because far more directions lead away from the manifold than lie along it.
 
 <p style="text-align:center;">
-<img src="/assets/hardening-intelligence/image3.gif" width="100%">
+<img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image3.gif" width="100%">
 <br>
 <i><b>Off the manifold.</b> Clean data lives on a lower-dimensional surface. A bit flip pushes a representation into one of the many directions that are not on that surface.</i>
 </p>
@@ -70,7 +70,7 @@ In our method the manifold is represented by a low-rank subspace, which is not l
 The first stage is detection. The goal is to isolate the “syndrome” vector that must be removed. We apply a projection matrix to a given row vector and subtract the projected vector from the original. The key property of a projection matrix is that vectors in the lower-dimensional subspace are left unchanged, while vectors outside it are mapped to a vector within it. Detecting a fault therefore reduces to measuring the change produced by the projection. If the difference is zero, the syndrome is zero and the gate remains closed. If the difference is large, the gate opens.
 
 <p style="text-align:center;">
-<img src="/assets/hardening-intelligence/image4.gif" width="100%">
+<img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image4.gif" width="100%">
 <br>
 <i><b>Detection.</b> Project the vector and subtract. A difference of zero means the gate stays closed. A large difference is the syndrome, and the gate opens.</i>
 </p>
@@ -82,7 +82,7 @@ Masking a component neutralizes the immediate spike, but the missing value must 
 This introduces a further problem: the projection also alters the clean entries that required no repair. To prevent this, we multiply the original vector by the complement of the mask and add the inpainted values. The entries that were already nearly correct are preserved, and only the damaged entries are replaced.
 
 <p style="text-align:center;">
-<img src="/assets/hardening-intelligence/image5.gif" width="100%">
+<img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image5.gif" width="100%">
 <br>
 <i><b>Correction.</b> Once the gate opens, only the damaged coordinates are repaired, and the missing values are inpainted back onto the manifold.</i>
 </p>

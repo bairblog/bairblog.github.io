@@ -89,6 +89,11 @@ images inside the folder `/project/eecs/bair/www-bair/static/blog`.
 To upload images to the server, see instructions [here](#push-to-the-server) and [here](#setting-permissions).
 Each blog post gets its own folder of images/gifs, even if it has only one.
 
+To upload the current checkout's assets, run `bash upload-assets.sh YOUR_EECS_USERNAME`.
+The script stages a fresh copy, uploads it to `/project/eecs/bair/www-bair/static/blog/`,
+and applies group `bair-www` and mode `775` only to the uploaded paths that need changes.
+It retains unrelated server files. Your EECS account must belong to `bair-www`.
+
 Make sure you avoid using the `site.url` and `site.baseurl` liquid tags. That
 is, earlier we used the following code:
 

@@ -6,7 +6,7 @@ author:     Chelsea Finn
 visible:    True
 excerpt_separator: <!--more-->
 show_comments: true
-img: /assets/maml/maml.png
+img: https://bair.berkeley.edu/static/blog/maml/maml.png
 ---
 
 A key aspect of intelligence is versatility -- the capability of doing many
@@ -54,7 +54,7 @@ recent papers, most commonly using the technique for [hyperparameter][5] and
 
 ### Few-Shot Learning
 
-<img src="{{site.url}}{{site.baseurl}}/assets/maml/segway.jpg" alt="maml" width="160" hspace="30" align="right">
+<img src="https://bair.berkeley.edu/static/blog/maml/segway.jpg" alt="maml" width="160" hspace="30" align="right">
 In 2015, [Brendan Lake et al.][19] published a paper that challenged modern machine
 learning methods to be able to learn new concepts from one or a few instances of
 that concept. As an example, Lake suggested that humans can learn to identify

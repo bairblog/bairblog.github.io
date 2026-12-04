@@ -54,6 +54,7 @@ share_stumbleupon: false
 share_hackernews: true
 
 # Build settings
+exclude: [upload-assets.sh]
 markdown:     kramdown
 redcarpet:
   extensions: ['smart', 'tables', 'with_toc_data']

@@ -4,7 +4,7 @@ title:      "Model-based Reinforcement Learning with Neural Network Dynamics"
 date:       2017-11-30 9:00:00
 author:     Anusha Nagabandi, Gregory Kahn
 visible:    True
-img:        /assets/model-rl/fig_1a.png
+img:        https://bair.berkeley.edu/static/blog/model-rl/fig_1a.png
 excerpt_separator: <!--more-->
 show_comments: True
 ---

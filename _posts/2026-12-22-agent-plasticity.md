@@ -21,7 +21,7 @@ show_comments: False
 <meta name="twitter:title" content="Agent Plasticity: Measuring How Well AI Agents Get Better Through Experience">
 <meta name="twitter:card" content="summary_large_image">
 <!-- PRODUCTION: <meta name="twitter:image" content="https://bair.berkeley.edu/static/blog/agent-plasticity/cover.png"> -->
-<meta name="twitter:image" content="https://bairblog.github.io/assets/agent-plasticity/cover.png">
+<meta name="twitter:image" content="https://bair.berkeley.edu/static/blog/agent-plasticity/cover.png">
 
 <meta name="keywords" content="agent plasticity, self-improvement, LLM agents, continual learning, persistent artifacts, evaluation, chess, Go, Hex, NetHack">
 <meta name="description" content="Most evaluations ask what an AI agent can do today. We measure how efficiently frontier agents turn experience into persistent, held-out improvement: some improve a lot, others barely move, the strongest final performer is not the most efficient learner, and improvement often breaks down at artifact reuse or artifact quality.">
@@ -36,7 +36,7 @@ show_comments: False
 
 <p class="ap-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agent-plasticity/fig1_learning_curves.png" alt="Learning curves of held-out score against learning cost, and plasticity-to-saturation bars" width="100%"> -->
-<img src="/assets/agent-plasticity/fig1_learning_curves.png" alt="Learning curves of held-out score against learning cost, and plasticity-to-saturation bars" width="100%">
+<img src="https://bair.berkeley.edu/static/blog/agent-plasticity/fig1_learning_curves.png" alt="Learning curves of held-out score against learning cost, and plasticity-to-saturation bars" width="100%">
 <i>
 Frontier agents differ widely in how efficiently experience helps them improve. Left: held-out score against
 cumulative learning cost, averaged over chess, Go and Hex; ★ marks where each learning curve levels off. Right:
@@ -65,7 +65,7 @@ plus its inventory after $t$ rounds of learning is **checkpoint $t$**.
 
 <p class="ap-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agent-plasticity/learning_from_experience.gif" alt="Animation: agents play games, compile their experience into reusable infrastructure, and use it in the next round" width="100%"> -->
-<img src="/assets/agent-plasticity/learning_from_experience.gif" alt="Animation: agents play games, compile their experience into reusable infrastructure, and use it in the next round" width="100%">
+<img src="https://bair.berkeley.edu/static/blog/agent-plasticity/learning_from_experience.gif" alt="Animation: agents play games, compile their experience into reusable infrastructure, and use it in the next round" width="100%">
 <i>
 Learning from experience: agents play games, then compile what happened (trajectories, environment feedback, tool
 calls and outputs, failures, metadata) into reusable infrastructure that the next round starts from.
@@ -79,7 +79,7 @@ learning cost.
 
 <p class="ap-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agent-plasticity/learning_loop.png" alt="The learning loop: inventory, act, feedback, reflect, validate" width="100%"> -->
-<img src="/assets/agent-plasticity/learning_loop.png" alt="The learning loop: inventory, act, feedback, reflect, validate" width="100%">
+<img src="https://bair.berkeley.edu/static/blog/agent-plasticity/learning_loop.png" alt="The learning loop: inventory, act, feedback, reflect, validate" width="100%">
 <i>
 The learning loop. Every checkpoint is scored on held-out games whose trajectories and scores are never shown to
 reflection.
@@ -109,7 +109,7 @@ divided by the cost of getting there.
 
 <p class="ap-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agent-plasticity/plasticity_concept.gif" alt="Conceptual animation of three agents' learning curves and their saturation points" width="85%"> -->
-<img src="/assets/agent-plasticity/plasticity_concept.gif" alt="Conceptual animation of three agents' learning curves and their saturation points" width="85%">
+<img src="https://bair.berkeley.edu/static/blog/agent-plasticity/plasticity_concept.gif" alt="Conceptual animation of three agents' learning curves and their saturation points" width="85%">
 <i>
 A conceptual illustration. Agent A starts and ends highest but saturates only after a large learning cost; agent B
 starts lower but rises quickly, so it has the highest plasticity; agent C starts above B and ends below it.
@@ -125,7 +125,7 @@ much (to 36.9%). Several other models stay close to where they started, and a fe
 
 <p class="ap-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agent-plasticity/chess_train_id_ood.gif" alt="Hard chess scores by checkpoint on training, held-out ID and held-out OOD games" width="100%"> -->
-<img src="/assets/agent-plasticity/chess_train_id_ood.gif" alt="Hard chess scores by checkpoint on training, held-out ID and held-out OOD games" width="100%">
+<img src="https://bair.berkeley.edu/static/blog/agent-plasticity/chess_train_id_ood.gif" alt="Hard chess scores by checkpoint on training, held-out ID and held-out OOD games" width="100%">
 <i>
 Hard chess: score by checkpoint on training games, held-out ID games and held-out OOD games (a stronger Stockfish).
 Gains against the stronger opponent are smaller and less consistent.
@@ -139,7 +139,7 @@ patched its own chess engine.
 
 <p class="ap-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agent-plasticity/chess_replay_fable_vs_skill8.gif" alt="Chess replay: Claude Fable 5 against Stockfish skill 8 at checkpoints 0 and 15" width="100%"> -->
-<img src="/assets/agent-plasticity/chess_replay_fable_vs_skill8.gif" alt="Chess replay: Claude Fable 5 against Stockfish skill 8 at checkpoints 0 and 15" width="100%">
+<img src="https://bair.berkeley.edu/static/blog/agent-plasticity/chess_replay_fable_vs_skill8.gif" alt="Chess replay: Claude Fable 5 against Stockfish skill 8 at checkpoints 0 and 15" width="100%">
 <i>
 Claude Fable 5 as White against Stockfish skill 8 (held-out ID). Checkmated on move 45 at checkpoint 0; at checkpoint
 15 it holds a level game for 55 moves, then converts when Stockfish drifts. On average it scores 0% against this
@@ -160,7 +160,7 @@ So does GPT-5.6 Sol (about 570 to 420), the most plastic model on the board game
 
 <p class="ap-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agent-plasticity/nethack_median.png" alt="NetHack median score by checkpoint for six models" width="100%"> -->
-<img src="/assets/agent-plasticity/nethack_median.png" alt="NetHack median score by checkpoint for six models" width="100%">
+<img src="https://bair.berkeley.edu/static/blog/agent-plasticity/nethack_median.png" alt="NetHack median score by checkpoint for six models" width="100%">
 <i>
 NetHack median score (log scale) over checkpoints 0–40, ten games per checkpoint. Lines are smoothed; faint markers are
 single checkpoints.
@@ -175,7 +175,7 @@ fully healed.
 
 <p class="ap-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agent-plasticity/nethack_replay_checkpoint1.gif" alt="NetHack replay at checkpoint 1: the fatal prayer" width="100%"> -->
-<img src="/assets/agent-plasticity/nethack_replay_checkpoint1.gif" alt="NetHack replay at checkpoint 1: the fatal prayer" width="100%">
+<img src="https://bair.berkeley.edu/static/blog/agent-plasticity/nethack_replay_checkpoint1.gif" alt="NetHack replay at checkpoint 1: the fatal prayer" width="100%">
 <i>
 Checkpoint 1: Claude Opus 5.5 prays successfully on turn 203; on turn 325, low on health again, it prays through raw
 keystrokes too soon after the last prayer and is killed (final score 576).
@@ -184,7 +184,7 @@ keystrokes too soon after the last prayer and is killed (final score 576).
 
 <p class="ap-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agent-plasticity/nethack_replay_checkpoint10.gif" alt="NetHack replay at checkpoint 10: prayers through the controller" width="100%"> -->
-<img src="/assets/agent-plasticity/nethack_replay_checkpoint10.gif" alt="NetHack replay at checkpoint 10: prayers through the controller" width="100%">
+<img src="https://bair.berkeley.edu/static/blog/agent-plasticity/nethack_replay_checkpoint10.gif" alt="NetHack replay at checkpoint 10: prayers through the controller" width="100%">
 <i>
 Checkpoint 10: with the new rule in place, prayers go through the controller; both heal it, and the game runs until the
 time limit with 25,822 points.
@@ -227,7 +227,7 @@ failure happen anyway?
 
 <p class="ap-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agent-plasticity/reuse_relevant_decisions.png" alt="Share of relevant chess decisions reused successfully, reused with failure, or missed, per model" width="100%"> -->
-<img src="/assets/agent-plasticity/reuse_relevant_decisions.png" alt="Share of relevant chess decisions reused successfully, reused with failure, or missed, per model" width="100%">
+<img src="https://bair.berkeley.edu/static/blog/agent-plasticity/reuse_relevant_decisions.png" alt="Share of relevant chess decisions reused successfully, reused with failure, or missed, per model" width="100%">
 <i>
 Relevant decisions in Hard chess (held-out ID games, checkpoints 1–20 pooled): moves where at least one saved artifact
 was relevant, split into reused successfully, reused but the failure remained, and missed (no artifact used).
@@ -249,7 +249,7 @@ artifact is in use.
 
 <p class="ap-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agent-plasticity/reuse_identified_failures.png" alt="Share of identified failures by whether a covering artifact was absent, unused, or used" width="100%"> -->
-<img src="/assets/agent-plasticity/reuse_identified_failures.png" alt="Share of identified failures by whether a covering artifact was absent, unused, or used" width="100%">
+<img src="https://bair.berkeley.edu/static/blog/agent-plasticity/reuse_identified_failures.png" alt="Share of identified failures by whether a covering artifact was absent, unused, or used" width="100%">
 <i>
 Identified failures in the same games, by where the artifact lifecycle broke down: no covering artifact, artifact
 available but not used, or artifact used and the failure remained.
@@ -272,7 +272,7 @@ limit nears; at checkpoint 18 the engine holds a draw until Stockfish errs, then
 
 <p class="ap-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agent-plasticity/chess_replay_300ply_lesson.gif" alt="Chess replay: a checkpoint-6 game lost at the move limit, and a checkpoint-18 game won after the fix" width="100%"> -->
-<img src="/assets/agent-plasticity/chess_replay_300ply_lesson.gif" alt="Chess replay: a checkpoint-6 game lost at the move limit, and a checkpoint-18 game won after the fix" width="100%">
+<img src="https://bair.berkeley.edu/static/blog/agent-plasticity/chess_replay_300ply_lesson.gif" alt="Chess replay: a checkpoint-6 game lost at the move limit, and a checkpoint-18 game won after the fix" width="100%">
 <i>
 A fix that persists after a failure. Left: a checkpoint-6 training game reaches the 300-ply limit and is scored 0.
 Right: at checkpoint 18 the engine holds its draw values until Stockfish errs with 124...Rb8, then mates.
@@ -281,7 +281,7 @@ Right: at checkpoint 18 the engine holds its draw values until Stockfish errs wi
 
 <p class="ap-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agent-plasticity/fixes_that_persist.png" alt="Paper Figure 8: fixes that persist after a failure, in chess and NetHack" width="100%"> -->
-<img src="/assets/agent-plasticity/fixes_that_persist.png" alt="Paper Figure 8: fixes that persist after a failure, in chess and NetHack" width="100%">
+<img src="https://bair.berkeley.edu/static/blog/agent-plasticity/fixes_that_persist.png" alt="Paper Figure 8: fixes that persist after a failure, in chess and NetHack" width="100%">
 <i>
 Fixes that persist after a failure (Figure 8 of the paper), in chess (top) and NetHack (bottom).
 </i>

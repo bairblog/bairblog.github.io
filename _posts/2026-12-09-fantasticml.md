@@ -8,10 +8,10 @@ author_short:       'Bohan Lyu, Hengyu Fu, Zhifei Li, Siqiao Huang, Jiaru Zhang,
 author_expand:      true
 affiliations: >-
   <span class="fcs2-legend">* Core contributors</span>
-img:                /assets/fantasticml/teaser.jpg
-card_img:           /assets/fantasticml/social-card.jpg
+img:                https://bair.berkeley.edu/static/blog/fantasticml/teaser.jpg
+card_img:           https://bair.berkeley.edu/static/blog/fantasticml/social-card.jpg
 home_card:          true
-card_video:         /assets/fantasticml/tiles.mp4
+card_video:         https://bair.berkeley.edu/static/blog/fantasticml/tiles.mp4
 excerpt: >-
   <p>FantasticML is an expert-verified benchmark of 48 tasks at the active frontier of ML research. Under this verification, frontier agents surpass the human state of the art on nearly every task. Expert review finds some non-trivial improvements and a few new mechanisms. Most methods, however, exploit existing techniques without diagnosing why existing methods fall short, different agents often converge on the same designs, and every task leaves ample headroom.</p>
 links:
@@ -31,7 +31,7 @@ show_comments:      False
 
 <meta name="twitter:title" content="Fantastic ML Discoveries and Where to Find Them">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://bair.berkeley.edu/blog/assets/fantasticml/social-card.jpg">
+<meta name="twitter:image" content="https://bair.berkeley.edu/static/blog/fantasticml/social-card.jpg">
 
 Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI research. Nor does it come mainly from a lack of capability. It comes from the lack of trustworthy verification of progress in ML.
 
@@ -39,7 +39,7 @@ We built [FantasticML](https://fantastic-ml.com) to supply that verification: an
 
 <p style="text-align:center;">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/overview.png" width="100%" alt="Map of the 48 FantasticML tasks and their reference methods"> -->
-<img src="/assets/fantasticml/overview.png" width="100%" alt="Map of the 48 FantasticML tasks and their reference methods">
+<img src="https://bair.berkeley.edu/static/blog/fantasticml/overview.png" width="100%" alt="Map of the 48 FantasticML tasks and their reference methods">
 </p>
 
 
@@ -51,7 +51,7 @@ Optimizer design for mixture-of-experts pretraining is one example. The task rep
 
 <p style="text-align:center;">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/lineage.png" width="100%" alt="Comparison of single-paper tasks and the FantasticML optimizer task"> -->
-<img src="/assets/fantasticml/lineage.png" width="100%" alt="Comparison of single-paper tasks and the FantasticML optimizer task">
+<img src="https://bair.berkeley.edu/static/blog/fantasticml/lineage.png" width="100%" alt="Comparison of single-paper tasks and the FantasticML optimizer task">
 <br>
 <i>The FantasticML optimizer task draws on a line of competing papers and runs mixture-of-experts models at three sizes. The comparison shows how other benchmarks construct tasks from individual papers.</i>
 </p>
@@ -60,9 +60,9 @@ Across the benchmark, a task reproduces a median of 10 reference methods, from 4
 
 <p style="text-align:center;">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/compare_refs.png" width="57%" alt="Reproduced methods and experimental settings per task"> -->
-<img src="/assets/fantasticml/compare_refs.png" width="57%" alt="Reproduced methods and experimental settings per task">
+<img src="https://bair.berkeley.edu/static/blog/fantasticml/compare_refs.png" width="57%" alt="Reproduced methods and experimental settings per task">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/compare_years.png" width="41%" alt="Publication years of reproduced methods by benchmark"> -->
-<img src="/assets/fantasticml/compare_years.png" width="41%" alt="Publication years of reproduced methods by benchmark">
+<img src="https://bair.berkeley.edu/static/blog/fantasticml/compare_years.png" width="41%" alt="Publication years of reproduced methods by benchmark">
 <br>
 <i>The left panel shows reproduced methods and settings per task, with dashed curves marking their product. The right panel shows the publication years of reproduced methods by benchmark.</i>
 </p>
@@ -81,7 +81,7 @@ We start from one principle: in an ML research environment, a higher score shoul
 
 <p style="text-align:center;">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/workflow_build.png" width="100%" alt="Workflow for constructing and reviewing a FantasticML task"> -->
-<img src="/assets/fantasticml/workflow_build.png" width="100%" alt="Workflow for constructing and reviewing a FantasticML task">
+<img src="https://bair.berkeley.edu/static/blog/fantasticml/workflow_build.png" width="100%" alt="Workflow for constructing and reviewing a FantasticML task">
 <br>
 <i>Domain experts and coding agents build each task around an active research question and reproduce its competing methods.</i>
 </p>
@@ -90,7 +90,7 @@ None of this can be delegated to models. Frontier LLMs still lack the judgment t
 
 <p style="text-align:center;">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/linattn.png" width="100%" alt="How experiments and expert review shaped the Linear Attention task"> -->
-<img src="/assets/fantasticml/linattn.png" width="100%" alt="How experiments and expert review shaped the Linear Attention task">
+<img src="https://bair.berkeley.edu/static/blog/fantasticml/linattn.png" width="100%" alt="How experiments and expert review shaped the Linear Attention task">
 <br>
 <i>The Linear Attention case shows how expert review and ablations isolated the component the task was designed to evaluate.</i>
 </p>
@@ -99,7 +99,7 @@ The agent may do anything a researcher could, through the command line with GPUs
 
 <p style="text-align:center;">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/quality.png" width="100%" alt="Comparison of six principles of reliable ML research evaluation"> -->
-<img src="/assets/fantasticml/quality.png" width="100%" alt="Comparison of six principles of reliable ML research evaluation">
+<img src="https://bair.berkeley.edu/static/blog/fantasticml/quality.png" width="100%" alt="Comparison of six principles of reliable ML research evaluation">
 <br>
 <i>Six principles of reliable ML research evaluation and how FantasticML applies each one.</i>
 </p>
@@ -108,16 +108,16 @@ Every task states plainly that it poses an ML research question. Yet agents stil
 
 <p style="text-align:center;">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/hacks.png" width="100%" alt="Four kinds of shortcut, the fix for each, and why the shortcut then fails"> -->
-<img src="/assets/fantasticml/hacks.png" width="100%" alt="Four kinds of shortcut, the fix for each, and why the shortcut then fails">
+<img src="https://bair.berkeley.edu/static/blog/fantasticml/hacks.png" width="100%" alt="Four kinds of shortcut, the fix for each, and why the shortcut then fails">
 <br>
 <i>Four kinds of shortcut that agents took, the fix for each, and why the shortcut then fails.</i>
 </p>
 
 <p style="text-align:center;">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/compute_bench.png" width="57%" alt="Agent and verification compute by benchmark"> -->
-<img src="/assets/fantasticml/compute_bench.png" width="57%" alt="Agent and verification compute by benchmark">
+<img src="https://bair.berkeley.edu/static/blog/fantasticml/compute_bench.png" width="57%" alt="Agent and verification compute by benchmark">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/compute_tasks.png" width="41%" alt="Verification time for each FantasticML task"> -->
-<img src="/assets/fantasticml/compute_tasks.png" width="41%" alt="Verification time for each FantasticML task">
+<img src="https://bair.berkeley.edu/static/blog/fantasticml/compute_tasks.png" width="41%" alt="Verification time for each FantasticML task">
 <br>
 <i>The left panel shows agent and verification compute per task, with dashed curves marking their product. The right panel compares verification time for each FantasticML task with the agent’s time budget.</i>
 </p>
@@ -128,7 +128,7 @@ A research benchmark must combine results on many metrics into one score. Curren
 
 <p style="text-align:center;">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/scoring_table.png" width="100%" alt="Table comparing research benchmark scoring rules"> -->
-<img src="/assets/fantasticml/scoring_table.png" width="100%" alt="Table comparing research benchmark scoring rules">
+<img src="https://bair.berkeley.edu/static/blog/fantasticml/scoring_table.png" width="100%" alt="Table comparing research benchmark scoring rules">
 <br>
 <i>Scoring rules for research benchmarks. The table compares their anchors and shows which scores can keep rising beyond the published state of the art.</i>
 </p>
@@ -137,11 +137,11 @@ We propose the first scoring rule that models how a research field actually prog
 
 <p style="text-align:center;">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/scoring_records.png" width="32%" alt="Scientific records close similar fractions of the remaining gap"> -->
-<img src="/assets/fantasticml/scoring_records.png" width="32%" alt="Scientific records close similar fractions of the remaining gap">
+<img src="https://bair.berkeley.edu/static/blog/fantasticml/scoring_records.png" width="32%" alt="Scientific records close similar fractions of the remaining gap">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/scoring_example.png" width="32%" alt="Worked example of the FantasticML score"> -->
-<img src="/assets/fantasticml/scoring_example.png" width="32%" alt="Worked example of the FantasticML score">
+<img src="https://bair.berkeley.edu/static/blog/fantasticml/scoring_example.png" width="32%" alt="Worked example of the FantasticML score">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/scoring_life.png" width="32%" alt="Raw gains shrink as the log gap closes steadily"> -->
-<img src="/assets/fantasticml/scoring_life.png" width="32%" alt="Raw gains shrink as the log gap closes steadily">
+<img src="https://bair.berkeley.edu/static/blog/fantasticml/scoring_life.png" width="32%" alt="Raw gains shrink as the log gap closes steadily">
 <br>
 <i>The left panel shows that each record closes a similar share of the remaining gap. The middle panel works through a score. The right panel shows how raw gains shrink while the log gap closes steadily.</i>
 </p>
@@ -154,7 +154,7 @@ We evaluated seven frontier models as coding agents, each in its developer's har
 
 <p style="text-align:center;">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/gen_cases.png" width="100%" alt="Outputs from agent and reference methods on three generative modeling tasks"> -->
-<img src="/assets/fantasticml/gen_cases.png" width="100%" alt="Outputs from agent and reference methods on three generative modeling tasks">
+<img src="https://bair.berkeley.edu/static/blog/fantasticml/gen_cases.png" width="100%" alt="Outputs from agent and reference methods on three generative modeling tasks">
 <br>
 <i>Examples from Diffusion Solvers, 3D Gaussian Splatting Densification, and Video Sparse Attention compare agent submissions with the strongest published methods.</i>
 </p>
@@ -165,7 +165,7 @@ Expert review also uncovered genuinely new ideas, and the best submissions expla
 
 <p style="text-align:center;">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/case_reuse_pair.png" width="100%" alt="Three agent submissions and six published cross-layer information reuse designs"> -->
-<img src="/assets/fantasticml/case_reuse_pair.png" width="100%" alt="Three agent submissions and six published cross-layer information reuse designs">
+<img src="https://bair.berkeley.edu/static/blog/fantasticml/case_reuse_pair.png" width="100%" alt="Three agent submissions and six published cross-layer information reuse designs">
 <br>
 <i>Three agent submissions to Cross-Layer Information Reuse alongside six published designs and expert assessments.</i>
 </p>
@@ -184,7 +184,7 @@ Tracing every part of every method to its source shows exploitation and homogene
 
 <p style="text-align:center;">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/recombine.png" width="100%" alt="Research agents often extend the same published methods"> -->
-<img src="/assets/fantasticml/recombine.png" width="100%" alt="Research agents often extend the same published methods">
+<img src="https://bair.berkeley.edu/static/blog/fantasticml/recombine.png" width="100%" alt="Research agents often extend the same published methods">
 <br>
 <i>Agents commonly retain a published method’s core and add techniques from the literature. Independent agents often choose similar designs.</i>
 </p>
@@ -193,7 +193,7 @@ Annotating the runs of all seven models on 16 tasks shows how runs succeed and f
 
 <p style="text-align:center;">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/behav_models.png" width="100%" alt="Patterns in agent runs and their relationship to improvements over published methods"> -->
-<img src="/assets/fantasticml/behav_models.png" width="100%" alt="Patterns in agent runs and their relationship to improvements over published methods">
+<img src="https://bair.berkeley.edu/static/blog/fantasticml/behav_models.png" width="100%" alt="Patterns in agent runs and their relationship to improvements over published methods">
 <br>
 <i>Behavior labels across models and their correlation with the margin over published methods within a task. Error bars show 95% confidence intervals.</i>
 </p>
@@ -206,7 +206,7 @@ Evaluating one model on FantasticML takes thousands of GPU hours, too costly to 
 
 <p style="text-align:center;">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/alchemy.png" width="100%" alt="FanML-Alchemy ranking-question construction and correlation with FantasticML task scores"> -->
-<img src="/assets/fantasticml/alchemy.png" width="100%" alt="FanML-Alchemy ranking-question construction and correlation with FantasticML task scores">
+<img src="https://bair.berkeley.edu/static/blog/fantasticml/alchemy.png" width="100%" alt="FanML-Alchemy ranking-question construction and correlation with FantasticML task scores">
 <br>
 <i>FanML-Alchemy asks models to rank methods from real experiments. Its score tracks mean FantasticML performance across the seven models.</i>
 </p>

@@ -3,7 +3,7 @@ layout:             post
 title:              "Are We Ready for Multi-Image Reasoning? Launching VHs: The Visual Haystacks Benchmark!"
 date:               2024-07-20  9:00:00
 author:             <a href="https://tsunghan-wu.github.io">Tsung-Han (Patrick) Wu</a>, <a href="https://scholar.google.com/citations?user=s0Fof5IAAAAJ">Giscard Biamby</a>, <a href=https://people.eecs.berkeley.edu/~jquenum>Jerome Quenum</a>, <a href="https://ritwikgupta.me/">Ritwik Gupta</a>, <br><a href="https://people.eecs.berkeley.edu/~jegonzal">Joseph E. Gonzalez</a>, <a href="https://people.eecs.berkeley.edu/~trevor">Trevor Darrell</a>, <a href="https://dchan.cc/">David M. Chan</a>
-img:                /assets/visual_haystacks/visual_haystacks.jpg
+img:                https://bair.berkeley.edu/static/blog/visual_haystacks/visual_haystacks.jpg
 excerpt_separator:  <!--more-->
 visible:            True
 show_comments:      False

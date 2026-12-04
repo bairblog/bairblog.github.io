@@ -19,17 +19,17 @@ once every two weeks.
 
 <div class="editor-grid" role="list" markdown="0">
   <div class="editor-card" role="listitem">
-    <img class="editor-photo" src="{{ site.baseurl }}/assets/editors/ck-wolfe.jpg" alt="Portrait of C.K. Wolfe" width="80" height="80" loading="lazy">
+    <img class="editor-photo" src="https://bair.berkeley.edu/static/blog/editors/ck-wolfe.jpg" alt="Portrait of C.K. Wolfe" width="80" height="80" loading="lazy">
     <div class="editor-name"><a href="https://ckwolfe.org/">C.K. Wolfe</a></div>
     <div class="editor-meta"><span class="editor-role">Editor-in-Chief</span> <a class="editor-x" href="https://x.com/ckwolfeofficial" aria-label="C.K. Wolfe on X">𝕏</a></div>
   </div>
   <div class="editor-card" role="listitem">
-    <img class="editor-photo" src="{{ site.baseurl }}/assets/editors/addison-kalanther.jpg" alt="Portrait of Addison Kalanther" width="80" height="80" loading="lazy">
+    <img class="editor-photo" src="https://bair.berkeley.edu/static/blog/editors/addison-kalanther.jpg" alt="Portrait of Addison Kalanther" width="80" height="80" loading="lazy">
     <div class="editor-name"><a href="https://www.addikala.com/">Addison Kalanther</a></div>
     <div class="editor-meta"><span class="editor-role">Editor</span> <a class="editor-x" href="https://x.com/addikala" aria-label="Addison Kalanther on X">𝕏</a></div>
   </div>
   <div class="editor-card" role="listitem">
-    <img class="editor-photo" src="{{ site.baseurl }}/assets/editors/ishan-gaur.jpg" alt="Portrait of Ishan Gaur" width="80" height="80" loading="lazy">
+    <img class="editor-photo" src="https://bair.berkeley.edu/static/blog/editors/ishan-gaur.jpg" alt="Portrait of Ishan Gaur" width="80" height="80" loading="lazy">
     <div class="editor-name"><a href="https://ishan-gaur.github.io/">Ishan Gaur</a></div>
     <div class="editor-meta"><span class="editor-role">Editor</span> <a class="editor-x" href="https://x.com/ishan__gaur" aria-label="Ishan Gaur on X">𝕏</a></div>
   </div>
@@ -40,7 +40,7 @@ once every two weeks.
 
 <div class="editor-grid" role="list" markdown="0">
   <div class="editor-card" role="listitem">
-    <img class="editor-photo" src="{{ site.baseurl }}/assets/editors/sergey-levine.jpg" alt="Portrait of Sergey Levine" width="80" height="80" loading="lazy">
+    <img class="editor-photo" src="https://bair.berkeley.edu/static/blog/editors/sergey-levine.jpg" alt="Portrait of Sergey Levine" width="80" height="80" loading="lazy">
     <div class="editor-name"><a href="https://people.eecs.berkeley.edu/~svlevine/">Sergey Levine</a></div>
     <div class="editor-meta"><a class="editor-x" href="https://x.com/svlevine" aria-label="Sergey Levine on X">𝕏</a></div>
   </div>
@@ -51,12 +51,12 @@ once every two weeks.
 
 <div class="editor-grid" role="list" markdown="0">
   <div class="editor-card" role="listitem">
-    <img class="editor-photo" src="{{ site.baseurl }}/assets/editors/addison-kalanther.jpg" alt="Portrait of Addison Kalanther" width="80" height="80" loading="lazy">
+    <img class="editor-photo" src="https://bair.berkeley.edu/static/blog/editors/addison-kalanther.jpg" alt="Portrait of Addison Kalanther" width="80" height="80" loading="lazy">
     <div class="editor-name"><a href="https://www.addikala.com/">Addison Kalanther</a></div>
     <div class="editor-meta"><a class="editor-x" href="https://x.com/addikala" aria-label="Addison Kalanther on X">𝕏</a></div>
   </div>
   <div class="editor-card" role="listitem">
-    <img class="editor-photo" src="{{ site.baseurl }}/assets/editors/zeyu-yun.jpg" alt="Portrait of Zeyu Yun" width="80" height="80" loading="lazy">
+    <img class="editor-photo" src="https://bair.berkeley.edu/static/blog/editors/zeyu-yun.jpg" alt="Portrait of Zeyu Yun" width="80" height="80" loading="lazy">
     <div class="editor-name"><a href="https://zeyuyun1.github.io/">Zeyu Yun</a></div>
   </div>
 </div>
@@ -66,12 +66,12 @@ once every two weeks.
 
 <div class="editor-grid" role="list" markdown="0">
   <div class="editor-card" role="listitem">
-    <img class="editor-photo" src="{{ site.baseurl }}/assets/editors/simeon-adebola.jpg" alt="Portrait of Simeon Adebola" width="80" height="80" loading="lazy">
+    <img class="editor-photo" src="https://bair.berkeley.edu/static/blog/editors/simeon-adebola.jpg" alt="Portrait of Simeon Adebola" width="80" height="80" loading="lazy">
     <div class="editor-name"><a href="https://simeonoa.github.io/">Simeon Adebola</a></div>
     <div class="editor-meta"><a class="editor-x" href="https://x.com/funmilore" aria-label="Simeon Adebola on X">𝕏</a></div>
   </div>
   <div class="editor-card" role="listitem">
-    <img class="editor-photo" src="{{ site.baseurl }}/assets/editors/ishan-gaur.jpg" alt="Portrait of Ishan Gaur" width="80" height="80" loading="lazy">
+    <img class="editor-photo" src="https://bair.berkeley.edu/static/blog/editors/ishan-gaur.jpg" alt="Portrait of Ishan Gaur" width="80" height="80" loading="lazy">
     <div class="editor-name"><a href="https://ishan-gaur.github.io/">Ishan Gaur</a></div>
     <div class="editor-meta"><a class="editor-x" href="https://x.com/ishan__gaur" aria-label="Ishan Gaur on X">𝕏</a></div>
   </div>

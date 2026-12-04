@@ -32,8 +32,12 @@
     <meta property="og:description" content="{{ page_desc | xml_escape }}">
     <meta property="og:url" content="{{ site.url }}{{site.baseurl}}{{ page.url }}">
     <meta property="og:site_name" content="{{ site.title | xml_escape }}">
-    {%- assign card_path = page.card_img | default: page.img | default: "/assets/BAIR_Logo.png" %}
-    {%- assign card_url = site.url | append: site.baseurl | append: "/" | append: card_path | replace: "///", "/" | replace: "//", "/" | replace: ":/", "://" %}
+    {%- assign card_path = page.card_img | default: page.img | default: "https://bair.berkeley.edu/static/blog/BAIR_Logo.png" %}
+    {%- if card_path contains '://' %}
+      {%- assign card_url = card_path %}
+    {%- else %}
+      {%- assign card_url = site.url | append: site.baseurl | append: "/" | append: card_path | replace: "///", "/" | replace: "//", "/" | replace: ":/", "://" %}
+    {%- endif %}
     <meta property="og:image" content="{{ card_url }}" />
     <meta property="og:image:url" content="{{ card_url }}" />
     <meta name="twitter:card" content="{% if page.card_img or page.img %}summary_large_image{% else %}summary{% endif %}">

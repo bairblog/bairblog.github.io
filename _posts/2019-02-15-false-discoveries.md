@@ -3,7 +3,7 @@ layout:             post
 title:              "Controlling False Discoveries in Large-Scale Experimentation: Challenges and Solutions"
 date:               2019-02-15 9:00:00
 author:             <a href="https://people.eecs.berkeley.edu/~tijana/">Tijana Zrnic</a>
-img:                /assets/false-discoveries/pvalue.jpg
+img:                https://bair.berkeley.edu/static/blog/false-discoveries/pvalue.jpg
 excerpt_separator:  <!--more-->
 visible:            True
 show_comments:      True

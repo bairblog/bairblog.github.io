@@ -3,7 +3,7 @@ layout:             post
 title:              "RL without TD learning"
 date:               2025-11-01 09:00:00
 author:             <a href="https://seohong.me/">Seohong Park</a>
-img:                /assets/rl-without-td-learning/teaser.png
+img:                https://bair.berkeley.edu/static/blog/rl-without-td-learning/teaser.png
 excerpt_separator:  <!--more-->
 visible:            True
 show_comments:      True

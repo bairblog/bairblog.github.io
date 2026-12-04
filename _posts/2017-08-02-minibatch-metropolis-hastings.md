@@ -6,7 +6,7 @@ author:     <a href="https://people.eecs.berkeley.edu/~seita/">Daniel Seita</a> 
 visible:    True
 excerpt_separator: <!--more-->
 show_comments: true
-img:        /assets/mh_test/mhtest_example_progression.png
+img:        https://bair.berkeley.edu/static/blog/mh_test/mhtest_example_progression.png
 ---
 
 Over the last few years we have experienced an enormous data deluge, which has
