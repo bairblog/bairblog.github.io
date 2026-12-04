@@ -12,7 +12,7 @@ show_comments: False
 <!-- twitter -->
 <meta name="twitter:title" content="Generating 3D Molecular Conformers via Equivariant Coarse-Graining and Aggregated Attention">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://bair.berkeley.edu/static/blog/coarsenconf/schematic.pdf">
+<meta name="twitter:image" content="https://bair.berkeley.edu/static/blog/coarsenconf/schematic.png">
 
 <meta name="keywords" content="equivariance, gnn, molecule, coarse, hierachical, geometric deep learning, conditional generation">
 <meta name="description" content="The BAIR Blog">
