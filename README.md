@@ -20,6 +20,17 @@ Contents:
 - [References](#references)
 
 
+## Global typography
+
+Edit `_data/typography.yml` to change the site's font families in one place:
+`body` controls article text and homepage excerpts; `headings`, `captions`,
+`ui` (bylines and controls), `navigation`, `footer`, and `code` control the
+other shared styles. Each value is a CSS font stack. To use a new web font,
+add its CSS URL to `stylesheets` in that same file, including the needed
+weights and italics. System fonts such as Georgia need no stylesheet.
+Jekyll rebuilds these settings automatically during local preview; refresh
+the browser to see the change. Article-specific font flags are not needed.
+
 # Quick Pipeline
 
 A quick TL;DR for the entire pipeline:

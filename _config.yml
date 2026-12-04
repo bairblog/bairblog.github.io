@@ -70,5 +70,5 @@ sass:
 # here, and is never built when url is bair.berkeley.edu, so it cannot reach production.
 staging_gate:
   enabled:          true
-  password_sha256:  "93969fd34e9858f136bc825c3a7f7462e14faa2856a3286f118f1fa373ac5924"   # SHA-256 of the password: printf 'PASSWORD' | shasum -a 256
-  hosts:            ["bairblog.github.io"]
+  password_sha256:  "87be7f6899a24d54ea55019fe1d2d3fb8bd6e54524023f8ad5cb2a4a01040696"   # SHA-256 of the password: printf 'PASSWORD' | shasum -a 256
+  hosts:            ["bairblog.github.io", "localhost", "127.0.0.1"]

@@ -32,13 +32,10 @@
  *   - No !important is used.
  *
  * FONTS
- *   IBM Plex Sans for running text, headings, labels and form controls
- *   (400 / 600 / 700). It is the sans the source theme specifies. Figure
- *   captions are set in a second face, IBM Plex Serif (400 / 600), so a
- *   caption never reads as a line of the article. Both are loaded in
- *   _includes/head.html. To try another face, change --bm-sans or
- *   --bm-caption below and that <link>. Code keeps a monospace stack. The
- *   header keeps Inter, as on the main site.
+ *   All font families and web-font stylesheets are configured in
+ *   _data/typography.yml and exposed by _includes/typography.html.
+ *   Body text, headings, captions, UI, navigation, footers and code each
+ *   have a shared role, with no per-article font switches.
  *
  * COLOUR
  *   Navy ink on white, with the main site's blues: Berkeley blue for edges,
@@ -75,15 +72,15 @@ html {
   --bm-brand: #003262;       /* Berkeley blue: quote and notice edges */
   --bm-accent: #0066CC;      /* the site's link blue: hover */
   --bm-tint: #EFF5FB;        /* light blue: the editors' posts in the home list */
-  --bm-sans: "IBM Plex Sans", "Helvetica Neue", Helvetica, Arial, sans-serif; /* everything but code and captions */
-  --bm-caption: "IBM Plex Serif", Georgia, "Times New Roman", serif; /* figure captions */
-  --bm-mono: "Source Code Pro", ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; /* code */
+  --bm-sans: var(--font-ui);
+  --bm-caption: var(--font-captions);
+  --bm-mono: var(--font-code);
   --bm-gutter: 40px;
 }
 
 #main-content {
   padding: 56px var(--bm-gutter) 96px;
-  font-family: var(--bm-sans);
+  font-family: var(--font-body);
   font-size: 1rem;
   font-weight: 400;
   line-height: 1.65;
@@ -188,7 +185,7 @@ html {
 
 :where(.post-content, .posts, .post-header) :is(h1, h2, h3, h4, h5, h6),
 :where(#main-content) > .measure > h1 {
-  font-family: var(--bm-sans);
+  font-family: var(--font-headings);
   font-weight: 700;
   line-height: 1.2;
   letter-spacing: 0;
@@ -238,6 +235,7 @@ html {
 }
 
 .post-meta {
+  font-family: var(--font-ui);
   padding: 0;
   font-size: 14px;
   font-style: normal;
@@ -784,6 +782,11 @@ html {
   text-align: left;
 }
 
+.standard-footer,
+.post-footer {
+  font-family: var(--font-footer);
+}
+
 .generic-box .standard-footer__feed {
   margin: 0;
 }
@@ -850,7 +853,7 @@ html {
 #main-content .bair-discussion .bair-discussion__title {
   margin: 0 0 2px;
   color: var(--bm-ink);
-  font-family: var(--bm-sans);
+  font-family: var(--font-headings);
   font-size: 17px;
   font-weight: 700;
   letter-spacing: 0;
@@ -1163,7 +1166,7 @@ html {
   border: 0;
   background: #fff;
   color: var(--bm-faint);
-  font-family: var(--bm-sans);
+  font-family: var(--font-footer);
   font-size: 12px;
   font-weight: 400;
   line-height: 1.5;
@@ -1314,7 +1317,7 @@ html {
   margin: 0 0 6px;
   padding: 0;
   border: 0;
-  font-family: var(--bm-sans);
+  font-family: var(--font-headings);
   font-size: 14px;
   font-weight: 600;
   line-height: 1.4;

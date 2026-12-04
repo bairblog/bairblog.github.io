@@ -4,7 +4,7 @@ title:              "Fantastic ML Discoveries and Where to Find Them"
 date:               2026-12-09  9:00:00
 author: >-
   Bohan Lyu*, Hengyu Fu*, Zhifei Li*, Siqiao Huang*, Jiaru Zhang*, Fang Wu*, Wenduo Cheng*, Wenkun He*, Zichen Wang*, Ji Xie*, Shuaike Shen*, Bingda Tang*, Qixin Xu*, Haozhe Jiang*, Zixuan Wang*, Xingyu Dang*, Jingxu Xie*, Zhining Zhang*, Yucheng Yang*, Haixu Wu, Kazusato Oko, Gan Luo, Ruogu Chen, Ming Liu, Jayden Teoh, Kunjun Li, Zirui Wang, Zeyun Deng, Benhao Huang, Sumanth Varambally, Salva Rühling Cachay, Kun Wang, Hantao Lou, Yihan Geng, Hermann Kumbong, Yichuan Wang, Wenhao Chai, Xingyang Li, Runhan Huang, Xiangcheng Zhang, Yanay Rosen, Xinyue Ai, Zeyuan Hu, Evan Trop, Fan Nie, Haotian Ye, Yiran Zhang, Rushi Qiang, Yunjia He, Xinghan Li, Yuetai Li, Xinyang Han, Chengshuai Shi, Yadi Cao, Ruqi Zhang, Ziran Wang, Chao Beyond Zhou*, Rose Yu, Serina Chang, Max Simchowitz, Louis-Philippe Morency, Jian Ma, Yilun Du, Kannan Ramchandran, Trevor Darrell, Pieter Abbeel, Jason D. Lee, Jose Blanchet, Jure Leskovec, Ravi Netravali, Tri Dao, Danqi Chen, Jiantao Jiao, Ion Stoica and Dawn Song
-author_short:       'Bohan Lyu, Hengyu Fu, Zhifei Li and <span class="author-expand__more">72 co-authors</span>'
+author_short:       'Bohan Lyu, Hengyu Fu, Zhifei Li, Siqiao Huang, Jiaru Zhang, <span class="author-expand__more">…</span>, Tri Dao, Danqi Chen, Jiantao Jiao, Ion Stoica and Dawn Song'
 author_expand:      true
 affiliations: >-
   <span class="fcs2-legend">* Core contributors</span>
