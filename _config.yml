@@ -54,7 +54,16 @@ share_stumbleupon: false
 share_hackernews: true
 
 # Build settings
-exclude: [upload-assets.sh]
+# Keep Jekyll's defaults when adding deployment helpers to the exclusion list.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - upload-assets.sh
 markdown:     kramdown
 redcarpet:
   extensions: ['smart', 'tables', 'with_toc_data']
