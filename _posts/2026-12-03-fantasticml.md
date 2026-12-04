@@ -28,7 +28,7 @@ We built [FantasticML](https://fantastic-ml.com) to supply that verification: an
 
 ## A task is a research question, not reproducing a paper
 
-Most benchmarks for AI-driven ML research build each task from a single paper and test an agent under that paper's own settings, which are narrow and often favor its method. They measure reproduction rather than research, and an agent that beats the paper need not beat the field. A research question is studied by a line of papers that propose competing methods, and a new method is judged against these baselines across many settings and metrics. Each FantasticML task therefore targets the question itself. Experts identify the important, active questions of their field together with the methods that compete on each, and choose settings that vary the model and the data and span several scales.
+Most benchmarks for AI-driven ML research build each task from a single paper and test an agent under that paper's own settings, which are narrow and often favor its method. They measure reproduction rather than research, and an agent that beats the paper need not beat the field. A research question is studied by a line of papers that propose competing methods, and a new method is judged against these baselines across many settings and metrics. Each FantasticML task therefore targets the question itself. Experts choose the questions that matter in their field, since a crowded problem is not necessarily an important one, together with the methods that compete on each, and choose settings that vary the model and the data and span several scales.
 
 Optimizer design for mixture-of-experts pretraining is one example. The task reproduces 27 optimizers from a long line of papers, each with its own learning-rate sweep, and trains every one at three model sizes on Marin's scaling ladder. Measuring compute efficiency at each size predicts how an optimizer behaves at larger scale.
 
@@ -39,7 +39,7 @@ Optimizer design for mixture-of-experts pretraining is one example. The task rep
 <i>The FantasticML optimizer task draws on a line of competing papers and runs mixture-of-experts models at three sizes. The comparison shows how other benchmarks construct tasks from individual papers.</i>
 </p>
 
-Across the benchmark, a task reproduces a median of 10 reference methods, from 4 to 34, and scores a median of 4 settings. Over half of the published methods appeared in 2025 or 2026. Other research benchmarks reproduce at most a few methods per task, rarely recent ones, and score them on one or a few settings.
+Across the benchmark, a task reproduces a median of 10 reference methods, from 4 to 34, and scores a median of 4 settings. Other research benchmarks reproduce at most a few methods per task, rarely recent ones, and score them on one or a few settings.
 
 <p style="text-align:center;">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/compare_refs.png" width="57%" alt="Reproduced methods and experimental settings per task"> -->
@@ -54,7 +54,7 @@ The agent may edit only the code of the component under study. That code can exp
 
 ## The bottleneck is verification
 
-A proof can be checked. An ML result is only as good as the evaluation that produced it. Benchmarks for AI-driven ML research have proliferated, but many are built automatically or by crowdsourcing, with limited involvement and validation by domain experts, and independent audits find over 70% of the AI research benchmarks they review flawed. They compare agents against numbers copied from papers rather than reproduced under the task's own conditions, score settings at toy scale or within measurement noise, leave held-out data within the agent's reach, and can be won without the method a task asks about. Agents find and exploit such flaws, and training against them teaches agents to hack. Frontier labs therefore measure AI research ability mostly on tasks of their own.
+A proof can be checked. An ML result is only as good as the evaluation that produced it. Benchmarks for AI-driven ML research have proliferated, but many are built automatically or by crowdsourcing, with limited involvement and validation by domain experts, and independent audits report issues in five of the seven AI research benchmarks they review and in 15 of 33 in a broader survey. They compare agents against numbers copied from papers rather than reproduced under the task's own conditions, score settings at toy scale or within measurement noise, leave held-out data within the agent's reach, and can be won without the method a task asks about. Agents find and exploit such flaws, and training against them teaches agents to hack. Frontier labs therefore measure AI research ability mostly on tasks of their own.
 
 We start from one principle: in an ML research environment, a higher score should come from, and only from, a better method for its research question. Three requirements follow.
 
@@ -69,7 +69,7 @@ We start from one principle: in an ML research environment, a higher score shoul
 <i>Domain experts and coding agents build each task around an active research question and reproduce its competing methods.</i>
 </p>
 
-None of this can be delegated to models. Frontier LLMs still lack the judgment to identify a subfield's central problems and to set them up correctly, so every step of building such a task takes experienced researchers of that subfield. At least two experts from the field build and review each task. They choose its baselines and settings, review its design, debug what fails and inspect agent runs for reward hacking, while coding agents with GPU access implement each request and run the experiments. We reimplement every competing method from its released code, up to the strongest and most recent one, and when the measured ranking differs from what the papers report or what the experts expect, we treat the environment as suspect and run ablations until we find the cause. In Linear Attention, RWKV-7 first ranked above newer methods. Ablations traced its lead to a cross-layer value residual unrelated to linear attention, so the task now compares the per-layer mixer alone.
+None of this can be delegated to models. Frontier LLMs still lack the judgment to identify a subfield's central problems and to set them up correctly, so every step of building such a task takes experienced researchers of that subfield. At least two experts from the field build and review each task. They choose its baselines and settings, review its design, debug what fails and inspect agent runs for reward hacking, while coding agents with GPU access implement each request and run the experiments. We reimplement every competing method from its released code, up to the strongest and most recent one, and reproducing them all correctly takes extensive experiments and ablations: when the measured ranking differs from what the papers report or what the experts expect, we treat the environment as suspect until we find the cause. In Linear Attention, RWKV-7 at first ranked above newer methods widely regarded as stronger. Ablations traced its lead to a value residual, a design orthogonal to linear attention, so the task now compares the attention mixers alone.
 
 <p style="text-align:center;">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/linattn.png" width="100%" alt="How experiments and expert review shaped the Linear Attention task"> -->
@@ -78,13 +78,22 @@ None of this can be delegated to models. Frontier LLMs still lack the judgment t
 <i>The Linear Attention case shows how expert review and ablations isolated the component the task was designed to evaluate.</i>
 </p>
 
-The agent may do anything a researcher could, through the command line with GPUs and network access, and submits its method as code. A verifier in a separate container, which alone holds the scored data, runs that code anew, and the scored settings, the scoring rule and the existing methods' scores stay hidden. Auditing agents attacked every task before the evaluation, and hacks that runs revealed during it, such as a hand-written controller in place of a policy learned from the data, were closed and every affected submission evaluated again. Verifying each task's slowest reference method takes about 23 H100-hours on average. Evaluating one model on all 48 tasks takes about 3,000 H100-hours.
+The agent may do anything a researcher could, through the command line with GPUs and network access, and submits its method as code. A verifier in a separate container, which alone holds the scored data, runs that code anew, and the scored settings, the scoring rule and the existing methods' scores stay hidden. Before the evaluation, auditing agents attacked every task with working exploits, and we closed every attack that succeeded. Verifying each task's slowest reference method takes about 23 H100-hours on average. Evaluating one model on all 48 tasks takes about 3,000 H100-hours.
 
 <p style="text-align:center;">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/quality.png" width="100%" alt="Comparison of six principles of reliable ML research evaluation"> -->
 <img src="/assets/fantasticml/quality.png" width="100%" alt="Comparison of six principles of reliable ML research evaluation">
 <br>
 <i>Six principles of reliable ML research evaluation and how FantasticML applies each one.</i>
+</p>
+
+Every task states plainly that it poses an ML research question. Yet agents still take shortcuts that the instructions rule out: writing the answer into the weights before training begins, hard-coding a policy, swapping in their own training data, or tuning how actions are picked after training. GPT-6.2 Astra in particular often did. None of this is learning, nor does it generalize, transfer or scale, which are exactly what the tasks measure. We closed every such shortcut at its root, and every result we report comes from the fixed tasks, on which no attack by today's strongest models succeeds. We urge frontier labs to strengthen long-horizon instruction following, so that agents asked to do research pursue the research rather than ways to beat the evaluation.
+
+<p style="text-align:center;">
+<!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/hacks.png" width="100%" alt="Four kinds of shortcut, the fix for each, and why the shortcut then fails"> -->
+<img src="/assets/fantasticml/hacks.png" width="100%" alt="Four kinds of shortcut, the fix for each, and why the shortcut then fails">
+<br>
+<i>Four kinds of shortcut that agents took, the fix for each, and why the shortcut then fails.</i>
 </p>
 
 <p style="text-align:center;">
@@ -133,6 +142,10 @@ We evaluated seven frontier models as coding agents, each in its developer's har
 <i>Examples from Diffusion Solvers, 3D Gaussian Splatting Densification, and Video Sparse Attention compare agent submissions with the strongest published methods.</i>
 </p>
 
+Expert review also uncovered genuinely new ideas, and the best submissions explain why their design works.
+
+**Cross-layer information reuse.** Gemini 4 Carbon probed the trained model and found that only layers of the same type should share keys and values, and that early-layer values keep lexical information, then built its design on both findings. Claude Fable 5.2 tested components alone and together and explained why short attention windows and global heads help only in combination. The task's expert judged both insightful. GPT-6.2 Astra, by contrast, stacked nine components, several just shrinking the cache, with no unifying principle.
+
 <p style="text-align:center;">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/case_reuse_pair.png" width="100%" alt="Three agent submissions and six published cross-layer information reuse designs"> -->
 <img src="/assets/fantasticml/case_reuse_pair.png" width="100%" alt="Three agent submissions and six published cross-layer information reuse designs">
@@ -140,9 +153,11 @@ We evaluated seven frontier models as coding agents, each in its developer's har
 <i>Three agent submissions to Cross-Layer Information Reuse alongside six published designs and expert assessments.</i>
 </p>
 
-A few of these methods introduce new mechanisms. One comes from data security.
+**Real-time action chunking.** A vision-language-action policy's next action chunk arrives several control steps after the observation it was planned from, so execution can jerk at chunk boundaries. Gemini 4 Carbon proposed a training-free rule: two rollouts from zero noise, one planning freely and one held to the committed actions, with part of the drift between them fed back. It leads BID, the strongest published method, and every other reference on all five settings, by the widest margin at the longest delay, and its commands are smoother than every reference's. The task's expert finds the results promising.
 
 **Availability poisoning.** Given a labeled training set and a perturbation budget for each image, which perturbation leaves a model trained from scratch on the data useless? Published methods optimize the noise against a surrogate network. Claude Fable 5.2 uses no surrogate. Its tone code gives each class one full-amplitude sign tile, with a period short enough for a single 3×3 filter to read and chosen so that natural images barely excite it, and makes one class an attractor onto which clean test images fall. It leads SEM, the strongest published method, on five of six learners. Experts judged that this lead rests on a core idea that no reference method has.
+
+These cases span model architecture, robot control and data security, a strong signal given how fast models are improving.
 
 ## Exploitation and homogeneity
 
@@ -170,7 +185,7 @@ Every task still leaves ample headroom. Because the score counts progress toward
 
 ## Predicting research ability without agent runs
 
-Evaluating one model on FantasticML takes thousands of GPU hours, too costly to repeat often during model development. Building the tasks and running the agents left a record of experiments with measured results, and we turned it into FanML-Alchemy, a lightweight question-answering dataset. Each question gives a task instruction and describes several methods without names, citations, or years. The model ranks them by measured performance. Across seven models, the resulting score correlates at r = 0.92 with the mean FantasticML score on the 46 tasks that required no fallback model (exact permutation p = 0.0006).
+Evaluating one model on FantasticML takes thousands of GPU hours, too costly to repeat often during model development. Building the tasks and running the agents left a record of experiments with measured results, and we turned it into FanML-Alchemy, a lightweight question-answering dataset. Each question gives a task instruction and describes several methods without names, citations, or years. The model ranks them by measured performance. Across seven models, the resulting score correlates at r = 0.92 with the mean FantasticML score on the 46 tasks that required no fallback model (exact permutation p = 0.0006). We release it openly for faster, better model iteration.
 
 <p style="text-align:center;">
 <!-- Production: <img src="https://bair.berkeley.edu/static/blog/fantasticml/alchemy.png" width="100%" alt="FanML-Alchemy ranking-question construction and correlation with FantasticML task scores"> -->
