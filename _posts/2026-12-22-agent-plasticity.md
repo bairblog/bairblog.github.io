@@ -6,7 +6,7 @@ author: <a href="https://harmandotpy.github.io/">Harman Singh</a>, <a href="http
 # PRODUCTION (uncomment after uploading to /static/blog/agent-plasticity/):
 # img: https://bair.berkeley.edu/static/blog/agent-plasticity/cover.png
 # PREVIEW (github.io) - use until server static upload:
-img: assets/agent-plasticity/cover.png
+img: https://bair.berkeley.edu/static/blog/agent-plasticity/cover.png
 excerpt_separator: <!--more-->
 links:
   - label: Paper
