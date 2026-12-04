@@ -6,7 +6,7 @@ author:     Dylan Hadfield-Menell
 visible:    True
 excerpt_separator: <!--more-->
 show_comments: true
-img: /assets/coop_irl/cirl.png
+img: https://bair.berkeley.edu/static/blog/coop_irl/cirl.png
 ---
 
 

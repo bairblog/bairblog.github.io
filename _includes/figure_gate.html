@@ -1,0 +1,17 @@
+{%- comment -%}
+  Figure numbers (css/bair-minimal.css, "Figure numbers"): sets fig_auto for one post.
+  On, unless the post numbers its own figures or tables, or sets
+  `figure_numbers: false` in its front matter. Used by _layouts/post.html and by the
+  list of posts (index.html), so a teaser is numbered the way its post is.
+  Parameters: text (the post's rendered content), flag (its figure_numbers value).
+{%- endcomment -%}
+{%- assign fig_auto = true -%}
+{%- if include.flag == false -%}
+  {%- assign fig_auto = false -%}
+{%- else -%}
+  {%- assign fig_text = include.text | strip_html | downcase -%}
+  {%- assign fig_marks = "figure 1|figure 2|fig. 1|fig. 2|fig 1|fig 2|fig.1|table 1|video 1|movie 1|animation 1" | split: "|" -%}
+  {%- for fig_mark in fig_marks -%}
+    {%- if fig_text contains fig_mark -%}{%- assign fig_auto = false -%}{%- endif -%}
+  {%- endfor -%}
+{%- endif -%}

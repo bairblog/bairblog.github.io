@@ -7,7 +7,7 @@ author:             <a href="http://lydiatliu.github.io/">Lydia T. Liu</a>,
                     <a href="https://people.eecs.berkeley.edu/~erolf/">Esther Rolf</a>, 
                     <a href="http://people.eecs.berkeley.edu/~msimchow/index.html">Max Simchowitz</a>, 
                     <a href="http://mrtz.org/">Moritz Hardt</a>
-img:                /assets/delayed_impact/outcome_curve_blog.png
+img:                https://bair.berkeley.edu/static/blog/delayed_impact/outcome_curve_blog.png
 excerpt_separator:  <!--more-->
 visible:            True
 show_comments:      True

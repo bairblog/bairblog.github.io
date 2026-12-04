@@ -3,7 +3,7 @@ layout:             post
 title:              "What exactly does word2vec learn?"
 date:               2025-09-01 09:00:00
 author:             <a href="https://dkarkada.xyz/">Dhruva Karkada</a>, <a href="https://james-simon.github.io/">Jamie Simon</a>, <a href="https://research.google.com/pubs/YasamanBahri.html">Yasaman Bahri</a>, <a href="https://physics.berkeley.edu/people/faculty/michael-deweese">Mike DeWeese</a>
-img:                /assets/qwem-word2vec-theory/fig1.c8u1a3E7_Z23iPso.webp
+img:                https://bair.berkeley.edu/static/blog/qwem-word2vec-theory/fig1.c8u1a3E7_Z23iPso.webp
 excerpt_separator:  <!--more-->
 visible:            True
 show_comments:      True

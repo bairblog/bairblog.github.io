@@ -6,7 +6,7 @@ author:             <a href="https://people.eecs.berkeley.edu/~miller_john/">Joh
 visible:            True
 excerpt_separator:  <!--more-->
 show_comments:      True
-img:                /assets/recurrent/recurrent_net.png
+img:                https://bair.berkeley.edu/static/blog/recurrent/recurrent_net.png
 ---
 
 *An earlier version of this post was published on [Off the Convex

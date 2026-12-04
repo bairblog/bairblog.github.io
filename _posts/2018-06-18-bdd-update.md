@@ -3,7 +3,7 @@ layout:             post
 title:              "BDD100K Blog Update"
 date:               2018-06-18 9:00:00
 author:             <a href="http://www.yf.io/">Fisher Yu</a> and <a href="https://people.eecs.berkeley.edu/~trevor/">Trevor Darrell</a>
-img:                /assets/bdd/example.png
+img:                https://bair.berkeley.edu/static/blog/bdd/example.png
 excerpt_separator:  <!--more-->
 visible:            True
 show_comments:      True

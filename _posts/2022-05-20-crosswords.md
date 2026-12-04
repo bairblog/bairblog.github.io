@@ -3,7 +3,7 @@ layout:             post
 title:              "The Berkeley Crossword Solver"
 date:               2022-05-20  10:00:00
 author:             <a href="https://www.ericswallace.com">Eric Wallace</a>, <a href="https://people.eecs.berkeley.edu/~nicholas_tomlin/">Nicholas Tomlin</a>, <a href="https://albertxu.xyz">Albert Xu</a>, <a href="https://people.eecs.berkeley.edu/~yangk/">Kevin Yang</a>, <a href="https://scholar.google.com/citations?user=aPFGsxAAAAAJ&hl=en">Eshaan Pathak</a>
-img:                /assets/crosswords/image1.png
+img:                https://bair.berkeley.edu/static/blog/crosswords/image1.png
 excerpt_separator:  <!--more-->
 visible:            True
 show_comments:      False

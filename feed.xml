@@ -2,20 +2,45 @@
 layout: null
 ---
 <?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="{{ "/css/feed.css" | prepend: site.baseurl }}"?>
+{%- comment -%}
+  RSS feed of the ten newest posts, linked from the standard footer and from <head>.
+  Addresses are site.url + site.baseurl. A slash at the end of site.url is dropped, so
+  a config with url "https://host/" does not give "https://host//blog/...".
+  Inside each post's text, addresses that start at the site root ("/blog/assets/...")
+  or with "//" are written out in full: a feed reader has no page to resolve them against.
+  <guid> keeps the form it always had, so readers and the mailing list do not see old
+  posts as new.
+{%- endcomment -%}
+{%- assign feed_origin = site.url | append: "" -%}
+{%- assign feed_origin_end = feed_origin | slice: -1 -%}
+{%- if feed_origin_end == "/" -%}
+  {%- assign feed_origin_size = feed_origin | size | minus: 1 -%}
+  {%- assign feed_origin = feed_origin | slice: 0, feed_origin_size -%}
+{%- endif -%}
+{%- assign feed_base = feed_origin | append: site.baseurl -%}
+{%- assign feed_src = 'src="' | append: feed_origin | append: '/' -%}
+{%- assign feed_href = 'href="' | append: feed_origin | append: '/' -%}
+{%- assign feed_poster = 'poster="' | append: feed_origin | append: '/' %}
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>{{ site.title | xml_escape }}</title>
     <description>{{ site.description | xml_escape }}</description>
-    <link>{{ site.url }}{{ site.baseurl }}/</link>
-    <atom:link href="{{ "/feed.xml" | prepend: site.baseurl | prepend: site.url }}" rel="self" type="application/rss+xml" />
+    <link>{{ feed_base }}/</link>
+    <atom:link href="{{ feed_base }}/feed.xml" rel="self" type="application/rss+xml" />
+    <language>en-us</language>
+    <lastBuildDate>{{ site.time | date: "%a, %d %b %Y %H:%M:%S %z" }}</lastBuildDate>
     {% for post in site.posts limit:10 %}
      {% if post.visible %}
+      {%- assign feed_text = post.content
+            | replace: 'src="//', 'src="https://' | replace: 'href="//', 'href="https://'
+            | replace: 'src="/', feed_src | replace: 'href="/', feed_href | replace: 'poster="/', feed_poster %}
       <item>
-        <title>{{ post.title | xml_escape }}</title>
-        <description>{{ post.content | xml_escape }}</description>
+        <title>{{ post.title | strip_html | xml_escape }}</title>
+        <description>{{ feed_text | xml_escape }}</description>
         <pubDate>{{ post.date | date: "%a, %d %b %Y %H:%M:%S %z" }}</pubDate>
-        <link>{{ post.url | prepend: site.baseurl | prepend: site.url }}</link>
-        <guid isPermaLink="true">{{ post.url | prepend: site.baseurl | prepend: site.url }}</guid>
+        <link>{{ post.url | prepend: feed_base }}</link>
+        <guid isPermaLink="true">{{ post.url | prepend: feed_base }}</guid>
       </item>
      {% endif %}
     {% endfor %}

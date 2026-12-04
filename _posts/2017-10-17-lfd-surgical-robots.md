@@ -6,7 +6,7 @@ author:     Sanjay Krishnan, Roy Fox, and Ken Goldberg
 visible:    True
 excerpt_separator: <!--more-->
 show_comments: True
-img: /assets/surgical_robots/tensioning-task.png
+img: https://bair.berkeley.edu/static/blog/surgical_robots/tensioning-task.png
 ---
 
 <p style="text-align:center;">
