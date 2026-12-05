@@ -20,10 +20,13 @@ SITE_DIR     := _site
 BUNDLE_PATH  := vendor/bundle
 CONFIG       := _config.yml
 PROD_ENV     := JEKYLL_ENV=production
+ASSET_CHECK_INTERVAL ?= 1
+ASSET_CHECK_SCOPE ?= new
+ASSET_CHECK_BASE ?= origin/production^1
 
 .DEFAULT_GOAL := help
 
-.PHONY: help setup check-env build build-prod serve test validate check-url check-output check-links preflight clean
+.PHONY: help setup check-env build build-prod serve test validate check-url check-output check-links check-assets preflight clean
 
 help: ## Show this help
 	@echo "BAIR Blog make targets:"
@@ -36,8 +39,7 @@ setup: ## Create the isolated Bundler environment and install gems
 	bundle install
 	@echo "Environment ready in ./$(BUNDLE_PATH)"
 
-check-env: ## Verify the Bundler environment exists and dependencies resolve
-	@test -d $(BUNDLE_PATH) || { echo "ERROR: environment missing. Run 'make setup' first."; exit 1; }
+check-env: ## Verify dependencies resolve in the active Bundler environment
 	@bundle check >/dev/null 2>&1 || { echo "ERROR: gems out of date. Run 'make setup'."; exit 1; }
 	@echo "OK: Bundler environment is present and satisfied."
 
@@ -76,6 +78,9 @@ check-links: ## Check internal links/images (uses html-proofer if available)
 	else \
 		echo "SKIP: html-proofer not installed. To enable: gem install html-proofer (or add to Gemfile)."; \
 	fi
+
+check-assets: build-prod ## Check new/changed uploads and rendered paths since the previous production revision
+	python3 tools/check_assets.py --site "$(SITE_DIR)" --scope "$(ASSET_CHECK_SCOPE)" --base "$(ASSET_CHECK_BASE)" --interval "$(ASSET_CHECK_INTERVAL)"
 
 preflight: build-prod ## Colorful "ready to push to the server?" checklist (from README.md)
 	@pass=0; fail=0; warn=0; \
