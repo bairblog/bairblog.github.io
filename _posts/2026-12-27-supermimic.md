@@ -1,4 +1,5 @@
 ---
+published: false
 layout:             post
 title:              "SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model"
 date:               2026-12-27  9:00:00
@@ -17,7 +18,7 @@ based_on:
   title:            "SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model"
   authors:          "Qiayuan Liao, Yiyang Shao, Junfeng Long, Kevin Zakka, Roberto Horowitz, Pieter Abbeel and Koushil Sreenath"
   url:              "https://arxiv.org/abs/2610.28480"
-visible:            True
+visible:            False
 show_comments:      False
 ---
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "Agent Plasticity: Measuring How Well AI Agents Get Better Through Experience"
 date: 2026-12-22 09:00:00
@@ -13,7 +14,7 @@ links:
     url: "https://arxiv.org/abs/2610.08902"
   - label: Interactive version
     url: "https://harmandotpy.github.io/agent-plasticity/"
-visible: True
+visible:            False
 show_comments: False
 ---
 

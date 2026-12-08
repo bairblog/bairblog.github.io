@@ -1,4 +1,5 @@
 ---
+published: false
 layout:             post
 title:              "Hardening Neural Networks for Space"
 date:               2026-12-17  9:00:00
@@ -14,7 +15,7 @@ based_on:
   authors:          "Peter Xiangyuan Ma and Joshua S. Bloom"
   url:              "https://arxiv.org/abs/2610.27621"
 disclosure:         "AI has been used to proof-edit this work, as well as in carrying out the experiment and the development of the work."
-visible:            True
+visible:            False
 show_comments:      False
 ---
 

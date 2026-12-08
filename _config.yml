@@ -4,7 +4,7 @@ email:       bair-blog@berkeley.edu
 author:      C.K. Wolfe
 description: "The BAIR Blog"
 baseurl:     "/blog"
-url:         "http://bair.berkeley.edu"
+url:         "https://bair.berkeley.edu"
 date_format: "%b %-d, %Y"
 timezone:    America/Los_Angeles
 
@@ -18,6 +18,7 @@ show_related_posts:   false
 show_post_footers:    false
 show_social_icons:    false
 ajaxify_contact_form: false
+# Include the December 5 release even before its date; later posts are published: false.
 future: true
 
 # Facebook Comments plugin
@@ -64,6 +65,8 @@ exclude:
   - vendor/gems/
   - vendor/ruby/
   - upload-assets.sh
+  - server_push.sh
+  - tools/
 markdown:     kramdown
 redcarpet:
   extensions: ['smart', 'tables', 'with_toc_data']
@@ -79,6 +82,6 @@ sass:
 # enabled: true turns it on, false turns it off. It only runs on the hosts listed
 # here, and is never built when url is bair.berkeley.edu, so it cannot reach production.
 staging_gate:
-  enabled:          true
+  enabled:          false
   password_sha256:  "87be7f6899a24d54ea55019fe1d2d3fb8bd6e54524023f8ad5cb2a4a01040696"   # SHA-256 of the password: printf 'PASSWORD' | shasum -a 256
   hosts:            ["bairblog.github.io", "localhost", "127.0.0.1"]
