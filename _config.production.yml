@@ -1,4 +1,5 @@
-# Explicit production override; drafts remain excluded.
+# Explicit production override; activates the visibility guard even without JEKYLL_ENV.
+deployment_environment: production
 url: "https://bair.berkeley.edu"
 baseurl: "/blog"
 unpublished: false

@@ -1514,3 +1514,11 @@ body .post-refs-card a:hover { color: var(--bm-accent) !important; }
 .post-draft-label { display: block; margin-bottom: .6rem; font-size: .9rem; line-height: 1.4; font-weight: 600; color: #e00000; letter-spacing: .02em; }
 
 .post-draft-label--inline { display: inline; margin: 0; }
+
+/* Shared author credits, following the FrontierCS affiliation layout. */
+.post-header .post-author { display: inline-block; }
+.post-header .post-affiliation-list,
+.post-header .post-author-notes { display: flex; flex-wrap: wrap; gap: .2em 1.1em; }
+.post-header .post-affiliation { max-width: 100%; }
+.post-header .post-author-notes { margin-top: .35em; }
+.post-header .author-affiliation-mark { color: var(--bm-muted); }

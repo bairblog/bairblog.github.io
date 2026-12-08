@@ -4,11 +4,23 @@ permalink: /2026/12/16/rosetta-neuron-scaling/
 layout: post
 title: "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization"
 date: 2026-12-16 09:00:00 -0800
-author: >-
+author_short: >-
   <a href="https://avdravid.github.io/">Amil Dravid</a>,
   <a href="https://sites.google.com/view/yasamanbahri/home/">Yasaman Bahri</a>,
   <a href="https://people.eecs.berkeley.edu/~efros/">Alexei A. Efros</a>, and
   <a href="https://yossigandelsman.github.io/">Yossi Gandelsman</a>
+author: >-
+  <a href="https://avdravid.github.io/">Amil Dravid</a><sup class="author-affiliation-mark">1</sup>,
+  <a href="https://sites.google.com/view/yasamanbahri/home/">Yasaman Bahri</a><sup class="author-affiliation-mark">1</sup>,
+  <a href="https://people.eecs.berkeley.edu/~efros/">Alexei A. Efros</a><sup class="author-affiliation-mark">1</sup>, and
+  <a href="https://yossigandelsman.github.io/">Yossi Gandelsman</a><sup class="author-affiliation-mark">2</sup>
+affiliation_list:
+  - id: "1"
+    name: "UC Berkeley"
+  - id: "2"
+    name: "OpenAI"
+affiliation_source: https://avdravid.github.io/rosetta-neuron-scaling/
+affiliation_note: "Yossi Gandelsman: OpenAI, per editor correction on December 8, 2026; supersedes the project page affiliation."
 img: assets/rosetta-neuron-scaling/thumbnail.png
 card_img: assets/rosetta-neuron-scaling/og-image.png
 card_animation: rosetta

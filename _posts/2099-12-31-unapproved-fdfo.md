@@ -7,7 +7,14 @@ draft_label: "unpublished"
 layout:             post
 title:              "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators"
 date:               2026-12-18  9:00:00
-author:             <a href="https://mcallisterdavid.com/">David McAllister</a>, <a href="https://people.csail.mit.edu/miika/">Miika Aittala</a>, <a href="https://research.nvidia.com/person/tero-karras">Tero Karras</a>, <a href="https://research.nvidia.com/person/janne-hellsten">Janne Hellsten</a>, <a href="https://people.eecs.berkeley.edu/~kanazawa/">Angjoo Kanazawa</a>, <a href="https://users.aalto.fi/~ailat1/">Timo Aila</a> and <a href="https://users.aalto.fi/~laines9/">Samuli Laine</a>
+author_short:             <a href="https://mcallisterdavid.com/">David McAllister</a>, <a href="https://people.csail.mit.edu/miika/">Miika Aittala</a>, <a href="https://research.nvidia.com/person/tero-karras">Tero Karras</a>, <a href="https://research.nvidia.com/person/janne-hellsten">Janne Hellsten</a>, <a href="https://people.eecs.berkeley.edu/~kanazawa/">Angjoo Kanazawa</a>, <a href="https://users.aalto.fi/~ailat1/">Timo Aila</a> and <a href="https://users.aalto.fi/~laines9/">Samuli Laine</a>
+author:             <a href="https://mcallisterdavid.com/">David McAllister</a><sup class="author-affiliation-mark">1</sup>, <a href="https://people.csail.mit.edu/miika/">Miika Aittala</a><sup class="author-affiliation-mark">2</sup>, <a href="https://research.nvidia.com/person/tero-karras">Tero Karras</a><sup class="author-affiliation-mark">2</sup>, <a href="https://research.nvidia.com/person/janne-hellsten">Janne Hellsten</a><sup class="author-affiliation-mark">2</sup>, <a href="https://people.eecs.berkeley.edu/~kanazawa/">Angjoo Kanazawa</a><sup class="author-affiliation-mark">1</sup>, <a href="https://users.aalto.fi/~ailat1/">Timo Aila</a><sup class="author-affiliation-mark">2</sup> and <a href="https://users.aalto.fi/~laines9/">Samuli Laine</a><sup class="author-affiliation-mark">2</sup>
+affiliation_list:
+  - id: "1"
+    name: "UC Berkeley"
+  - id: "2"
+    name: "NVIDIA"
+affiliation_source: https://arxiv.org/pdf/2603.12893v2
 img:                https://bair.berkeley.edu/static/blog/fdfo/card.jpg
 excerpt_separator:  <!--more-->
 originally_at:

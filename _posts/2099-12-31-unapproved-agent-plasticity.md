@@ -7,7 +7,18 @@ draft_label: "unpublished"
 layout: post
 title: "Agent Plasticity: Measuring How Well AI Agents Get Better Through Experience"
 date: 2026-12-23 09:00:00
-author: <a href="https://harmandotpy.github.io/">Harman Singh</a>, <a href="https://github.com/akhti">Anton Bakhtin</a>, <a href="https://rulinshao.github.io/">Rulin Shao</a>, <a href="https://syhw.github.io/">Gabriel Synnaeve</a>, <a href="https://uralik.github.io/">Ilia Kulikov</a>, <a href="https://cs.nyu.edu/~fergus/">Rob Fergus</a>,<br><a href="https://www.cs.princeton.edu/~arora/">Sanjeev Arora</a>, <a href="https://people.eecs.berkeley.edu/~keutzer/">Kurt Keutzer</a>, <a href="https://ai.meta.com/people/jason-weston/">Jason Weston</a>, <a href="https://anuj-mahajan.github.io/">Anuj Mahajan</a> and <a href="https://anirudh9119.github.io/">Anirudh Goyal</a>
+author_short: <a href="https://harmandotpy.github.io/">Harman Singh</a>, <a href="https://github.com/akhti">Anton Bakhtin</a>, <a href="https://rulinshao.github.io/">Rulin Shao</a>, <a href="https://syhw.github.io/">Gabriel Synnaeve</a>, <a href="https://uralik.github.io/">Ilia Kulikov</a>, <a href="https://cs.nyu.edu/~fergus/">Rob Fergus</a>,<br><a href="https://www.cs.princeton.edu/~arora/">Sanjeev Arora</a>, <a href="https://people.eecs.berkeley.edu/~keutzer/">Kurt Keutzer</a>, <a href="https://ai.meta.com/people/jason-weston/">Jason Weston</a>, <a href="https://anuj-mahajan.github.io/">Anuj Mahajan</a> and <a href="https://anirudh9119.github.io/">Anirudh Goyal</a>
+author: <a href="https://harmandotpy.github.io/">Harman Singh</a><sup class="author-affiliation-mark">1,2</sup>, <a href="https://github.com/akhti">Anton Bakhtin</a><sup class="author-affiliation-mark">2</sup>, <a href="https://rulinshao.github.io/">Rulin Shao</a><sup class="author-affiliation-mark">2,3</sup>, <a href="https://syhw.github.io/">Gabriel Synnaeve</a><sup class="author-affiliation-mark">2</sup>, <a href="https://uralik.github.io/">Ilia Kulikov</a><sup class="author-affiliation-mark">2</sup>, <a href="https://cs.nyu.edu/~fergus/">Rob Fergus</a><sup class="author-affiliation-mark">2</sup>,<br><a href="https://www.cs.princeton.edu/~arora/">Sanjeev Arora</a><sup class="author-affiliation-mark">4</sup>, <a href="https://people.eecs.berkeley.edu/~keutzer/">Kurt Keutzer</a><sup class="author-affiliation-mark">1</sup>, <a href="https://ai.meta.com/people/jason-weston/">Jason Weston</a><sup class="author-affiliation-mark">2</sup>, <a href="https://anuj-mahajan.github.io/">Anuj Mahajan</a><sup class="author-affiliation-mark">2</sup> and <a href="https://anirudh9119.github.io/">Anirudh Goyal</a><sup class="author-affiliation-mark">2</sup>
+affiliation_list:
+  - id: "1"
+    name: "UC Berkeley"
+  - id: "2"
+    name: "Meta Superintelligence Labs"
+  - id: "3"
+    name: "University of Washington"
+  - id: "4"
+    name: "Princeton University"
+affiliation_source: https://arxiv.org/html/2610.08902v1
 # PRODUCTION (uncomment after uploading to /static/blog/agent-plasticity/):
 # img: https://bair.berkeley.edu/static/blog/agent-plasticity/cover.png
 # PREVIEW (github.io) - use until server static upload:

@@ -4,12 +4,24 @@ permalink: /2026/12/28/population-serving/
 layout: post
 title: "Learning Continually from Inference Compute"
 date: 2026-12-28 09:00:00 -0800
-author: >-
+author_short: >-
   <a href="https://akshat57.github.io/">Akshat Gupta</a>,
   <a href="https://www.linkedin.com/in/marquita-ellis-97509439/">Marquita Ellis</a>,
   <a href="https://people.eecs.berkeley.edu/~gopala/">Gopala Anumanchipalli</a>, and
   <a href="https://ktilana.wixsite.com/leshem-choshen">Leshem Choshen</a>
-affiliations: 'Akshat Gupta and Gopala Anumanchipalli: UC Berkeley; Marquita Ellis: IBM Research; Leshem Choshen: Weizmann Institute of Science'
+author: >-
+  <a href="https://akshat57.github.io/">Akshat Gupta</a><sup class="author-affiliation-mark">1</sup>,
+  <a href="https://www.linkedin.com/in/marquita-ellis-97509439/">Marquita Ellis</a><sup class="author-affiliation-mark">2</sup>,
+  <a href="https://people.eecs.berkeley.edu/~gopala/">Gopala Anumanchipalli</a><sup class="author-affiliation-mark">1</sup>, and
+  <a href="https://ktilana.wixsite.com/leshem-choshen">Leshem Choshen</a><sup class="author-affiliation-mark">3</sup>
+affiliation_source: https://akshat57.github.io/blog/population-serving/
+affiliation_list:
+  - id: "1"
+    name: UC Berkeley
+  - id: "2"
+    name: IBM Research
+  - id: "3"
+    name: Weizmann Institute of Science
 img: assets/population-serving/card.png
 card_img: assets/population-serving/card.png
 home_card: true

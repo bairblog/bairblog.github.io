@@ -1,0 +1,24 @@
+{%- if page.affiliation_list.size > 0 or page.affiliations or page.author_notes.size > 0 -%}
+<div class="post-affiliations">
+  {%- if page.affiliation_list.size > 0 -%}
+  <div class="post-affiliation-list" aria-label="Author affiliations">
+    {%- for affiliation in page.affiliation_list -%}
+      {%- if affiliation.name and affiliation.name != empty -%}
+      <span class="post-affiliation">{% if affiliation.id %}<span class="author-affiliation-mark">{{ affiliation.id | escape }}</span> {% endif %}{{ affiliation.name | escape }}</span>
+      {%- endif -%}
+    {%- endfor -%}
+  </div>
+  {%- elsif page.affiliations -%}
+    {{ page.affiliations }}
+  {%- endif -%}
+  {%- if page.author_notes.size > 0 -%}
+  <div class="post-author-notes">
+    {%- for note in page.author_notes -%}
+      {%- if note.text and note.text != empty -%}
+      <span class="post-author-note">{% if note.symbol %}{{ note.symbol | escape }} {% endif %}{{ note.text | escape }}</span>
+      {%- endif -%}
+    {%- endfor -%}
+  </div>
+  {%- endif -%}
+</div>
+{%- endif -%}

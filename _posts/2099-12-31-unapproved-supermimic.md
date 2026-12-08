@@ -7,7 +7,12 @@ draft_label: "unpublished"
 layout:             post
 title:              "SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model"
 date:               2026-12-14  9:00:00
-author:             <a href="https://qiayuanl.github.io/">Qiayuan Liao</a>, Yiyang Shao, <a href="https://junfeng-long.github.io/">Junfeng Long</a>, <a href="https://kzakka.com/">Kevin Zakka</a>, Roberto Horowitz, <a href="https://people.eecs.berkeley.edu/~pabbeel/">Pieter Abbeel</a> and <a href="https://hybrid-robotics.berkeley.edu/">Koushil Sreenath</a>
+author_short:             <a href="https://qiayuanl.github.io/">Qiayuan Liao</a>, Yiyang Shao, <a href="https://junfeng-long.github.io/">Junfeng Long</a>, <a href="https://kzakka.com/">Kevin Zakka</a>, Roberto Horowitz, <a href="https://people.eecs.berkeley.edu/~pabbeel/">Pieter Abbeel</a> and <a href="https://hybrid-robotics.berkeley.edu/">Koushil Sreenath</a>
+author:             <a href="https://qiayuanl.github.io/">Qiayuan Liao</a><sup class="author-affiliation-mark">1</sup>, Yiyang Shao<sup class="author-affiliation-mark">1</sup>, <a href="https://junfeng-long.github.io/">Junfeng Long</a><sup class="author-affiliation-mark">1</sup>, <a href="https://kzakka.com/">Kevin Zakka</a><sup class="author-affiliation-mark">1</sup>, Roberto Horowitz<sup class="author-affiliation-mark">1</sup>, <a href="https://people.eecs.berkeley.edu/~pabbeel/">Pieter Abbeel</a><sup class="author-affiliation-mark">1</sup> and <a href="https://hybrid-robotics.berkeley.edu/">Koushil Sreenath</a><sup class="author-affiliation-mark">1</sup>
+affiliation_list:
+  - id: "1"
+    name: "UC Berkeley"
+affiliation_source: https://arxiv.org/pdf/2610.28480v3
 img:                https://bair.berkeley.edu/static/blog/supermimic/card.jpg
 card_video:         https://bair.berkeley.edu/static/blog/supermimic/wm_on.mp4
 excerpt_separator:  <!--more-->

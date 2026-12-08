@@ -9,7 +9,7 @@ name: Deploy Jekyll site to Pages
 on:
   # Runs on pushes targeting the default branch
   push:
-    branches: ["main", "master"]
+    branches: ["master", "test"]
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
@@ -43,18 +43,20 @@ jobs:
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
+      - name: Verify production visibility guard
+        run: bundle exec ruby tools/check_production_visibility.rb
       - name: Build with Jekyll
         # Outputs to the './_site' directory by default
         run: bundle exec jekyll build --unpublished --baseurl "${{ steps.pages.outputs.base_path }}"
         env:
-          JEKYLL_ENV: production
+          JEKYLL_ENV: staging
       - name: Upload artifact
         # Automatically uploads an artifact from the './_site' directory by default
         uses: actions/upload-pages-artifact@v3
 
   # Deployment job
   deploy:
-    # Pages currently permits master only; main is the working branch.
+    # Master is the working and staging branch; test only validates builds.
     if: github.ref == 'refs/heads/master'
     environment:
       name: github-pages

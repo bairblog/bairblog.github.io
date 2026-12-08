@@ -7,7 +7,12 @@ draft_label: "unpublished"
 layout:             post
 title:              "Hardening Neural Networks for Space"
 date:               2026-12-21  9:00:00
-author:             <a href="https://peterma.ca/">Peter Ma</a> and <a href="https://joshbloom.org/">Joshua S. Bloom</a>
+author_short:             <a href="https://peterma.ca/">Peter Ma</a> and <a href="https://joshbloom.org/">Joshua S. Bloom</a>
+author:             <a href="https://peterma.ca/">Peter Ma</a><sup class="author-affiliation-mark">1</sup> and <a href="https://joshbloom.org/">Joshua S. Bloom</a><sup class="author-affiliation-mark">1</sup>
+affiliation_list:
+  - id: "1"
+    name: "Department of Astronomy, UC Berkeley"
+affiliation_source: https://arxiv.org/html/2610.27621v1
 img:                https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg
 cover:              '<p style="text-align:center;"><img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image1.jpg" alt="Three extreme environments for neural networks, side by side. The ATLAS detector at CERN, a nuclear reactor core and the James Webb Space Telescope" width="100%"><br><i><b>Extreme environments for fault-tolerant neural networks.</b> The ATLAS detector at CERN (left), a nuclear reactor core (center), and the James Webb Space Telescope (right).</i></p>'
 excerpt_separator:  <!--more-->

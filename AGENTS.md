@@ -19,6 +19,19 @@ current task or conversation. Staging may show them with `--unpublished`.
   Preserve unpublished source files for future editing; do not delete them to
   hide them from production.
 
+## Enforced production visibility
+
+Unpublished posts may remain on every branch, including `production`.
+`_plugins/production_visibility.rb` excludes them before generators run when
+`JEKYLL_ENV=production` or `deployment_environment: production` is set.
+It rejects `published: false`, the `unpublished` tag, and
+`draft_label: unpublished`, and disables draft/future inclusion even if preview
+flags are supplied. Release requires clearing all applicable unpublished markers.
+Keep the GitHub Pages preview workflow on `JEKYLL_ENV=staging`.
+The Gemfile explicitly loads this guard because the GitHub Pages gem disables
+directory plugins. Preserve that require and use `bundle exec` for builds. Run `bundle exec ruby tools/check_production_visibility.rb` when
+changing the guard or build configuration.
+
 ## No AI co-authors
 
 Never list Cursor, Claude, Codex, Anthropic, OpenAI, or any AI tool as a

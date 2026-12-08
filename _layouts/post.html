@@ -14,9 +14,7 @@ layout: default
   {% if page.paper_authors %}
   <div class="post-paper-authors">{{ page.paper_authors }}</div>
   {% endif %}
-  {% if page.affiliations %}
-  <div class="post-affiliations">{{ page.affiliations }}</div>
-  {% endif %}
+  {% include post_affiliations.html %}
   </div>
 </div>
 
