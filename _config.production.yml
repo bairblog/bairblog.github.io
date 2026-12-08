@@ -1,0 +1,5 @@
+# Explicit production override; drafts remain excluded.
+url: "https://bair.berkeley.edu"
+baseurl: "/blog"
+unpublished: false
+future: false

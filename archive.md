@@ -23,6 +23,6 @@ Find an article within this site using search terms:
 
 {% for post in site.posts %}
   {% if post.visible %}
-  * {{ post.date | date_to_string }} &raquo; [ {{ post.title }} ]({{ post.url | prepend:site.baseurl }})
+  * {% if post.draft_label %}<span class="post-draft-label post-draft-label--inline">{{ post.draft_label | escape }}</span>{% elsif post.display_date %}{{ post.display_date | escape }}{% else %}{{ post.date | date_to_string }}{% endif %} &raquo; [ {{ post.title }} ]({{ post.url | prepend:site.baseurl }})
   {% endif %}
 {% endfor %}

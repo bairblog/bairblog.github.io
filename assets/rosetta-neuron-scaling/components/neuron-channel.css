@@ -1,0 +1,60 @@
+/* neuron-channel: scoped styles */
+.rv-figure[data-component="neuron-channel"] {
+  --nc-node: #9fd5f7; --nc-bar: var(--viz-rosetta, #56a2ff);
+  --nc-med: #2563eb; --nc-med-text: #155dfc; --nc-oth: #c9c9c9;
+}
+[data-theme="dark"] .rv-figure[data-component="neuron-channel"] { --nc-node: #3d7ea8; --nc-med: #6ea8ff; --nc-med-text: #8fbaff; --nc-oth: #5a5a5a; }
+
+.nc-root { font-family: var(--viz-font-sans); color: var(--viz-ink); }
+.nc-root p { margin: 0; }
+.nc-controls { display: flex; align-items: center; gap: 12px; margin: 0 0 10px; flex-wrap: wrap; }
+.nc-slabel { font-size: 14px; color: var(--viz-ink-2); }
+.nc-range { flex: 1 1 200px; max-width: 320px; }
+.nc-readout { font-size: 15px; min-width: 3ch; font-weight: 500; }
+.nc-badge {
+  font-size: 12.5px; padding: 2px 10px; border-radius: 999px;
+  border: 1px solid var(--viz-nonrosetta, #ff6568); color: var(--viz-nonrosetta-text, #e40016);
+}
+.nc-badge.is-mono { border-color: var(--viz-rosetta, #56a2ff); color: var(--viz-rosetta-text, #155dfc); }
+
+.nc-strip { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 10px 26px; align-items: start; }
+@media (max-width: 760px) { .nc-strip { grid-template-columns: minmax(0, 1fr); } }
+.nc-cell { min-width: 0; }
+.nc-svg { display: block; overflow: visible; }
+
+.nc-ptitle, .nc-ptitle-h { font-size: 14px; font-weight: 500; fill: var(--viz-ink); color: var(--viz-ink); }
+.nc-ptitle-h { margin: 2px 0 10px !important; }
+.nc-alab { font-size: 12.5px; font-weight: 300; fill: var(--viz-ink-2); font-variant-numeric: tabular-nums; }
+.nc-note { font-size: 12.5px; font-weight: 300; fill: var(--viz-ink-2); }
+.nc-axis text { font-size: 12px; font-weight: 300; fill: var(--viz-ink); font-family: var(--viz-font-sans); }
+.nc-axis .domain, .nc-axis line { stroke: var(--viz-tick); }
+.nc-field { fill: var(--viz-field); }
+.nc-bar { fill: var(--nc-bar); opacity: 0.85; }
+.nc-bar-med { fill: var(--nc-med); }
+.nc-med-fill { fill: var(--nc-med); opacity: 0.16; }
+.nc-med-line { fill: none; stroke: var(--nc-med); stroke-width: 2; stroke-linejoin: round; }
+.nc-med-key { fill: var(--nc-med); fill-opacity: 0.16; stroke: var(--nc-med); stroke-width: 2; }
+.nc-bar-oth { fill: var(--nc-oth); }
+.nc-svg .nc-feat.nc-feat-med { fill: var(--nc-med-text); font-weight: 600; }
+.nc-svg .nc-arrow.nc-arrow-med { stroke: var(--nc-med); }
+.nc-gauss { fill: none; stroke: var(--viz-ink); stroke-width: 1.8; stroke-dasharray: 5 4; }
+
+.nc-feat { font-size: 14px; fill: var(--viz-ink); }
+.nc-more { font-size: 13px; fill: var(--viz-ink-2); }
+.nc-arrow { stroke: var(--viz-ink); }
+.nc-head { fill: var(--viz-ink); }
+.nc-node { fill: var(--nc-node); }
+.nc-node-t { font-size: 12.5px; fill: #111; }
+
+/* top-activating examples */
+.nc-examples { display: flex; flex-direction: column; gap: 9px; }
+.nc-ex { display: grid; grid-template-columns: 2.1em minmax(0, 1fr) auto; align-items: center; gap: 8px; }
+.nc-rank { font-size: 13px; font-weight: 600; color: var(--viz-ink); line-height: 1.5; }
+.nc-seq { font-family: var(--viz-font-mono); font-size: 12.5px; line-height: 1.9; color: var(--viz-ink); white-space: normal; text-align: left; }
+.nc-tok { display: inline-block; line-height: 1.5; padding: 0 3px; margin: 1px 4px 1px 0; border-radius: 3px; white-space: nowrap; }
+.nc-tag { font-size: 11.5px; line-height: 1.6; color: var(--viz-ink-2); border: 1px solid var(--viz-rule); border-radius: 999px; padding: 0 8px; white-space: nowrap; align-self: center; }
+@media (max-width: 560px) {
+  .nc-ex { grid-template-columns: 2.1em minmax(0, 1fr); row-gap: 2px; }
+  .nc-tag { grid-column: 2; justify-self: start; }
+}
+.nc-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

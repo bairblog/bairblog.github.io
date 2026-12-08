@@ -1,7 +1,15 @@
+<!-- main is the working branch; master mirrors it for GitHub Pages. -->
+
+`main` contains the full production history and staging work. GitHub Pages still
+permits deployments only from `master`, so push the same reviewed commit to both
+branches (`git push origin main main:master`) until a repository administrator
+allows `main` in the `github-pages` environment and changes the default branch.
+The workflow builds both branches and deploys only `master`.
+
 # BAIR Blog Instructions
 
 This is the repository for the BAIR blog, located at `bair.berkeley.edu/blog/`.
-Posts are located in `_posts`. Preview locally, and then push to the master
+Posts are located in `_posts`. Preview locally, and then push to the main
 branch, which will generate a preview at `bairblog.github.io`. This is the link
 we give to authors to preview their posts. If you have any questions, please
 contact the current BAIR blog editors.
@@ -19,6 +27,42 @@ Contents:
     - [Setting Permissions](#setting-permissions)
 - [References](#references)
 
+
+## Rosetta candidate
+
+The Rosetta Neuron scaling post uses December 16, 2026 at 9 AM Pacific as an internal sorting date; publication is unapproved.
+It is `published: false` until release. GitHub Pages previews unpublished posts
+from the `master` mirror of `main`; locally use `bundle exec jekyll serve --unpublished`.
+Production builds use `_config.yml,_config.production.yml` and exclude drafts
+and future posts. At release, set this post to `published: true`, build with the
+production override, and deploy. A post date alone does not schedule a server upload.
+
+### Unapproved candidate files and staging order
+
+All six candidates remain in `_posts/` as Markdown files, with the common
+placeholder prefix `2099-12-31-unapproved-`, for example
+`_posts/2099-12-31-unapproved-supermimic.md`. This is a valid but deliberately
+far-future filename date, not a publication commitment. Invalid prefixes like
+`12-99-99` would not work in `_posts/`. The visible marker is exactly `unpublished` in bright red, shown once per candidate
+on the homepage, article, and archive.
+
+Staging uses `--unpublished`; every candidate remains `published: false` so
+production excludes it. Explicit valid `date` fields control staging order
+instead of the filename prefix. Explicit `slug` and `permalink` fields keep
+existing preview URLs and discussion keys unchanged:
+
+| Internal date (sorting only) | Candidate |
+| --- | --- |
+| 2026-12-14 | SuperMimic |
+| 2026-12-16 | Rosetta Neuron scaling |
+| 2026-12-18 | Finite Difference Flow Optimization |
+| 2026-12-21 | Hardening Neural Networks for Space |
+| 2026-12-23 | Agent Plasticity |
+| 2026-12-28 | Learning Continually from Inference Compute |
+
+At approval, rename the file with its real date prefix, update `date`, remove
+`draft_label` and `display_date`, and set `published: true`. Review `permalink`
+if the public URL should change with the publication date.
 
 ## Global typography
 
@@ -166,8 +210,8 @@ Configuration file: /Users/danielseita/bairblog/_config.yml
 
 Note that this may not work for outdated Jekyll versions. I'm using version
 3.4.4. here. Also, this would correspond to the production branch, not the
-master (and for converting posts, you should generally be working with the
-master branch).
+main (and for converting posts, you should generally be working with the
+main branch).
 
 Once you did that, copy the URL `http://127.0.0.1:4000/blog/` to your web
 browser and you should see your post there. Double check that all links are
@@ -186,28 +230,27 @@ should have gotten confirmation from the student authors that the preview on
 
 ## Steps
 
-- We have two branches, master and production. Use master for
+- We have two branches, main and production. Use main for
   `bairblog.github.io` which is GitHub's built-in feature for updating websites,
   and for giving previews to authors.  The production branch is used for copying
   the files over to the place where the blog lives.
 
 - When you're ready to deploy, do `git checkout production` and then `git merge
-  master` to get the production branch updated. However ...
+  main` to get the production branch updated. However ...
 
-- ... that production branch has specific `baseurls` and `urls` that shouldn't
-  change in `_config.yml`. This will be different from the master branch, so watch out!  The
-  master branch uses:
+- Production uses the explicit `_config.production.yml` override. Keep staging
+  defaults in `_config.yml`; do not edit them when merging. The staging config uses:
 
   ```
   baseurl:     ""
   url:         "https://bairblog.github.io/"
   ```
 
-  But the production branch needs to use:
+  The production override uses:
 
   ```
   baseurl:     "/blog"
-  url:         "http://bair.berkeley.edu"
+  url:         "https://bair.berkeley.edu"
   ```
 
 - Comments: every post ends with a Discussion block
@@ -225,7 +268,7 @@ should have gotten confirmation from the student authors that the preview on
     effect.
 
 - Make posts invisible (by setting `visible: False`) until we are ready for them
-  to be pushed live. This isn't a problem if it's the master branch, but if it's
+  to be pushed live. This isn't a problem if it's the main branch, but if it's
   production, and we copy things over, then people will see future posts ...
 
 - Once things have been [deployed to the server](#push-to-the-server), you're
@@ -239,9 +282,8 @@ should have gotten confirmation from the student authors that the preview on
 
   See the [corresponding subsection on setting permissions](#setting-permissions).
 
-- For the next post, switch back to the master branch and merge production
-  there. You will need to update `_config.yml` again. Unfortunately I don't know
-  of a better way around it.
+- For the next post, switch back to `main` and merge production. Keep the
+  staging defaults and use the production override for server builds.
 
 **TODO add instructions on how to manage potential merging issues?**
 
@@ -258,7 +300,7 @@ However, if you want to get this actually deployed online, you need to run it in
 **production mode**:
 
 ```
-JEKYLL_ENV=production bundle exec jekyll serve
+JEKYLL_ENV=production bundle exec jekyll serve --config _config.yml,_config.production.yml
 ```
 
 This should *still* generate an appropriate blog for you to preview *locally* at

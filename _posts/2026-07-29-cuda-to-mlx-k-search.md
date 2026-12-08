@@ -12,7 +12,7 @@ links:
   - label: K-Search code
     url: "https://github.com/caoshiyi/K-Search"
 visible: True
-show_comments: False
+show_comments: True
 ---
 
 <!-- twitter -->

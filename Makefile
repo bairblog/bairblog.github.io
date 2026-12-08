@@ -47,7 +47,7 @@ build: check-env ## Development build into ./_site
 	bundle exec jekyll build
 
 build-prod: check-env ## Production build into ./_site (JEKYLL_ENV=production)
-	$(PROD_ENV) bundle exec jekyll build
+	$(PROD_ENV) bundle exec jekyll build --config _config.yml,_config.production.yml
 	@echo "OK: production build complete -> ./$(SITE_DIR)"
 
 serve: check-env ## Local preview at http://localhost:4000 (production env)

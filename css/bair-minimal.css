@@ -1509,3 +1509,8 @@ body .post-refs-card a:hover { color: var(--bm-accent) !important; }
 #main-content .author-expand__all { display: block; max-width: 46em; line-height: 1.6; }
 #main-content .author-expand:not([open]) .author-expand__all { display: none; }
 #main-content .author-expand::details-content { display: inline; }
+
+/* Editorial staging markers use labels, never invalid publication dates. */
+.post-draft-label { display: block; margin-bottom: .6rem; font-size: .9rem; line-height: 1.4; font-weight: 600; color: #e00000; letter-spacing: .02em; }
+
+.post-draft-label--inline { display: inline; margin: 0; }

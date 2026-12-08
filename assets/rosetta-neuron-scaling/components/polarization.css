@@ -1,0 +1,73 @@
+/* polarization: scoped to this component. Uses viz-theme tokens; local fallbacks only. */
+.rv-figure[data-component="polarization"] .pol { position: relative; }
+
+.rv-figure[data-component="polarization"] .pol-controls { gap: 10px 14px; margin-bottom: 14px; }
+.rv-figure[data-component="polarization"] .pol-svg:focus-visible { outline: 2px solid var(--viz-focus); outline-offset: 2px; }
+.rv-figure[data-component="polarization"] .pol-svg:focus { outline: none; }
+.rv-figure[data-component="polarization"] .row:focus { outline: none; }
+.rv-figure[data-component="polarization"] .pol-bar-focus { stroke: none; }
+.rv-figure[data-component="polarization"] .row:focus-visible .pol-bar-focus { stroke: var(--viz-focus); stroke-width: 2px; }
+
+.rv-figure[data-component="polarization"] .pol-replay {
+  margin-left: auto; display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; min-height: 30px;
+}
+.rv-figure[data-component="polarization"] .pol-replay svg { display: inline-block; }
+
+.rv-figure[data-component="polarization"] .pol-panels { display: flex; flex-direction: column; gap: 28px; }
+.rv-figure[data-component="polarization"] .pol-panels.is-wide { flex-direction: row; gap: 36px; align-items: flex-start; }
+.rv-figure[data-component="polarization"] .pol-panel { position: relative; flex: none; }
+.rv-figure[data-component="polarization"] .pol-ptitle {
+  margin: 0 0 6px; font-family: var(--viz-font-sans); font-size: 15px; font-weight: var(--viz-w-medium, 500); color: var(--viz-ink);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px;
+}
+.rv-figure[data-component="polarization"] .pol-tag {
+  font-size: 12px; font-weight: var(--viz-w-regular, 400); color: var(--viz-ink-2);
+  border: 1px solid var(--viz-rule, #e5e5e5); border-radius: 999px; padding: 0 8px; line-height: 1.6;
+}
+.rv-figure[data-component="polarization"] .pol-abl { position: relative; margin: 0 auto; }
+
+/* main plot */
+.rv-figure[data-component="polarization"] .pol-band { opacity: 0.75; }
+.rv-figure[data-component="polarization"] .pol-cursor {
+  stroke: var(--viz-ink-2); stroke-width: 1px; stroke-dasharray: 2 3; shape-rendering: crispEdges;
+  transition: opacity var(--viz-dur-hover) var(--viz-ease-in);
+}
+.rv-figure[data-component="polarization"] .pol-head { stroke-width: 2px; }
+.rv-figure[data-component="polarization"] .pol-xaxis .tick line { stroke: var(--viz-tick); }
+.rv-figure[data-component="polarization"] .pol-xaxis .pol-tname {
+  fill: var(--viz-ink); font-size: var(--viz-fs-tick); font-weight: var(--viz-w-light);
+  transition: fill var(--viz-dur-fade) var(--viz-ease-in);
+}
+.rv-figure[data-component="polarization"] .pol-xaxis .pol-tcount {
+  fill: var(--viz-ink-2); font-size: 12px; font-weight: var(--viz-w-light);
+}
+.rv-figure[data-component="polarization"] .pol-xaxis .tick.is-ahead .pol-tname { fill: var(--viz-null); }
+.rv-figure[data-component="polarization"] .pol-ylabel,
+.rv-figure[data-component="polarization"] .pol-xlabel { font-size: var(--viz-fs-label); }
+.rv-figure[data-component="polarization"] .pol-hit { cursor: crosshair; }
+
+/* tooltip */
+.rv-figure[data-component="polarization"] .pol-tip { min-width: 168px; padding: 6px 9px; }
+.rv-figure[data-component="polarization"] .pol-tip-n { display: block; color: var(--viz-ink-2); margin-bottom: 3px; }
+.rv-figure[data-component="polarization"] .pol-tip-row { display: flex; justify-content: space-between; gap: 14px; }
+.rv-figure[data-component="polarization"] .pol-tip .viz-t-rosetta,
+.rv-figure[data-component="polarization"] .pol-tip .viz-t-nonrosetta { font-weight: var(--viz-w-regular); }
+.rv-figure[data-component="polarization"] .pol-ci { color: var(--viz-ink-2); font-weight: var(--viz-w-light); }
+
+/* ablation panel */
+.rv-figure[data-component="polarization"] .pol-side-title { fill: var(--viz-ink); font-weight: var(--viz-w-medium); }
+.rv-figure[data-component="polarization"] .pol-side-sub { fill: var(--viz-ink-2); }
+.rv-figure[data-component="polarization"] .pol-bar.is-null { fill: var(--viz-baseline); stroke: none; }
+.rv-figure[data-component="polarization"] .pol-bar.is-rosetta { fill: var(--viz-rosetta); stroke: none; }
+.rv-figure[data-component="polarization"] .pol-bar.is-nonrosetta { fill: var(--viz-nonrosetta); stroke: none; }
+.rv-figure[data-component="polarization"] .pol-bar-name.is-null { fill: var(--viz-ink-2); stroke: none; }
+.rv-figure[data-component="polarization"] .pol-bar-err { stroke: var(--viz-ink); }
+.rv-figure[data-component="polarization"] .pol-bar-val {
+  fill: var(--viz-ink); font-size: var(--viz-fs-tick); font-weight: var(--viz-w-regular); font-variant-numeric: tabular-nums;
+}
+.rv-figure[data-component="polarization"] .pol-sr {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+.rv-figure[data-component="polarization"] .pol-xaxis .pol-minor { stroke: var(--viz-tick); }
+.rv-figure[data-component="polarization"] .pol-xaxis .pol-sup { font-size: 0.72em; }

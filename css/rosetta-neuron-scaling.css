@@ -1,0 +1,10 @@
+.post-content .post-tldr, .post-content .post-roadmap {
+  border-left: 3px solid #ddd; padding: 1rem 1.25rem; margin: 1.5rem 0;
+  background: #fafafa;
+}
+.post-content .post-tldr p:last-child, .post-content .post-roadmap p:last-child { margin-bottom: 0; }
+.post-content .post-tldr-label, .post-content .post-roadmap-title { font-weight: 600; }
+.post-content .rv-caption { font-size: .9rem; line-height: 1.6; }
+.post-content .rv-figure { max-width: 100%; min-width: 0; }
+
+.posts .post .rosetta-home-card { margin: 0 0 1.25rem; max-width: 100%; min-width: 0; }

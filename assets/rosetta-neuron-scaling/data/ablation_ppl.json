@@ -1,0 +1,36 @@
+{
+ "model": "Pythia-160M",
+ "eval": "Pile validation perplexity (lower is better)",
+ "n_neurons_total": 36864,
+ "n_ablated": 2672,
+ "rosetta_set": "Pythia-160M neurons in Pythia-GPT2 mutual best-buddy pairs",
+ "conditions": [
+  {
+   "label": "No ablation",
+   "ppl": 12.47
+  },
+  {
+   "label": "Non-Rosetta (5 random layer-matched sets)",
+   "ppl": 15.75,
+   "err": 0.12
+  },
+  {
+   "label": "Rosetta",
+   "ppl": 103.8
+  }
+ ],
+ "rosetta_per_layer_count": [
+  306,
+  84,
+  104,
+  109,
+  291,
+  274,
+  303,
+  278,
+  307,
+  218,
+  186,
+  212
+ ]
+}

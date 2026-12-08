@@ -1,0 +1,35 @@
+{
+ "metric": "Mean excess kurtosis of MLP pre-activations over Pile tokens",
+ "models": [
+  "Pythia-160M",
+  "Pythia-410M",
+  "Pythia-1.4B",
+  "Pythia-2.8B",
+  "Pythia-6.9B",
+  "Pythia-12B"
+ ],
+ "neurons": [
+  36864,
+  98304,
+  196608,
+  393216,
+  524288,
+  737280
+ ],
+ "rosetta": [
+  1.39,
+  1.53,
+  1.63,
+  1.71,
+  2.52,
+  3.8
+ ],
+ "non_rosetta": [
+  0.45,
+  0.4,
+  0.31,
+  0.3,
+  0.25,
+  0.21
+ ]
+}

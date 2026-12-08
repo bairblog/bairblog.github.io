@@ -12,7 +12,7 @@ layout: default
         
       <h1 class="h1 post-title">
       <center>
-      <a href="{{ post.url | prepend: site.baseurl }}" class="post-link">{{ post.title }}</a>
+      <a href="{{ post.url | prepend: site.baseurl }}" class="post-link">{% if post.draft_label %}<span class="post-draft-label">{{ post.draft_label | escape }}</span>{% endif %}{{ post.title }}</a>
       </center>
       </h1>
       <p class="post-summary">
@@ -20,7 +20,7 @@ layout: default
       <h5><center> 
       <span class="post-meta post-authors">{% assign by = post.author_short | default: post.author %}{% if by == "Berkeley AI Research Editors" %}<a class="post-meta__editors" href="{{ site.baseurl }}/about/">Berkeley AI Research Editors</a>{% elsif post.author_expand %}<details class="author-expand"><summary>{{ by }}</summary><span class="author-expand__all">{{ post.author | replace: "*", "" }}</span></details>{% else %}{{ by }}{% endif %}</span>
       &nbsp;&nbsp;&nbsp;&nbsp;
-      <span class="post-meta">{{ post.date | date: site.date_format }}</span>
+      {% unless post.draft_label %}<span class="post-meta">{% if post.display_date %}{{ post.display_date | escape }}{% else %}{{ post.date | date: site.date_format }}{% endif %}</span>{% endunless %}
       </center></h5>
       <br>
       {%- comment %} Card image on the home page: shown when the teaser has no figure of its own, or when the post sets home_card: true. {% endcomment %}
@@ -28,7 +28,9 @@ layout: default
       {%- if post.excerpt contains '<img' or post.excerpt contains '<video' %}{% assign has_media = true %}{% endif %}
       {%- if post.home_card %}{% assign has_media = false %}{% endif %}
       {%- if post.img contains '://' %}{% assign tile = post.img %}{% else %}{% assign tile = '/' | append: post.img | replace: '//', '/' | prepend: site.baseurl %}{% endif %}
-      {% if post.cover %} {{ post.cover }}
+      {% if post.card_animation == "rosetta" %}
+      {% include rosetta_card.html %}
+      {%- elsif post.cover %} {{ post.cover }}
       {%- elsif post.card_video %}
       {%- if post.card_video contains '://' %}{% assign tile_video = post.card_video %}{% else %}{% assign tile_video = post.card_video | prepend: site.baseurl %}{% endif %}
       <a class="post-tile" href="{{ post.url | prepend: site.baseurl }}" tabindex="-1" aria-hidden="true"><video src="{{ tile_video }}" poster="{{ tile_video | replace: '.mp4', '.jpg' }}" autoplay muted loop playsinline preload="metadata"></video></a>

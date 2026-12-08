@@ -3,8 +3,8 @@ title:       The Berkeley Artificial Intelligence Research Blog
 email:       bair-blog@berkeley.edu
 author:      C.K. Wolfe
 description: "The BAIR Blog"
-baseurl:     "/blog"
-url:         "https://bair.berkeley.edu"
+baseurl:     ""
+url:         "https://bairblog.github.io"
 date_format: "%b %-d, %Y"
 timezone:    America/Los_Angeles
 
@@ -57,6 +57,7 @@ share_hackernews: true
 # Build settings
 # Keep Jekyll's defaults when adding deployment helpers to the exclusion list.
 exclude:
+  - AGENTS.md
   - Gemfile
   - Gemfile.lock
   - node_modules
@@ -66,6 +67,7 @@ exclude:
   - vendor/ruby/
   - upload-assets.sh
   - server_push.sh
+  - _config.production.yml
   - tools/
 markdown:     kramdown
 redcarpet:

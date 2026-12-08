@@ -1,0 +1,1587 @@
+{
+ "pairs": [
+  {
+   "id": "fig14a",
+   "figure": "14a",
+   "gen": {
+    "display": "DiT-B/16",
+    "family": "pMF DiT (diffusion)",
+    "layer": 7,
+    "unit": 879
+   },
+   "disc": {
+    "display": "OpenCLIP ViT-B/16",
+    "family": "OpenCLIP (contrastive)",
+    "layer": 7,
+    "unit": 1879
+   },
+   "rows": [
+    {
+     "image": "img/examples/vision/pairs/fig14a_r0_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig14a_r0_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig14a_r0_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig14a_r0_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig14a_r0_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig14a_r1_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig14a_r1_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig14a_r1_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig14a_r1_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig14a_r1_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig14a_r2_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig14a_r2_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig14a_r2_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig14a_r2_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig14a_r2_disc_overlay.jpg"
+    }
+   ],
+   "columns": [
+    "image",
+    "gen_map",
+    "gen_overlay",
+    "disc_map",
+    "disc_overlay"
+   ],
+   "label": "Car and bus windows"
+  },
+  {
+   "id": "fig14b",
+   "figure": "14b",
+   "gen": {
+    "display": "DiT-B/16",
+    "family": "pMF DiT (diffusion)",
+    "layer": 11,
+    "unit": 610
+   },
+   "disc": {
+    "display": "OpenCLIP ViT-B/16",
+    "family": "OpenCLIP (contrastive)",
+    "layer": 4,
+    "unit": 415
+   },
+   "rows": [
+    {
+     "image": "img/examples/vision/pairs/fig14b_r0_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig14b_r0_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig14b_r0_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig14b_r0_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig14b_r0_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig14b_r1_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig14b_r1_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig14b_r1_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig14b_r1_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig14b_r1_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig14b_r2_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig14b_r2_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig14b_r2_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig14b_r2_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig14b_r2_disc_overlay.jpg"
+    }
+   ],
+   "columns": [
+    "image",
+    "gen_map",
+    "gen_overlay",
+    "disc_map",
+    "disc_overlay"
+   ],
+   "label": "Grass"
+  },
+  {
+   "id": "fig14c",
+   "figure": "14c",
+   "gen": {
+    "display": "DiT-B/16",
+    "family": "pMF DiT (diffusion)",
+    "layer": 11,
+    "unit": 1641
+   },
+   "disc": {
+    "display": "OpenCLIP ViT-B/16",
+    "family": "OpenCLIP (contrastive)",
+    "layer": 4,
+    "unit": 730
+   },
+   "rows": [
+    {
+     "image": "img/examples/vision/pairs/fig14c_r0_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig14c_r0_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig14c_r0_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig14c_r0_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig14c_r0_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig14c_r1_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig14c_r1_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig14c_r1_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig14c_r1_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig14c_r1_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig14c_r2_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig14c_r2_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig14c_r2_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig14c_r2_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig14c_r2_disc_overlay.jpg"
+    }
+   ],
+   "columns": [
+    "image",
+    "gen_map",
+    "gen_overlay",
+    "disc_map",
+    "disc_overlay"
+   ],
+   "label": "Fur"
+  },
+  {
+   "id": "fig14d",
+   "figure": "14d",
+   "gen": {
+    "display": "DiT-B/16",
+    "family": "pMF DiT (diffusion)",
+    "layer": 10,
+    "unit": 1516
+   },
+   "disc": {
+    "display": "OpenCLIP ViT-B/16",
+    "family": "OpenCLIP (contrastive)",
+    "layer": 4,
+    "unit": 689
+   },
+   "rows": [
+    {
+     "image": "img/examples/vision/pairs/fig14d_r0_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig14d_r0_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig14d_r0_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig14d_r0_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig14d_r0_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig14d_r1_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig14d_r1_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig14d_r1_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig14d_r1_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig14d_r1_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig14d_r2_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig14d_r2_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig14d_r2_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig14d_r2_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig14d_r2_disc_overlay.jpg"
+    }
+   ],
+   "columns": [
+    "image",
+    "gen_map",
+    "gen_overlay",
+    "disc_map",
+    "disc_overlay"
+   ],
+   "label": "Bokeh"
+  },
+  {
+   "id": "fig15a",
+   "figure": "15a",
+   "gen": {
+    "display": "DiT-L/16",
+    "family": "pMF DiT (diffusion)",
+    "layer": 0,
+    "unit": 1228
+   },
+   "disc": {
+    "display": "OpenCLIP ViT-L/14",
+    "family": "OpenCLIP (contrastive)",
+    "layer": 1,
+    "unit": 1669
+   },
+   "rows": [
+    {
+     "image": "img/examples/vision/pairs/fig15a_r0_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig15a_r0_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig15a_r0_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig15a_r0_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig15a_r0_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig15a_r1_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig15a_r1_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig15a_r1_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig15a_r1_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig15a_r1_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig15a_r2_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig15a_r2_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig15a_r2_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig15a_r2_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig15a_r2_disc_overlay.jpg"
+    }
+   ],
+   "columns": [
+    "image",
+    "gen_map",
+    "gen_overlay",
+    "disc_map",
+    "disc_overlay"
+   ],
+   "label": "Bottom edge of the image"
+  },
+  {
+   "id": "fig15b",
+   "figure": "15b",
+   "gen": {
+    "display": "DiT-L/16",
+    "family": "pMF DiT (diffusion)",
+    "layer": 31,
+    "unit": 15
+   },
+   "disc": {
+    "display": "OpenCLIP ViT-L/14",
+    "family": "OpenCLIP (contrastive)",
+    "layer": 0,
+    "unit": 1207
+   },
+   "rows": [
+    {
+     "image": "img/examples/vision/pairs/fig15b_r0_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig15b_r0_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig15b_r0_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig15b_r0_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig15b_r0_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig15b_r1_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig15b_r1_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig15b_r1_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig15b_r1_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig15b_r1_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig15b_r2_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig15b_r2_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig15b_r2_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig15b_r2_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig15b_r2_disc_overlay.jpg"
+    }
+   ],
+   "columns": [
+    "image",
+    "gen_map",
+    "gen_overlay",
+    "disc_map",
+    "disc_overlay"
+   ],
+   "label": "Red and orange backgrounds"
+  },
+  {
+   "id": "fig15c",
+   "figure": "15c",
+   "gen": {
+    "display": "DiT-L/16",
+    "family": "pMF DiT (diffusion)",
+    "layer": 31,
+    "unit": 1752
+   },
+   "disc": {
+    "display": "OpenCLIP ViT-L/14",
+    "family": "OpenCLIP (contrastive)",
+    "layer": 0,
+    "unit": 3894
+   },
+   "rows": [
+    {
+     "image": "img/examples/vision/pairs/fig15c_r0_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig15c_r0_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig15c_r0_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig15c_r0_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig15c_r0_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig15c_r1_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig15c_r1_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig15c_r1_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig15c_r1_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig15c_r1_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig15c_r2_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig15c_r2_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig15c_r2_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig15c_r2_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig15c_r2_disc_overlay.jpg"
+    }
+   ],
+   "columns": [
+    "image",
+    "gen_map",
+    "gen_overlay",
+    "disc_map",
+    "disc_overlay"
+   ],
+   "label": "Light blue backgrounds"
+  },
+  {
+   "id": "fig15d",
+   "figure": "15d",
+   "gen": {
+    "display": "DiT-L/16",
+    "family": "pMF DiT (diffusion)",
+    "layer": 31,
+    "unit": 816
+   },
+   "disc": {
+    "display": "OpenCLIP ViT-L/14",
+    "family": "OpenCLIP (contrastive)",
+    "layer": 0,
+    "unit": 2394
+   },
+   "rows": [
+    {
+     "image": "img/examples/vision/pairs/fig15d_r0_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig15d_r0_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig15d_r0_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig15d_r0_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig15d_r0_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig15d_r1_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig15d_r1_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig15d_r1_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig15d_r1_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig15d_r1_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig15d_r2_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig15d_r2_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig15d_r2_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig15d_r2_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig15d_r2_disc_overlay.jpg"
+    }
+   ],
+   "columns": [
+    "image",
+    "gen_map",
+    "gen_overlay",
+    "disc_map",
+    "disc_overlay"
+   ],
+   "label": "Green"
+  },
+  {
+   "id": "fig16a",
+   "figure": "16a",
+   "gen": {
+    "display": "DiT-H/16",
+    "family": "pMF DiT (diffusion)",
+    "layer": 45,
+    "unit": 1346
+   },
+   "disc": {
+    "display": "OpenCLIP ViT-H/14",
+    "family": "OpenCLIP (contrastive)",
+    "layer": 1,
+    "unit": 3383
+   },
+   "rows": [
+    {
+     "image": "img/examples/vision/pairs/fig16a_r0_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig16a_r0_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig16a_r0_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig16a_r0_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig16a_r0_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig16a_r1_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig16a_r1_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig16a_r1_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig16a_r1_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig16a_r1_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig16a_r2_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig16a_r2_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig16a_r2_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig16a_r2_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig16a_r2_disc_overlay.jpg"
+    }
+   ],
+   "columns": [
+    "image",
+    "gen_map",
+    "gen_overlay",
+    "disc_map",
+    "disc_overlay"
+   ],
+   "label": "Pale backgrounds"
+  },
+  {
+   "id": "fig16b",
+   "figure": "16b",
+   "gen": {
+    "display": "DiT-H/16",
+    "family": "pMF DiT (diffusion)",
+    "layer": 47,
+    "unit": 1097
+   },
+   "disc": {
+    "display": "OpenCLIP ViT-H/14",
+    "family": "OpenCLIP (contrastive)",
+    "layer": 1,
+    "unit": 4324
+   },
+   "rows": [
+    {
+     "image": "img/examples/vision/pairs/fig16b_r0_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig16b_r0_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig16b_r0_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig16b_r0_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig16b_r0_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig16b_r1_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig16b_r1_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig16b_r1_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig16b_r1_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig16b_r1_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig16b_r2_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig16b_r2_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig16b_r2_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig16b_r2_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig16b_r2_disc_overlay.jpg"
+    }
+   ],
+   "columns": [
+    "image",
+    "gen_map",
+    "gen_overlay",
+    "disc_map",
+    "disc_overlay"
+   ],
+   "label": "Honeycomb texture"
+  },
+  {
+   "id": "fig16c",
+   "figure": "16c",
+   "gen": {
+    "display": "DiT-H/16",
+    "family": "pMF DiT (diffusion)",
+    "layer": 47,
+    "unit": 1230
+   },
+   "disc": {
+    "display": "OpenCLIP ViT-H/14",
+    "family": "OpenCLIP (contrastive)",
+    "layer": 0,
+    "unit": 3495
+   },
+   "rows": [
+    {
+     "image": "img/examples/vision/pairs/fig16c_r0_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig16c_r0_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig16c_r0_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig16c_r0_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig16c_r0_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig16c_r1_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig16c_r1_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig16c_r1_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig16c_r1_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig16c_r1_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig16c_r2_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig16c_r2_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig16c_r2_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig16c_r2_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig16c_r2_disc_overlay.jpg"
+    }
+   ],
+   "columns": [
+    "image",
+    "gen_map",
+    "gen_overlay",
+    "disc_map",
+    "disc_overlay"
+   ],
+   "label": "Sky"
+  },
+  {
+   "id": "fig16d",
+   "figure": "16d",
+   "gen": {
+    "display": "DiT-H/16",
+    "family": "pMF DiT (diffusion)",
+    "layer": 47,
+    "unit": 300
+   },
+   "disc": {
+    "display": "OpenCLIP ViT-H/14",
+    "family": "OpenCLIP (contrastive)",
+    "layer": 0,
+    "unit": 477
+   },
+   "rows": [
+    {
+     "image": "img/examples/vision/pairs/fig16d_r0_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig16d_r0_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig16d_r0_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig16d_r0_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig16d_r0_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig16d_r1_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig16d_r1_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig16d_r1_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig16d_r1_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig16d_r1_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig16d_r2_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig16d_r2_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig16d_r2_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig16d_r2_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig16d_r2_disc_overlay.jpg"
+    }
+   ],
+   "columns": [
+    "image",
+    "gen_map",
+    "gen_overlay",
+    "disc_map",
+    "disc_overlay"
+   ],
+   "label": "Black"
+  },
+  {
+   "id": "fig17a",
+   "figure": "17a",
+   "gen": {
+    "display": "Sana DiT-1.6B",
+    "family": "Sana DiT",
+    "layer": 44,
+    "unit": 2447,
+    "display_paper_caption": "DiT-1.6B"
+   },
+   "disc": {
+    "display": "OpenCLIP ViT-bigG/14",
+    "family": "OpenCLIP (contrastive)",
+    "layer": 29,
+    "unit": 2762
+   },
+   "rows": [
+    {
+     "image": "img/examples/vision/pairs/fig17a_r0_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig17a_r0_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig17a_r0_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig17a_r0_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig17a_r0_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig17a_r1_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig17a_r1_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig17a_r1_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig17a_r1_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig17a_r1_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig17a_r2_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig17a_r2_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig17a_r2_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig17a_r2_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig17a_r2_disc_overlay.jpg"
+    }
+   ],
+   "columns": [
+    "image",
+    "gen_map",
+    "gen_overlay",
+    "disc_map",
+    "disc_overlay"
+   ],
+   "label": "Underwater scenes"
+  },
+  {
+   "id": "fig17b",
+   "figure": "17b",
+   "gen": {
+    "display": "Sana DiT-1.6B",
+    "family": "Sana DiT",
+    "layer": 12,
+    "unit": 2668,
+    "display_paper_caption": "DiT-1.6B"
+   },
+   "disc": {
+    "display": "OpenCLIP ViT-bigG/14",
+    "family": "OpenCLIP (contrastive)",
+    "layer": 20,
+    "unit": 203
+   },
+   "rows": [
+    {
+     "image": "img/examples/vision/pairs/fig17b_r0_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig17b_r0_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig17b_r0_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig17b_r0_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig17b_r0_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig17b_r1_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig17b_r1_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig17b_r1_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig17b_r1_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig17b_r1_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig17b_r2_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig17b_r2_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig17b_r2_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig17b_r2_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig17b_r2_disc_overlay.jpg"
+    }
+   ],
+   "columns": [
+    "image",
+    "gen_map",
+    "gen_overlay",
+    "disc_map",
+    "disc_overlay"
+   ],
+   "label": "Ground beneath objects"
+  },
+  {
+   "id": "fig17c",
+   "figure": "17c",
+   "gen": {
+    "display": "Sana DiT-1.6B",
+    "family": "Sana DiT",
+    "layer": 6,
+    "unit": 3382,
+    "display_paper_caption": "DiT-1.6B"
+   },
+   "disc": {
+    "display": "OpenCLIP ViT-bigG/14",
+    "family": "OpenCLIP (contrastive)",
+    "layer": 39,
+    "unit": 7045
+   },
+   "rows": [
+    {
+     "image": "img/examples/vision/pairs/fig17c_r0_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig17c_r0_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig17c_r0_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig17c_r0_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig17c_r0_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig17c_r1_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig17c_r1_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig17c_r1_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig17c_r1_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig17c_r1_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig17c_r2_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig17c_r2_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig17c_r2_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig17c_r2_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig17c_r2_disc_overlay.jpg"
+    }
+   ],
+   "columns": [
+    "image",
+    "gen_map",
+    "gen_overlay",
+    "disc_map",
+    "disc_overlay"
+   ],
+   "label": "Neckties"
+  },
+  {
+   "id": "fig17d",
+   "figure": "17d",
+   "gen": {
+    "display": "Sana DiT-1.6B",
+    "family": "Sana DiT",
+    "layer": 9,
+    "unit": 2940,
+    "display_paper_caption": "DiT-1.6B"
+   },
+   "disc": {
+    "display": "OpenCLIP ViT-bigG/14",
+    "family": "OpenCLIP (contrastive)",
+    "layer": 28,
+    "unit": 2265
+   },
+   "rows": [
+    {
+     "image": "img/examples/vision/pairs/fig17d_r0_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig17d_r0_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig17d_r0_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig17d_r0_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig17d_r0_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig17d_r1_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig17d_r1_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig17d_r1_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig17d_r1_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig17d_r1_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig17d_r2_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig17d_r2_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig17d_r2_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig17d_r2_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig17d_r2_disc_overlay.jpg"
+    }
+   ],
+   "columns": [
+    "image",
+    "gen_map",
+    "gen_overlay",
+    "disc_map",
+    "disc_overlay"
+   ],
+   "label": "Background behind thin objects"
+  },
+  {
+   "id": "fig18a",
+   "figure": "18a",
+   "gen": {
+    "display": "Flux.2-Klein-DiT-4B",
+    "family": "Flux.2-Klein DiT",
+    "layer": 8,
+    "unit": 4935,
+    "display_paper_caption": "DiT-4B"
+   },
+   "disc": {
+    "display": "OpenCLIP EVA-02-CLIP-E/14 (4.4B)",
+    "family": "OpenCLIP (contrastive)",
+    "layer": 41,
+    "unit": 7020,
+    "display_paper_caption": "OpenCLIP ViT-4.4B"
+   },
+   "rows": [
+    {
+     "image": "img/examples/vision/pairs/fig18a_r0_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig18a_r0_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig18a_r0_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig18a_r0_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig18a_r0_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig18a_r1_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig18a_r1_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig18a_r1_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig18a_r1_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig18a_r1_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig18a_r2_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig18a_r2_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig18a_r2_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig18a_r2_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig18a_r2_disc_overlay.jpg"
+    }
+   ],
+   "columns": [
+    "image",
+    "gen_map",
+    "gen_overlay",
+    "disc_map",
+    "disc_overlay"
+   ],
+   "label": "Digital display digits"
+  },
+  {
+   "id": "fig18b",
+   "figure": "18b",
+   "gen": {
+    "display": "Flux.2-Klein-DiT-4B",
+    "family": "Flux.2-Klein DiT",
+    "layer": 2,
+    "unit": 4833,
+    "display_paper_caption": "DiT-4B"
+   },
+   "disc": {
+    "display": "OpenCLIP EVA-02-CLIP-E/14 (4.4B)",
+    "family": "OpenCLIP (contrastive)",
+    "layer": 36,
+    "unit": 14930,
+    "display_paper_caption": "OpenCLIP ViT-4.4B"
+   },
+   "rows": [
+    {
+     "image": "img/examples/vision/pairs/fig18b_r0_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig18b_r0_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig18b_r0_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig18b_r0_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig18b_r0_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig18b_r1_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig18b_r1_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig18b_r1_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig18b_r1_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig18b_r1_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig18b_r2_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig18b_r2_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig18b_r2_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig18b_r2_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig18b_r2_disc_overlay.jpg"
+    }
+   ],
+   "columns": [
+    "image",
+    "gen_map",
+    "gen_overlay",
+    "disc_map",
+    "disc_overlay"
+   ],
+   "label": "Animal foreheads"
+  },
+  {
+   "id": "fig18c",
+   "figure": "18c",
+   "gen": {
+    "display": "Flux.2-Klein-DiT-4B",
+    "family": "Flux.2-Klein DiT",
+    "layer": 9,
+    "unit": 3974,
+    "display_paper_caption": "DiT-4B"
+   },
+   "disc": {
+    "display": "OpenCLIP EVA-02-CLIP-E/14 (4.4B)",
+    "family": "OpenCLIP (contrastive)",
+    "layer": 45,
+    "unit": 10399,
+    "display_paper_caption": "OpenCLIP ViT-4.4B"
+   },
+   "rows": [
+    {
+     "image": "img/examples/vision/pairs/fig18c_r0_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig18c_r0_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig18c_r0_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig18c_r0_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig18c_r0_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig18c_r1_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig18c_r1_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig18c_r1_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig18c_r1_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig18c_r1_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig18c_r2_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig18c_r2_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig18c_r2_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig18c_r2_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig18c_r2_disc_overlay.jpg"
+    }
+   ],
+   "columns": [
+    "image",
+    "gen_map",
+    "gen_overlay",
+    "disc_map",
+    "disc_overlay"
+   ],
+   "label": "Bird chests"
+  },
+  {
+   "id": "fig18d",
+   "figure": "18d",
+   "gen": {
+    "display": "Flux.2-Klein-DiT-4B",
+    "family": "Flux.2-Klein DiT",
+    "layer": 9,
+    "unit": 8380,
+    "display_paper_caption": "DiT-4B"
+   },
+   "disc": {
+    "display": "OpenCLIP EVA-02-CLIP-E/14 (4.4B)",
+    "family": "OpenCLIP (contrastive)",
+    "layer": 41,
+    "unit": 5498,
+    "display_paper_caption": "OpenCLIP ViT-4.4B"
+   },
+   "rows": [
+    {
+     "image": "img/examples/vision/pairs/fig18d_r0_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig18d_r0_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig18d_r0_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig18d_r0_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig18d_r0_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig18d_r1_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig18d_r1_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig18d_r1_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig18d_r1_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig18d_r1_disc_overlay.jpg"
+    },
+    {
+     "image": "img/examples/vision/pairs/fig18d_r2_image.jpg",
+     "gen_map": "img/examples/vision/pairs/fig18d_r2_gen_map.jpg",
+     "gen_overlay": "img/examples/vision/pairs/fig18d_r2_gen_overlay.jpg",
+     "disc_map": "img/examples/vision/pairs/fig18d_r2_disc_map.jpg",
+     "disc_overlay": "img/examples/vision/pairs/fig18d_r2_disc_overlay.jpg"
+    }
+   ],
+   "columns": [
+    "image",
+    "gen_map",
+    "gen_overlay",
+    "disc_map",
+    "disc_overlay"
+   ],
+   "label": "Bridge cables"
+  }
+ ],
+ "vitl_single_model": [
+  {
+   "id": "openclip-vitl14_L14_U1675",
+   "figure": "21",
+   "kind": "rosetta",
+   "model": {
+    "display": "OpenCLIP ViT-L/14",
+    "pretrained": "dfn2b",
+    "layer": 14,
+    "unit_paper": 1675,
+    "unit": 1675
+   },
+   "rosetta_status_verified": true,
+   "images": [
+    {
+     "rank": 0,
+     "max_activation": 13.984,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L14_U1675_top00_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L14_U1675_top00_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 1
+    },
+    {
+     "rank": 1,
+     "max_activation": 13.742,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L14_U1675_top01_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L14_U1675_top01_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 2
+    },
+    {
+     "rank": 2,
+     "max_activation": 12.977,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L14_U1675_top02_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L14_U1675_top02_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 3
+    },
+    {
+     "rank": 3,
+     "max_activation": 12.711,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L14_U1675_top03_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L14_U1675_top03_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 4
+    },
+    {
+     "rank": 4,
+     "max_activation": 12.688,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L14_U1675_top04_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L14_U1675_top04_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 5
+    },
+    {
+     "rank": 5,
+     "max_activation": 12.5,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L14_U1675_top05_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L14_U1675_top05_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 6
+    }
+   ],
+   "paper_shown_ranks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "dataset": "ImageNet images"
+  },
+  {
+   "id": "openclip-vitl14_L8_U1585",
+   "figure": "21",
+   "kind": "rosetta",
+   "model": {
+    "display": "OpenCLIP ViT-L/14",
+    "pretrained": "dfn2b",
+    "layer": 8,
+    "unit_paper": 1585,
+    "unit": 1585
+   },
+   "rosetta_status_verified": true,
+   "images": [
+    {
+     "rank": 0,
+     "max_activation": 6.574,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L8_U1585_top00_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L8_U1585_top00_overlay.jpg",
+     "in_paper_figure": false,
+     "paper_position": null
+    },
+    {
+     "rank": 1,
+     "max_activation": 6.203,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L8_U1585_top01_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L8_U1585_top01_overlay.jpg",
+     "in_paper_figure": false,
+     "paper_position": null
+    },
+    {
+     "rank": 2,
+     "max_activation": 5.871,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L8_U1585_top02_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L8_U1585_top02_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 6
+    },
+    {
+     "rank": 3,
+     "max_activation": 5.852,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L8_U1585_top03_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L8_U1585_top03_overlay.jpg",
+     "in_paper_figure": false,
+     "paper_position": null
+    },
+    {
+     "rank": 4,
+     "max_activation": 5.688,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L8_U1585_top04_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L8_U1585_top04_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 5
+    },
+    {
+     "rank": 5,
+     "max_activation": 5.574,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L8_U1585_top05_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L8_U1585_top05_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 3
+    },
+    {
+     "rank": 8,
+     "max_activation": 5.289,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L8_U1585_top08_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L8_U1585_top08_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 4
+    },
+    {
+     "rank": 10,
+     "max_activation": 5.27,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L8_U1585_top10_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L8_U1585_top10_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 1
+    },
+    {
+     "rank": 13,
+     "max_activation": 5.016,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L8_U1585_top13_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L8_U1585_top13_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 2
+    }
+   ],
+   "paper_shown_ranks": [
+    10,
+    13,
+    5,
+    8,
+    4,
+    2
+   ],
+   "dataset": "ImageNet images"
+  },
+  {
+   "id": "openclip-vitl14_L0_U617",
+   "figure": "21",
+   "kind": "rosetta",
+   "model": {
+    "display": "OpenCLIP ViT-L/14",
+    "pretrained": "dfn2b",
+    "layer": 0,
+    "unit_paper": 617,
+    "unit": 617
+   },
+   "rosetta_status_verified": true,
+   "images": [
+    {
+     "rank": 0,
+     "max_activation": 5.004,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L0_U617_top00_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L0_U617_top00_overlay.jpg",
+     "in_paper_figure": false,
+     "paper_position": null
+    },
+    {
+     "rank": 1,
+     "max_activation": 4.77,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L0_U617_top01_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L0_U617_top01_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 6
+    },
+    {
+     "rank": 2,
+     "max_activation": 4.648,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L0_U617_top02_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L0_U617_top02_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 1
+    },
+    {
+     "rank": 3,
+     "max_activation": 4.633,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L0_U617_top03_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L0_U617_top03_overlay.jpg",
+     "in_paper_figure": false,
+     "paper_position": null
+    },
+    {
+     "rank": 4,
+     "max_activation": 4.617,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L0_U617_top04_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L0_U617_top04_overlay.jpg",
+     "in_paper_figure": false,
+     "paper_position": null
+    },
+    {
+     "rank": 5,
+     "max_activation": 4.59,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L0_U617_top05_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L0_U617_top05_overlay.jpg",
+     "in_paper_figure": false,
+     "paper_position": null
+    },
+    {
+     "rank": 16,
+     "max_activation": 4.441,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L0_U617_top16_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L0_U617_top16_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 4
+    }
+   ],
+   "paper_shown_ranks": [
+    2,
+    16,
+    1
+   ],
+   "dataset": "ImageNet images"
+  },
+  {
+   "id": "openclip-vitl14_L19_U17",
+   "figure": "21",
+   "kind": "rosetta",
+   "model": {
+    "display": "OpenCLIP ViT-L/14",
+    "pretrained": "dfn2b",
+    "layer": 19,
+    "unit_paper": 17,
+    "unit": 17
+   },
+   "rosetta_status_verified": false,
+   "images": [
+    {
+     "rank": 0,
+     "max_activation": 5.301,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L19_U17_top00_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L19_U17_top00_overlay.jpg",
+     "in_paper_figure": false,
+     "paper_position": null
+    },
+    {
+     "rank": 1,
+     "max_activation": 5.238,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L19_U17_top01_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L19_U17_top01_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 6
+    },
+    {
+     "rank": 2,
+     "max_activation": 4.855,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L19_U17_top02_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L19_U17_top02_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 1
+    },
+    {
+     "rank": 3,
+     "max_activation": 4.812,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L19_U17_top03_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L19_U17_top03_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 4
+    },
+    {
+     "rank": 4,
+     "max_activation": 4.812,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L19_U17_top04_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L19_U17_top04_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 3
+    },
+    {
+     "rank": 5,
+     "max_activation": 4.73,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L19_U17_top05_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L19_U17_top05_overlay.jpg",
+     "in_paper_figure": false,
+     "paper_position": null
+    },
+    {
+     "rank": 10,
+     "max_activation": 4.199,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L19_U17_top10_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L19_U17_top10_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 2
+    },
+    {
+     "rank": 13,
+     "max_activation": 3.818,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L19_U17_top13_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L19_U17_top13_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 5
+    }
+   ],
+   "paper_shown_ranks": [
+    2,
+    10,
+    4,
+    3,
+    13,
+    1
+   ],
+   "dataset": "ImageNet images"
+  },
+  {
+   "id": "openclip-vitl14_L14_U2181",
+   "figure": "22",
+   "kind": "non_rosetta",
+   "model": {
+    "display": "OpenCLIP ViT-L/14",
+    "pretrained": "dfn2b",
+    "layer": 14,
+    "unit_paper": 2181,
+    "unit": 2181
+   },
+   "rosetta_status_verified": true,
+   "images": [
+    {
+     "rank": 0,
+     "max_activation": 5.195,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L14_U2181_top00_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L14_U2181_top00_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 5
+    },
+    {
+     "rank": 1,
+     "max_activation": 5.195,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L14_U2181_top01_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L14_U2181_top01_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 4
+    },
+    {
+     "rank": 2,
+     "max_activation": 5.133,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L14_U2181_top02_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L14_U2181_top02_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 3
+    },
+    {
+     "rank": 3,
+     "max_activation": 4.504,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L14_U2181_top03_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L14_U2181_top03_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 2
+    },
+    {
+     "rank": 4,
+     "max_activation": 4.422,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L14_U2181_top04_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L14_U2181_top04_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 1
+    },
+    {
+     "rank": 5,
+     "max_activation": 4.422,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L14_U2181_top05_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L14_U2181_top05_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 6
+    }
+   ],
+   "paper_shown_ranks": [
+    4,
+    3,
+    2,
+    1,
+    0,
+    5
+   ],
+   "dataset": "ImageNet images"
+  },
+  {
+   "id": "openclip-vitl14_L8_U232",
+   "figure": "22",
+   "kind": "non_rosetta",
+   "model": {
+    "display": "OpenCLIP ViT-L/14",
+    "pretrained": "dfn2b",
+    "layer": 8,
+    "unit_paper": 232,
+    "unit": 232
+   },
+   "rosetta_status_verified": true,
+   "images": [
+    {
+     "rank": 0,
+     "max_activation": 2.652,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L8_U232_top00_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L8_U232_top00_overlay.jpg",
+     "in_paper_figure": false,
+     "paper_position": null
+    },
+    {
+     "rank": 1,
+     "max_activation": 2.484,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L8_U232_top01_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L8_U232_top01_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 4
+    },
+    {
+     "rank": 2,
+     "max_activation": 2.465,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L8_U232_top02_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L8_U232_top02_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 5
+    },
+    {
+     "rank": 3,
+     "max_activation": 2.365,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L8_U232_top03_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L8_U232_top03_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 6
+    },
+    {
+     "rank": 4,
+     "max_activation": 2.201,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L8_U232_top04_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L8_U232_top04_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 3
+    },
+    {
+     "rank": 5,
+     "max_activation": 2.158,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L8_U232_top05_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L8_U232_top05_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 2
+    },
+    {
+     "rank": 6,
+     "max_activation": 2.139,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L8_U232_top06_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L8_U232_top06_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 1
+    }
+   ],
+   "paper_shown_ranks": [
+    6,
+    5,
+    4,
+    1,
+    2,
+    3
+   ],
+   "dataset": "ImageNet images"
+  },
+  {
+   "id": "openclip-vitl14_L0_U2089",
+   "figure": "22",
+   "kind": "non_rosetta",
+   "model": {
+    "display": "OpenCLIP ViT-L/14",
+    "pretrained": "dfn2b",
+    "layer": 0,
+    "unit_paper": 2089,
+    "unit": 2089
+   },
+   "rosetta_status_verified": true,
+   "images": [
+    {
+     "rank": 0,
+     "max_activation": 2.307,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L0_U2089_top00_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L0_U2089_top00_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 4
+    },
+    {
+     "rank": 1,
+     "max_activation": 2.297,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L0_U2089_top01_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L0_U2089_top01_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 5
+    },
+    {
+     "rank": 2,
+     "max_activation": 2.164,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L0_U2089_top02_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L0_U2089_top02_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 6
+    },
+    {
+     "rank": 3,
+     "max_activation": 2.109,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L0_U2089_top03_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L0_U2089_top03_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 3
+    },
+    {
+     "rank": 4,
+     "max_activation": 2.076,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L0_U2089_top04_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L0_U2089_top04_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 2
+    },
+    {
+     "rank": 5,
+     "max_activation": 2.072,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L0_U2089_top05_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L0_U2089_top05_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 1
+    }
+   ],
+   "paper_shown_ranks": [
+    5,
+    4,
+    3,
+    0,
+    1,
+    2
+   ],
+   "dataset": "ImageNet images"
+  },
+  {
+   "id": "openclip-vitl14_L19_U837",
+   "figure": "22",
+   "kind": "non_rosetta",
+   "model": {
+    "display": "OpenCLIP ViT-L/14",
+    "pretrained": "dfn2b",
+    "layer": 19,
+    "unit_paper": 837,
+    "unit": 837
+   },
+   "rosetta_status_verified": true,
+   "images": [
+    {
+     "rank": 0,
+     "max_activation": 6.496,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L19_U837_top00_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L19_U837_top00_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 2
+    },
+    {
+     "rank": 1,
+     "max_activation": 6.105,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L19_U837_top01_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L19_U837_top01_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 3
+    },
+    {
+     "rank": 2,
+     "max_activation": 5.828,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L19_U837_top02_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L19_U837_top02_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 6
+    },
+    {
+     "rank": 3,
+     "max_activation": 5.781,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L19_U837_top03_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L19_U837_top03_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 5
+    },
+    {
+     "rank": 4,
+     "max_activation": 5.363,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L19_U837_top04_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L19_U837_top04_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 4
+    },
+    {
+     "rank": 5,
+     "max_activation": 5.344,
+     "image": "img/examples/vision/vitl/openclip-vitl14_L19_U837_top05_image.jpg",
+     "overlay": "img/examples/vision/vitl/openclip-vitl14_L19_U837_top05_overlay.jpg",
+     "in_paper_figure": true,
+     "paper_position": 1
+    }
+   ],
+   "paper_shown_ranks": [
+    5,
+    0,
+    1,
+    4,
+    3,
+    2
+   ],
+   "dataset": "ImageNet images"
+  }
+ ]
+}

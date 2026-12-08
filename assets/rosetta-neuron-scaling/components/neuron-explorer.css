@@ -1,0 +1,192 @@
+/* neuron-explorer: gallery of real Rosetta Neurons (language token strips + vision maps).
+   Every rule is scoped under the placeholder. Tokens come from viz-theme.css; the few
+   local ones (--ne-*) are derived values with fallbacks, defined here for both themes. */
+
+.rv-figure[data-component="neuron-explorer"] {
+  --ne-gutter: 76px;              /* model-name column */
+  --ne-tok-base: #efefef;         /* a token that does not fire (neutral, a step under the field) */
+  --ne-tok-h: 22px;
+  --ne-row-gap: 3px;
+  --ne-panel: var(--viz-field, #fafafa);
+}
+[data-theme="dark"] .rv-figure[data-component="neuron-explorer"] {
+  --ne-tok-base: #262626;
+}
+
+.rv-figure[data-component="neuron-explorer"] .rv-stage { color: var(--viz-ink, #111); background: var(--viz-page, #fff); }
+.ne-root { position: relative; }
+.ne-root button { font-family: inherit; }
+
+/* ---------- control rows ------------------------------------------------ */
+.ne-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 0 0 10px; }
+.ne-controls .viz-seg button { padding: 5px 12px; white-space: nowrap; }
+/* same control type as every other figure (13px UI size; the stage would otherwise pass body size through) */
+.rv-figure[data-component="neuron-explorer"] .viz-seg button { font-size: var(--viz-fs-ui, 13px); }
+.ne-trio { font-size: var(--viz-fs-ui, 13px); color: var(--viz-ink-2, #525252); }
+
+.ne-pills { display: flex; flex-wrap: wrap; gap: 6px 6px; margin: 0 0 6px; align-items: center; }
+.ne-pills + .ne-pills { margin-top: 2px; }
+.ne-pills-label {
+  font-size: var(--viz-fs-ui, 13px); color: var(--viz-ink-2, #525252);
+  margin-right: 2px; white-space: nowrap;
+}
+.ne-pill {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: var(--viz-fs-ui, 13px); font-weight: var(--viz-w-light, 300);
+  color: var(--viz-ink, #111);
+  background: var(--viz-ctl-fill, #fff);
+  border: 1px solid var(--viz-ctl-edge, #d4d4d4);
+  border-radius: 999px;
+  padding: 4px 11px 4px 9px; min-height: 30px; cursor: pointer;
+  transition: border-color var(--viz-dur-hover, 150ms) var(--viz-ease-in, ease-out),
+              background-color var(--viz-dur-hover, 150ms) var(--viz-ease-in, ease-out),
+              color var(--viz-dur-hover, 150ms) var(--viz-ease-in, ease-out);
+  text-align: left; line-height: 1.25;
+}
+.ne-pill:hover { border-color: var(--viz-ctl-edge-hover, #111); }
+.ne-pill:focus-visible, .ne-tile:focus-visible, .ne-more:focus-visible, .ne-thumb:focus-visible {
+  outline: 2px solid var(--viz-focus, #155dfc); outline-offset: 2px;
+}
+.ne-pill[aria-pressed="true"] {
+  background: var(--viz-ctl-on-fill, #111); color: var(--viz-ctl-on-text, #fff);
+  border-color: var(--viz-ctl-on-fill, #111); font-weight: var(--viz-w-regular, 400);
+}
+.ne-dot { width: 7px; height: 7px; border-radius: 50%; flex: none; background: var(--viz-rosetta, #56a2ff); }
+.ne-dot.is-non { background: var(--viz-nonrosetta, #ff6568); }
+.ne-pill .ne-mono { font-family: var(--viz-font-mono); font-size: var(--viz-fs-chip, 12px); }
+
+/* thumbnails as pills (vision) */
+.ne-thumb {
+  width: 46px; height: 46px; padding: 0; border-radius: 6px; overflow: hidden; cursor: pointer;
+  border: 1px solid var(--viz-ctl-edge, #d4d4d4); background: var(--viz-field, #fafafa);
+  transition: box-shadow var(--viz-dur-hover, 150ms) var(--viz-ease-in, ease-out), opacity var(--viz-dur-hover, 150ms);
+  opacity: 0.72;
+}
+.ne-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ne-thumb:hover { opacity: 1; }
+.ne-thumb[aria-pressed="true"] { opacity: 1; box-shadow: 0 0 0 2px var(--viz-page, #fff), 0 0 0 3.5px var(--viz-ink, #111); }
+
+/* ---------- panel -------------------------------------------------------- */
+.ne-panel {
+  background: var(--ne-panel);
+  padding: 16px 18px 16px;
+  margin-top: 8px;
+}
+.ne-head {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px 28px;
+  align-items: start; margin-bottom: 14px;
+}
+.ne-kind {
+  font-size: var(--viz-fs-ui, 13px); font-weight: var(--viz-w-regular, 400);
+  color: var(--viz-rosetta-text, #155dfc); margin: 0 0 3px; letter-spacing: 0.01em;
+}
+.ne-kind.is-non { color: var(--viz-nonrosetta-text, #e40016); }
+.ne-title {
+  font-size: 20px; line-height: 1.25; font-weight: var(--viz-w-regular, 400);
+  color: var(--viz-ink, #111); margin: 0 0 8px;
+}
+.ne-title.is-muted { color: var(--viz-ink-2, #525252); font-weight: var(--viz-w-light, 300); }
+.ne-examples { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.ne-examples-label { font-size: var(--viz-fs-note, 13px); color: var(--viz-ink-2, #525252); margin-right: 2px; }
+.ne-note { font-size: var(--viz-fs-note, 13px); color: var(--viz-ink-2, #525252); line-height: 1.4; max-width: 46ch; }
+
+/* model table in the head */
+.ne-models { display: grid; grid-template-columns: auto auto; gap: 6px 12px; align-items: center; justify-content: end; }
+.ne-models .ne-mname { font-size: var(--viz-fs-ui, 13px); font-weight: var(--viz-w-medium, 500); white-space: nowrap; }
+.ne-models .ne-r { font-size: var(--viz-fs-ui, 13px); color: var(--viz-rosetta-text, #155dfc); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ne-models .ne-r.is-anchor { color: var(--viz-ink-2, #525252); }
+.ne-models .ne-r.is-none { color: var(--viz-ink-2, #525252); }
+.ne-models .viz-chip { justify-self: start; }
+
+/* ---------- token strips (KWIC: every row aligned on the peak) ------------ */
+.ne-ctxs { position: relative; }
+.ne-guide {
+  position: absolute; top: -6px; bottom: -6px; width: 0;
+  border-left: 1px dashed var(--viz-act-edge, #ec5600); opacity: 0.35; pointer-events: none;
+}
+.ne-ctx {
+  display: grid; grid-template-columns: var(--ne-gutter) minmax(0, 1fr);
+  column-gap: 10px; row-gap: var(--ne-row-gap);
+  padding: 9px 0; position: relative;
+}
+.ne-ctx + .ne-ctx { border-top: 1px solid var(--viz-rule, #e5e5e5); }
+.ne-rname {
+  font-size: var(--viz-fs-ui, 13px); color: var(--viz-ink-2, #525252);
+  height: var(--ne-tok-h); line-height: var(--ne-tok-h); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.ne-strip {
+  position: relative; height: var(--ne-tok-h); overflow: hidden;
+  /* every row shows the same window, --ne-half either side of the peak (set in alignStrips), fading at its ends */
+  --ne-h: var(--ne-half, 50%);
+  -webkit-mask-image: linear-gradient(to right, transparent calc(50% - var(--ne-h)), #000 calc(50% - var(--ne-h) + 28px), #000 calc(50% + var(--ne-h) - 28px), transparent calc(50% + var(--ne-h)));
+          mask-image: linear-gradient(to right, transparent calc(50% - var(--ne-h)), #000 calc(50% - var(--ne-h) + 28px), #000 calc(50% + var(--ne-h) - 28px), transparent calc(50% + var(--ne-h)));
+}
+.ne-line {
+  position: absolute; left: 0; top: 0; display: flex; gap: 2px; white-space: pre;
+  will-change: transform;
+}
+.ne-tok {
+  --a: 0;
+  font-family: var(--viz-font-mono); font-size: var(--viz-fs-chip, 12px); line-height: 1;
+  color: var(--viz-ink, #111);
+  height: var(--ne-tok-h); box-sizing: border-box; padding: 5px 2px 0;
+  border-radius: 3px; flex: none;
+  background: color-mix(in srgb, rgb(var(--viz-act-rgb, 252, 113, 0)) calc(var(--a) * var(--viz-act-max, 0.85) * 100%), var(--ne-tok-base));
+  transition: background-color 420ms var(--viz-ease-in, ease-out);
+}
+.ne-tok.is-focus { box-shadow: inset 0 0 0 1.5px var(--viz-act-edge, #ec5600); }
+.ne-ws { color: var(--viz-ink-2, #525252); opacity: 0.7; }
+.ne-missing {
+  font-size: var(--viz-fs-note, 13px); color: var(--viz-ink-2, #525252); height: var(--ne-tok-h); line-height: var(--ne-tok-h);
+  text-align: center;
+}
+.ne-paper {
+  position: absolute; right: 0; top: -1px; transform: translateY(-50%);
+  font-size: 11.5px; letter-spacing: 0.02em; color: var(--viz-ink-2, #525252);
+  background: var(--ne-panel); padding: 0 0 0 6px;
+}
+.ne-more {
+  margin: 8px 0 0 calc(var(--ne-gutter) + 10px);
+  font-size: var(--viz-fs-ui, 13px); color: var(--viz-ink, #111);
+  background: transparent; border: 1px solid var(--viz-ctl-edge, #d4d4d4); border-radius: 999px;
+  padding: 4px 12px; cursor: pointer; min-height: 30px;
+}
+.ne-more:hover { border-color: var(--viz-ctl-edge-hover, #111); }
+
+/* ---------- vision tiles ------------------------------------------------- */
+.ne-vgrid { display: grid; column-gap: 10px; row-gap: 10px; align-items: center; }
+.ne-vgrid .ne-rname { height: auto; line-height: 1.3; white-space: normal; }
+.ne-vgrid .ne-rname b { display: block; font-weight: var(--viz-w-medium, 500); color: var(--viz-ink, #111); }
+.ne-tile {
+  position: relative; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 4px; cursor: zoom-in;
+  background: var(--ne-tok-base);
+}
+.ne-tile canvas, .ne-tile img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.ne-tile img { opacity: 0; transition: opacity var(--viz-dur-fade, 450ms) var(--viz-ease-in, ease-out); }
+.ne-tile:hover img, .ne-tile:focus-visible img, .ne-tile.is-raw img { opacity: 1; }
+.ne-tile canvas { opacity: 0; transition: opacity var(--viz-dur-fade, 450ms) var(--viz-ease-in, ease-out); }
+.ne-tile canvas.is-ready { opacity: 1; }
+.ne-vrow-label { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-top: 4px; }
+.ne-vrow-label .ne-kind { margin: 0; }
+.ne-vrow-label .ne-note { max-width: none; }
+.ne-ctxs.is-single { margin-top: 6px; }
+.ne-ctxs.is-single .ne-ctx { grid-template-columns: minmax(0, 1fr); }
+
+/* ---------- tooltip ------------------------------------------------------ */
+.ne-root .viz-tooltip { white-space: nowrap; }
+.ne-root .viz-tooltip .ne-mono { font-family: var(--viz-font-mono); font-size: var(--viz-fs-chip, 12px); white-space: pre; }
+
+/* ---------- phones: reflow, never shrink type ---------------------------- */
+@media (max-width: 600px) {
+  .rv-figure[data-component="neuron-explorer"] { --ne-gutter: 58px; }
+  .ne-panel { padding: 12px 10px 12px; margin-left: -4px; margin-right: -4px; }
+  .ne-head { grid-template-columns: minmax(0, 1fr); }
+  .ne-models { justify-content: start; }
+  .ne-title { font-size: 18px; }
+  .ne-ctx { column-gap: 6px; }
+  .ne-more { margin-left: calc(var(--ne-gutter) + 6px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ne-tok, .ne-tile img, .ne-tile canvas, .ne-pill, .ne-thumb { transition: none !important; }
+}

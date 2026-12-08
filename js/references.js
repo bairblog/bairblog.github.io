@@ -11,7 +11,7 @@
   if (!article) { return; }
 
   var HEADINGS = 'H1,H2,H3,H4';
-  var boxes = [];
+  var boxes = Array.prototype.slice.call(article.querySelectorAll('details.post-refs'));
 
   function isHeading(el) {
     return HEADINGS.split(',').indexOf(el.tagName) !== -1;

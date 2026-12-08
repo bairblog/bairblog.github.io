@@ -27,7 +27,7 @@ REMOTE="$USERNAME@login.eecs.berkeley.edu"
 DESTINATION=/project/eecs/bair/www-bair/blog
 
 printf 'Building the production site...\n'
-JEKYLL_ENV=production bundle exec jekyll build
+JEKYLL_ENV=production bundle exec jekyll build --config _config.yml,_config.production.yml
 
 printf 'Uploading to %s:%s/ ...\n' "$REMOTE" "$DESTINATION"
 scp -r _site/* "$REMOTE:$DESTINATION/"

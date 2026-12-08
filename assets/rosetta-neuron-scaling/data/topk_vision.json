@@ -1,0 +1,91 @@
+{
+ "x_label": "Model size (# MLP neurons, mean of diffusion + OpenCLIP)",
+ "y_label": "# Matched Neuron Pairs (mutual top-k)",
+ "x": [
+  34816.0,
+  92832.0,
+  163904.0,
+  252608.0,
+  629760.0
+ ],
+ "models": [
+  [
+   "pMF DiT-B/16",
+   "OpenCLIP ViT-B/16"
+  ],
+  [
+   "pMF DiT-L/16",
+   "OpenCLIP ViT-L/14"
+  ],
+  [
+   "pMF DiT-H/16",
+   "OpenCLIP ViT-H/14"
+  ],
+  [
+   "Sana DiT-1.6B",
+   "OpenCLIP ViT-bigG/14"
+  ],
+  [
+   "Flux.2-Klein-DiT-4B",
+   "OpenCLIP EVA-02-CLIP-E/14"
+  ]
+ ],
+ "series": [
+  {
+   "k": 1,
+   "paper_fit": {
+    "c": 1.13,
+    "alpha": 0.63
+   },
+   "R": [
+    708,
+    1600,
+    2189,
+    2753,
+    4431
+   ]
+  },
+  {
+   "k": 2,
+   "paper_fit": {
+    "c": 3.81,
+    "alpha": 0.61
+   },
+   "R": [
+    2325,
+    4179,
+    5399,
+    7199,
+    13997
+   ]
+  },
+  {
+   "k": 5,
+   "paper_fit": {
+    "c": 9.91,
+    "alpha": 0.64
+   },
+   "R": [
+    7109,
+    16005,
+    20195,
+    29047,
+    45421
+   ]
+  },
+  {
+   "k": 10,
+   "paper_fit": {
+    "c": 60.21,
+    "alpha": 0.56
+   },
+   "R": [
+    19338,
+    45956,
+    52335,
+    63368,
+    106977
+   ]
+  }
+ ]
+}

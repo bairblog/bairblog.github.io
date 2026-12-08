@@ -1,0 +1,522 @@
+{
+ "x_label": "Model size (# MLP neurons, mean over matched models)",
+ "y_label": "# Rosetta Neurons",
+ "fit_form": "R = c * x^alpha, OLS in natural-log space",
+ "curves": [
+  {
+   "key": "diffusion_dinov2",
+   "label": "Diffusion–DINOv2",
+   "families": [
+    "DINOv2",
+    "Diffusion"
+   ],
+   "collapsed": false,
+   "color_index_viridis": 0,
+   "paper_fit": {
+    "c": 5.25,
+    "alpha": 0.55
+   },
+   "points": [
+    {
+     "models": [
+      "pMF DiT-B/16",
+      "DINOv2 ViT-B/14"
+     ],
+     "table3_run": 1,
+     "x": 34816.0,
+     "x_components": {
+      "order": [
+       "DINOv2",
+       "Diffusion"
+      ],
+      "neurons": [
+       36864,
+       32768
+      ]
+     },
+     "R": 1608
+    },
+    {
+     "models": [
+      "pMF DiT-L/16",
+      "DINOv2 ViT-L/14"
+     ],
+     "table3_run": 2,
+     "x": 92832.0,
+     "x_components": {
+      "order": [
+       "DINOv2",
+       "Diffusion"
+      ],
+      "neurons": [
+       98304,
+       87360
+      ]
+     },
+     "R": 2703
+    },
+    {
+     "models": [
+      "pMF DiT-H/16",
+      "DINOv2 ViT-g/14"
+     ],
+     "table3_run": 3,
+     "x": 163904.0,
+     "x_components": {
+      "order": [
+       "DINOv2",
+       "Diffusion"
+      ],
+      "neurons": [
+       163840,
+       163968
+      ]
+     },
+     "R": 3765
+    }
+   ]
+  },
+  {
+   "key": "diffusion_pixio",
+   "label": "Diffusion–Pixio",
+   "families": [
+    "Pixio",
+    "Diffusion"
+   ],
+   "collapsed": false,
+   "color_index_viridis": 1,
+   "paper_fit": {
+    "c": 8.16,
+    "alpha": 0.49
+   },
+   "points": [
+    {
+     "models": [
+      "pMF DiT-B/16",
+      "Pixio ViT-B/16"
+     ],
+     "table3_run": 4,
+     "x": 34816.0,
+     "x_components": {
+      "order": [
+       "Pixio",
+       "Diffusion"
+      ],
+      "neurons": [
+       36864,
+       32768
+      ]
+     },
+     "R": 1406
+    },
+    {
+     "models": [
+      "pMF DiT-L/16",
+      "Pixio ViT-L/16"
+     ],
+     "table3_run": 5,
+     "x": 92832.0,
+     "x_components": {
+      "order": [
+       "Pixio",
+       "Diffusion"
+      ],
+      "neurons": [
+       98304,
+       87360
+      ]
+     },
+     "R": 2392
+    },
+    {
+     "models": [
+      "pMF DiT-H/16",
+      "Pixio ViT-H/16"
+     ],
+     "table3_run": 6,
+     "x": 163904.0,
+     "x_components": {
+      "order": [
+       "Pixio",
+       "Diffusion"
+      ],
+      "neurons": [
+       163840,
+       163968
+      ]
+     },
+     "R": 3147
+    },
+    {
+     "models": [
+      "Sana DiT-1.6B",
+      "Pixio ViT-1B/16"
+     ],
+     "table3_run": 7,
+     "x": 203456.0,
+     "x_components": {
+      "order": [
+       "Pixio",
+       "Diffusion"
+      ],
+      "neurons": [
+       294912,
+       112000
+      ]
+     },
+     "R": 3253
+    },
+    {
+     "models": [
+      "Flux.2-Klein-DiT-4B",
+      "Pixio ViT-5B/16"
+     ],
+     "table3_run": 8,
+     "x": 433152.0,
+     "x_components": {
+      "order": [
+       "Pixio",
+       "Diffusion"
+      ],
+      "neurons": [
+       589824,
+       276480
+      ]
+     },
+     "R": 4983
+    }
+   ]
+  },
+  {
+   "key": "diffusion_openclip",
+   "label": "Diffusion–OpenCLIP",
+   "families": [
+    "OpenCLIP",
+    "Diffusion"
+   ],
+   "collapsed": false,
+   "color_index_viridis": 2,
+   "paper_fit": {
+    "c": 1.13,
+    "alpha": 0.63
+   },
+   "points": [
+    {
+     "models": [
+      "pMF DiT-B/16",
+      "OpenCLIP ViT-B/16"
+     ],
+     "table3_run": 9,
+     "x": 34816.0,
+     "x_components": {
+      "order": [
+       "OpenCLIP",
+       "Diffusion"
+      ],
+      "neurons": [
+       36864,
+       32768
+      ]
+     },
+     "R": 708
+    },
+    {
+     "models": [
+      "pMF DiT-L/16",
+      "OpenCLIP ViT-L/14"
+     ],
+     "table3_run": 10,
+     "x": 92832.0,
+     "x_components": {
+      "order": [
+       "OpenCLIP",
+       "Diffusion"
+      ],
+      "neurons": [
+       98304,
+       87360
+      ]
+     },
+     "R": 1600
+    },
+    {
+     "models": [
+      "pMF DiT-H/16",
+      "OpenCLIP ViT-H/14"
+     ],
+     "table3_run": 11,
+     "x": 163904.0,
+     "x_components": {
+      "order": [
+       "OpenCLIP",
+       "Diffusion"
+      ],
+      "neurons": [
+       163840,
+       163968
+      ]
+     },
+     "R": 2189
+    },
+    {
+     "models": [
+      "Sana DiT-1.6B",
+      "OpenCLIP ViT-bigG/14"
+     ],
+     "table3_run": 12,
+     "x": 252608.0,
+     "x_components": {
+      "order": [
+       "OpenCLIP",
+       "Diffusion"
+      ],
+      "neurons": [
+       393216,
+       112000
+      ]
+     },
+     "R": 2753
+    },
+    {
+     "models": [
+      "Flux.2-Klein-DiT-4B",
+      "OpenCLIP EVA-02-CLIP-E/14"
+     ],
+     "table3_run": 13,
+     "x": 629760.0,
+     "x_components": {
+      "order": [
+       "OpenCLIP",
+       "Diffusion"
+      ],
+      "neurons": [
+       983040,
+       276480
+      ]
+     },
+     "R": 4431
+    }
+   ]
+  },
+  {
+   "key": "pixio_diffusion_openclip",
+   "label": "Pixio–Diffusion–OpenCLIP",
+   "families": [
+    "Pixio",
+    "Diffusion",
+    "OpenCLIP"
+   ],
+   "collapsed": true,
+   "color_index_viridis": 3,
+   "paper_fit": {
+    "c": 0.23,
+    "alpha": 0.69
+   },
+   "points": [
+    {
+     "models": [
+      "pMF DiT-B/16",
+      "Pixio ViT-B/16",
+      "OpenCLIP ViT-B/16"
+     ],
+     "table3_run": 14,
+     "x": 35498.67,
+     "x_components": {
+      "order": [
+       "Pixio",
+       "OpenCLIP",
+       "Diffusion"
+      ],
+      "neurons": [
+       36864,
+       36864,
+       32768
+      ]
+     },
+     "R": 305
+    },
+    {
+     "models": [
+      "pMF DiT-L/16",
+      "Pixio ViT-L/16",
+      "OpenCLIP ViT-L/14"
+     ],
+     "table3_run": 15,
+     "x": 94656.0,
+     "x_components": {
+      "order": [
+       "Pixio",
+       "OpenCLIP",
+       "Diffusion"
+      ],
+      "neurons": [
+       98304,
+       98304,
+       87360
+      ]
+     },
+     "R": 723
+    },
+    {
+     "models": [
+      "pMF DiT-H/16",
+      "Pixio ViT-H/16",
+      "OpenCLIP ViT-H/14"
+     ],
+     "table3_run": 16,
+     "x": 163882.67,
+     "x_components": {
+      "order": [
+       "Pixio",
+       "OpenCLIP",
+       "Diffusion"
+      ],
+      "neurons": [
+       163840,
+       163840,
+       163968
+      ]
+     },
+     "R": 1026
+    },
+    {
+     "models": [
+      "Sana DiT-1.6B",
+      "Pixio ViT-1B/16",
+      "OpenCLIP ViT-bigG/14"
+     ],
+     "table3_run": 17,
+     "x": 266709.33,
+     "x_components": {
+      "order": [
+       "Pixio",
+       "OpenCLIP",
+       "Diffusion"
+      ],
+      "neurons": [
+       294912,
+       393216,
+       112000
+      ]
+     },
+     "R": 1382
+    },
+    {
+     "models": [
+      "Flux.2-Klein-DiT-4B",
+      "Pixio ViT-5B/16",
+      "OpenCLIP EVA-02-CLIP-E/14"
+     ],
+     "table3_run": 18,
+     "x": 616448.0,
+     "x_components": {
+      "order": [
+       "Pixio",
+       "OpenCLIP",
+       "Diffusion"
+      ],
+      "neurons": [
+       589824,
+       983040,
+       276480
+      ]
+     },
+     "R": 2249
+    }
+   ]
+  },
+  {
+   "key": "dinov2_pixio_diffusion_openclip",
+   "label": "DINOv2–Pixio–Diffusion–OpenCLIP",
+   "families": [
+    "DINOv2",
+    "Pixio",
+    "Diffusion",
+    "OpenCLIP"
+   ],
+   "collapsed": true,
+   "color_index_viridis": 4,
+   "paper_fit": {
+    "c": 0.17,
+    "alpha": 0.68
+   },
+   "points": [
+    {
+     "models": [
+      "pMF DiT-B/16",
+      "DINOv2 ViT-B/14",
+      "Pixio ViT-B/16",
+      "OpenCLIP ViT-B/16"
+     ],
+     "table3_run": 19,
+     "x": 35840.0,
+     "x_components": {
+      "order": [
+       "disc_1 (36864/98304/163840)",
+       "disc_2",
+       "disc_3",
+       "Diffusion"
+      ],
+      "neurons": [
+       36864,
+       36864,
+       36864,
+       32768
+      ]
+     },
+     "R": 210
+    },
+    {
+     "models": [
+      "pMF DiT-L/16",
+      "DINOv2 ViT-L/14",
+      "Pixio ViT-L/16",
+      "OpenCLIP ViT-L/14"
+     ],
+     "table3_run": 20,
+     "x": 95568.0,
+     "x_components": {
+      "order": [
+       "disc_1 (36864/98304/163840)",
+       "disc_2",
+       "disc_3",
+       "Diffusion"
+      ],
+      "neurons": [
+       98304,
+       98304,
+       98304,
+       87360
+      ]
+     },
+     "R": 451
+    },
+    {
+     "models": [
+      "pMF DiT-H/16",
+      "DINOv2 ViT-g/14",
+      "Pixio ViT-H/16",
+      "OpenCLIP ViT-H/14"
+     ],
+     "table3_run": 21,
+     "x": 163872.0,
+     "x_components": {
+      "order": [
+       "disc_1 (36864/98304/163840)",
+       "disc_2",
+       "disc_3",
+       "Diffusion"
+      ],
+      "neurons": [
+       163840,
+       163840,
+       163840,
+       163968
+      ]
+     },
+     "R": 581
+    }
+   ]
+  }
+ ]
+}
