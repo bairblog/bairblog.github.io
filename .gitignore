@@ -21,6 +21,9 @@ Gemfile.lock
 # Local social announcement drafts (not for publication)
 /.social-drafts/
 
+# Local research downloads and scratch data
+/.local/
+
 # Python bytecode caches
 __pycache__/
 *.py[cod]

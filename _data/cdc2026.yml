@@ -1,0 +1,685 @@
+# Source: https://css.paperplaza.net/conferences/conferences/CDC26/program/
+# Retrieved December 14, 2026; regenerate with tools/build_cdc2026.rb.
+---
+meta:
+- December 15–18, 2026
+- Honolulu, Hawaiʻi
+- All times HST · UTC−10
+nav_note: Workshops Dec 14 · Main conference Dec 15–18
+stats:
+- num: '30'
+  label: Papers
+  sub: With Berkeley-affiliated authors
+- num: '28'
+  label: Sessions
+  sub: Including Berkeley chair roles
+- num: '4'
+  label: Conference days
+  sub: December 15–18
+- num: '1'
+  label: Workshop day
+  sub: December 14
+updated: Program retrieved December 14, 2026
+notes:
+- All times are local to Honolulu (HST, UTC−10). Session windows appear at left; individual
+  paper times and program identifiers appear above each title.
+- "<strong>Paper inclusion:</strong> At least one author is listed with a Berkeley
+  affiliation in the official program; joint affiliations qualify. Berkeley-affiliated
+  session chairs and workshop organizers listed in that program are also included."
+- The official program is tentative and subject to change. Consult the linked session
+  pages for updates. Session labels follow PaperPlaza, including RI (rapid interactive)
+  sessions.
+days:
+- id: dec-14
+  date: '14'
+  name: Monday
+  eyebrow: Workshops
+  count: 1 session
+  sessions:
+  - id: moat13
+    kind: workshop
+    time: '08:30–17:30'
+    time_note: HST
+    tag: Workshop · MoAT13
+    title: 'Powering AI: Systems and Control at the Data Center–Grid Interface'
+    venue: Sea Pearl 2
+    chair: 'Co-Chair: Poolla, Kameshwar'
+    items:
+    - speaker: Junjie Qin, Kameshwar Poolla
+      talk: 'Powering AI: Systems and Control at the Data Center–Grid Interface'
+      source:
+        text: Official workshop listing
+        url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_1.html#moat13_01
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_1.html#moat13
+- id: dec-15
+  date: '15'
+  name: Tuesday
+  eyebrow: Main conference
+  count: 5 sessions
+  sessions:
+  - id: tuat4
+    kind: oral
+    time: 10:30–11:15
+    time_note: HST
+    tag: RI Session · TuAT4
+    title: Robust and Predictive Data Driven Control for Safe Systems
+    venue: South Pacific 2
+    chair: ''
+    items:
+    - paper: '1977'
+      board: 10:33-10:36, Paper TuAT4.2
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_2.html#tuat4
+  - id: tuat5
+    kind: oral
+    time: 10:30–11:15
+    time_note: HST
+    tag: RI Session · TuAT5
+    title: Machine Learning for Autonomous Systems
+    venue: Tapa 1
+    chair: ''
+    items:
+    - paper: '2575'
+      board: 10:54-10:57, Paper TuAT5.9
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_2.html#tuat5
+  - id: tubt5
+    kind: oral
+    time: 13:30–15:15
+    time_note: HST
+    tag: Invited Session · TuBT5
+    title: Control Learning for Safety and Resilience
+    venue: Tapa 1
+    chair: ''
+    items:
+    - paper: '1182'
+      board: 13:30-13:45, Paper TuBT5.1
+    - paper: '1103'
+      board: 14:30-14:45, Paper TuBT5.5
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_2.html#tubt5
+  - id: tuct1
+    kind: oral
+    time: 15:45–17:30
+    time_note: HST
+    tag: Regular Session · TuCT1
+    title: Estimation II
+    venue: South Pacific 1
+    chair: ''
+    items:
+    - paper: '1060'
+      board: 16:00-16:15, Paper TuCT1.2
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_2.html#tuct1
+  - id: tuct4
+    kind: oral
+    time: 15:45–17:30
+    time_note: HST
+    tag: Invited Session · TuCT4
+    title: Safe Planning and Control with Uncertainty Quantification II
+    venue: South Pacific 2
+    chair: ''
+    items:
+    - paper: '2542'
+      board: 16:45-17:00, Paper TuCT4.5
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_2.html#tuct4
+- id: dec-16
+  date: '16'
+  name: Wednesday
+  eyebrow: Main conference
+  count: 9 sessions
+  sessions:
+  - id: weaht4
+    kind: oral
+    time: 10:00–10:30
+    time_note: HST
+    tag: HT Session · WeAHT4
+    title: Advances in Robust Model Predictive Control
+    venue: South Pacific 2
+    chair: 'Co-Chair: Mesbah, Ali'
+    items: []
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#weaht4
+  - id: weat3
+    kind: oral
+    time: 10:30–11:15
+    time_note: HST
+    tag: RI Session · WeAT3
+    title: 'Learning in Game Theory: From Deception to Incentive Design'
+    venue: Coral 2
+    chair: ''
+    items:
+    - paper: '2260'
+      board: 11:00-11:03, Paper WeAT3.11
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#weat3
+  - id: weat4
+    kind: oral
+    time: 10:30–11:15
+    time_note: HST
+    tag: RI Session · WeAT4
+    title: Robust and Stochastic Model Predictive Control
+    venue: South Pacific 2
+    chair: 'Co-Chair: Mesbah, Ali'
+    items:
+    - paper: '1967'
+      board: 10:39-10:42, Paper WeAT4.4
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#weat4
+  - id: weat8
+    kind: oral
+    time: 10:30–11:15
+    time_note: HST
+    tag: RI Session · WeAT8
+    title: Optimization Dynamics and Algorithms
+    venue: Tapa 2
+    chair: ''
+    items:
+    - paper: '2397'
+      board: 11:06-11:09, Paper WeAT8.13
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#weat8
+  - id: webt3
+    kind: oral
+    time: 13:30–15:15
+    time_note: HST
+    tag: Invited Session · WeBT3
+    title: Data-Driven Verification and Control with Provable Guarantees III
+    venue: Coral 2
+    chair: ''
+    items:
+    - paper: '2584'
+      board: 14:30-14:45, Paper WeBT3.5
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#webt3
+  - id: webt11
+    kind: oral
+    time: 13:30–15:15
+    time_note: HST
+    tag: Regular Session · WeBT11
+    title: Computational and Algebraic Methods
+    venue: Iolani Suite 7
+    chair: ''
+    items:
+    - paper: '2628'
+      board: 14:30-14:45, Paper WeBT11.5
+    - paper: '2240'
+      board: 15:00-15:15, Paper WeBT11.7
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#webt11
+  - id: webt16
+    kind: oral
+    time: 13:30–15:15
+    time_note: HST
+    tag: Regular Session · WeBT16
+    title: Game Theory III
+    venue: South Pacific 4
+    chair: ''
+    items:
+    - paper: '9'
+      board: 14:00-14:15, Paper WeBT16.3
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#webt16
+  - id: wect3
+    kind: oral
+    time: 15:45–17:30
+    time_note: HST
+    tag: Invited Session · WeCT3
+    title: Data-Driven Verification and Control with Provable Guarantees IV
+    venue: Coral 2
+    chair: ''
+    items:
+    - paper: '432'
+      board: 15:45-16:00, Paper WeCT3.1
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#wect3
+  - id: wect10
+    kind: oral
+    time: 15:45–17:30
+    time_note: HST
+    tag: Regular Session · WeCT10
+    title: Energy Systems
+    venue: Nautilus 1
+    chair: ''
+    items:
+    - paper: '1864'
+      board: 16:45-17:00, Paper WeCT10.5
+    - paper: '13'
+      board: 17:00-17:15, Paper WeCT10.6
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#wect10
+- id: dec-17
+  date: '17'
+  name: Thursday
+  eyebrow: Main conference
+  count: 7 sessions
+  sessions:
+  - id: that2
+    kind: oral
+    time: 10:30–11:15
+    time_note: HST
+    tag: RI Session · ThAT2
+    title: Safe Learning-Based Control
+    venue: Coral 1
+    chair: ''
+    items:
+    - paper: '1869'
+      board: 10:30-10:33, Paper ThAT2.1
+    - paper: '2619'
+      board: 11:09-11:12, Paper ThAT2.14
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html#that2
+  - id: that7
+    kind: oral
+    time: 10:30–11:15
+    time_note: HST
+    tag: RI Session · ThAT7
+    title: AI/LLM , Learning, and Control
+    venue: South Pacific 3
+    chair: ''
+    items:
+    - paper: '1983'
+      board: 10:51-10:54, Paper ThAT7.8
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html#that7
+  - id: thbt8
+    kind: oral
+    time: 13:30–15:15
+    time_note: HST
+    tag: Invited Session · ThBT8
+    title: Game-Theoretic Control of Mobility Systems
+    venue: Tapa 2
+    chair: ''
+    items:
+    - paper: '1786'
+      board: 14:15-14:30, Paper ThBT8.4
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html#thbt8
+  - id: thbt9
+    kind: oral
+    time: 13:30–15:15
+    time_note: HST
+    tag: Regular Session · ThBT9
+    title: Control of Networks III
+    venue: Sea Pearl 3-4
+    chair: ''
+    items:
+    - paper: '1711'
+      board: 14:00-14:15, Paper ThBT9.3
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html#thbt9
+  - id: thct5
+    kind: oral
+    time: 15:45–17:30
+    time_note: HST
+    tag: Invited Session · ThCT5
+    title: Learning and Control for Intelligent Mobility
+    venue: Tapa 1
+    chair: ''
+    items:
+    - paper: '1461'
+      board: 15:45-16:00, Paper ThCT5.1
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html#thct5
+  - id: thct13
+    kind: oral
+    time: 15:45–17:30
+    time_note: HST
+    tag: Invited Session · ThCT13
+    title: Safety-Critical, Optimization and Control
+    venue: Honolulu 1
+    chair: 'Co-Chair: Nick Zinat Matin, Hossein'
+    items: []
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html#thct13
+  - id: thct17
+    kind: oral
+    time: 15:45–17:30
+    time_note: HST
+    tag: Regular Session · ThCT17
+    title: Control Applications
+    venue: Sea Pearl 1
+    chair: ''
+    items:
+    - paper: '1534'
+      board: 15:45-16:00, Paper ThCT17.1
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html#thct17
+- id: dec-18
+  date: '18'
+  name: Friday
+  eyebrow: Main conference
+  count: 6 sessions
+  sessions:
+  - id: frat4
+    kind: oral
+    time: 10:30–11:15
+    time_note: HST
+    tag: RI Session · FrAT4
+    title: Statistical Learning and System Identification
+    venue: South Pacific 2
+    chair: ''
+    items:
+    - paper: '448'
+      board: 10:30-10:33, Paper FrAT4.1
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_5.html#frat4
+  - id: frct3
+    kind: oral
+    time: 15:45–17:30
+    time_note: HST
+    tag: Invited Session · FrCT3
+    title: 'Physics-Aware Learning for Modeling and Control II: Control'
+    venue: Coral 2
+    chair: 'Co-Chair: Mesbah, Ali'
+    items:
+    - paper: '2172'
+      board: 16:45-17:00, Paper FrCT3.5
+    - paper: '2765'
+      board: 17:15-17:30, Paper FrCT3.7
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_5.html#frct3
+  - id: frct10
+    kind: oral
+    time: 15:45–17:30
+    time_note: HST
+    tag: Invited Session · FrCT10
+    title: Modeling and Control for Scalable Advanced Air Mobility (AAM) Systems
+    venue: Nautilus 1
+    chair: 'Co-Chair: Low, Matthew'
+    items:
+    - paper: '1867'
+      board: 16:15-16:30, Paper FrCT10.3
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_5.html#frct10
+  - id: frct11
+    kind: oral
+    time: 15:45–17:30
+    time_note: HST
+    tag: Regular Session · FrCT11
+    title: Optimal Control II
+    venue: Iolani Suite 7
+    chair: ''
+    items:
+    - paper: '1707'
+      board: 15:45-16:00, Paper FrCT11.1
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_5.html#frct11
+  - id: frct16
+    kind: oral
+    time: 15:45–17:30
+    time_note: HST
+    tag: Invited Session · FrCT16
+    title: Dynamics and Learning in Games
+    venue: South Pacific 4
+    chair: ''
+    items:
+    - paper: '1513'
+      board: 16:00-16:15, Paper FrCT16.2
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_5.html#frct16
+  - id: frct20
+    kind: oral
+    time: 15:45–17:30
+    time_note: HST
+    tag: Regular Session · FrCT20
+    title: Fault Detection
+    venue: Iolani Suite 3-4
+    chair: 'Co-Chair: Arcak, Murat'
+    items:
+    - paper: '1214'
+      board: 16:45-17:00, Paper FrCT20.5
+    program_link:
+      text: Official session details
+      url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_5.html#frct20
+papers:
+  '1977':
+    title: An Adaptive-Sampling Control Framework for Constrained Linear Systems with
+      Robust Safety Guarantees
+    authors: Spencer Schutz, Charlott Vallon, Francesco Borrelli
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_2.html#tuat4_02
+    first_at: December 15 · TuAT4
+    sources: []
+  '2575':
+    title: Active Calibration of Reachable Sets Using Approximate Pick-To-Learn
+    authors: Sampada Deglurkar, Ebonye Smith, Jingqi Li, Claire J. Tomlin
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_2.html#tuat5_09
+    first_at: December 15 · TuAT5
+    sources: []
+  '1182':
+    title: Learning Control Policies to Provably Satisfy Hard Affine Constraints for
+      Black-Box Hybrid Dynamical Systems (I)
+    authors: Aayushi Shrivastava, Kartik Nagpal, Sairam Jinkala, Jean-Baptiste Bouvier,
+      Negar Mehr
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_2.html#tubt5_01
+    first_at: December 15 · TuBT5
+    sources: []
+  '1103':
+    title: Smooth and Exact Parameterization of Continuous-Time Signal Temporal Logic
+      Specifications for Trajectory Optimization (I)
+    authors: Samet Uzun, Behcet Acikmese
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_2.html#tubt5_05
+    first_at: December 15 · TuBT5
+    sources: []
+  '1060':
+    title: 'CAR-EnKF: A Covariance-Adaptive and Recalibrated Ensemble Kalman Filter
+      Framework'
+    authors: Shida Jiang, Shengyu Tao, Zihe Liu, Scott Moura
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_2.html#tuct1_02
+    first_at: December 15 · TuCT1
+    sources: []
+  '2542':
+    title: 'From Global to Local: Hierarchical Probabilistic Verification for Reachability
+      Learning'
+    authors: Ebonye Smith, Sampada Deglurkar, Jingqi Li, Gechen Qu, Claire J. Tomlin
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_2.html#tuct4_05
+    first_at: December 15 · TuCT4
+    sources: []
+  '2260':
+    title: Level-2 Inverse Games for Inferring Agents' Estimates of Others' Objectives
+    authors: Hamzah Khan, Jingqi Li, David Fridovich-Keil
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#weat3_11
+    first_at: December 16 · WeAT3
+    sources: []
+  '1967':
+    title: The Separation Principle and the Dual–Certainty Equivalence Gap in Model
+      Predictive Control
+    authors: Tren M.J.T. Baltussen, Nathan P. Lawrence, Alexander Katriniok, Ali Mesbah,
+      W.P.M.H. (Maurice) Heemels
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#weat4_04
+    first_at: December 16 · WeAT4
+    sources: []
+  '2397':
+    title: 'Target Mirror Descent: A Unifying Framework for Solving Monotone Variational
+      Inequalities'
+    authors: Yu-Wen Chen, Can Kizilkale, Murat Arcak
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#weat8_13
+    first_at: December 16 · WeAT8
+    sources: []
+  '2584':
+    title: 'PacSTL: PAC-Bounded Signal Temporal Logic from Data-Driven Reachability
+      Analysis'
+    authors: Hanna Krasowski, Elizabeth Dietrich, Emir Cem Gezer, Roger Skjetne, Asgeir
+      Johan Sorensen, Murat Arcak
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#webt3_05
+    first_at: December 16 · WeBT3
+    sources: []
+  '2628':
+    title: 'Algebraic Control: Complete Stable Inversion with Necessary and Sufficient
+      Conditions'
+    authors: Burak Kurkcu, Masayoshi Tomizuka
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#webt11_05
+    first_at: December 16 · WeBT11
+    sources: []
+  '2240':
+    title: Polynomial Constraints for Robustness Analysis of Nonlinear Systems
+    authors: Neelay Junnarkar, Peter Seiler, Murat Arcak
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#webt11_07
+    first_at: December 16 · WeBT11
+    sources: []
+  '9':
+    title: Attack Detection in Dynamic Games with Quadratic Measurements
+    authors: Muyan Jiang, Anil Aswani
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#webt16_03
+    first_at: December 16 · WeBT16
+    sources: []
+  '432':
+    title: 'Probably Approximately Correct Guarantees for Data-Driven Reachability
+      Analysis: A Theoretical and Empirical Comparison (I)'
+    authors: Elizabeth Dietrich, Hanna Krasowski, Murat Arcak
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#wect3_01
+    first_at: December 16 · WeCT3
+    sources: []
+  '1864':
+    title: 'Strategic Arbitrage in Electricity Markets: A Multi-Agent Policy Optimization
+      Framework'
+    authors: Eli Brock, Srikar Babu Gadipudi, Somayeh Sojoudi, Javad Lavaei
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#wect10_05
+    first_at: December 16 · WeCT10
+    sources: []
+  '13':
+    title: 'An Electricity Market with Reactive Power Trading: Incorporating Dynamic
+      Operating Envelopes'
+    authors: Zeinab Salehi, Elizabeth Ratnam, Yijun Chen, Ian R. Petersen, Guodong
+      Shi, Duncan S. Callaway
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_3.html#wect10_06
+    first_at: December 16 · WeCT10
+    sources: []
+  '1869':
+    title: Learning Neural Network Controllers with Certified Robust Performance Via
+      Adversarial Training
+    authors: Neelay Junnarkar, Yasin Sonmez, Murat Arcak
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html#that2_01
+    first_at: December 17 · ThAT2
+    sources: []
+  '2619':
+    title: Learning-Enabled Iterative Convex Optimization for Safety-Critical Model
+      Predictive Control
+    authors: Shuo Liu, Zhe Huang, Jun Zeng, Koushil Sreenath, Calin Belta
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html#that2_14
+    first_at: December 17 · ThAT2
+    sources: []
+  '1983':
+    title: How Do Transformers Perform Low-Level Control In-Context?
+    authors: Ebonye Smith, Aidan Andrews, Phoenix Wilson, Alexis Frias, Ayush Pandey,
+      Gireeja Ranade
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html#that7_08
+    first_at: December 17 · ThAT7
+    sources: []
+  '1786':
+    title: Stable and Resilient Resource Allocation for Decentralized Cyber-Physical
+      Infrastructure Systems with Replicator Dynamics (I)
+    authors: Yifeng Xiao, Jair Certorio, Nuno C. Martins, Yasser Shoukry, Pierluigi
+      Nuzzo
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html#thbt8_04
+    first_at: December 17 · ThBT8
+    sources: []
+  '1711':
+    title: 'Moral Hazard in LTI Dynamics: A Hypothesis Testing Approach'
+    authors: Jaewon Jeong, Pan-Yang Su, Shankar Sastry, Anil Aswani
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html#thbt9_03
+    first_at: December 17 · ThBT9
+    sources: []
+  '1461':
+    title: 'Dynamic Multi-Robot Task Allocation under Uncertainty and Communication
+      Constraints: A Game-Theoretic Approach'
+    authors: Maria Mendoza, Pan-Yang Su, Bryce L. Ferguson, Shankar Sastry
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html#thct5_01
+    first_at: December 17 · ThCT5
+    sources: []
+  '1534':
+    title: Transcription-Induced Failure Modes in 6-DOF Rocket Landing Trajectory
+      Optimization
+    authors: Prayag Sharma, Jonathan Yan Ming Goh, Behcet Acikmese, Franck Djeumou
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html#thct17_01
+    first_at: December 17 · ThCT17
+    sources: []
+  '448':
+    title: Huber-Based Robust System Identification with Near-Optimal Guarantees across
+      Independent and Adversarial Regimes
+    authors: Jihun Kim, Javad Lavaei
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_5.html#frat4_01
+    first_at: December 18 · FrAT4
+    sources: []
+  '2172':
+    title: Neural State-Feedback Control for Nonlinear Stochastic Systems with Chance
+      Constraints (I)
+    authors: Georgios Makrygiorgos, Ali Mesbah
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_5.html#frct3_05
+    first_at: December 18 · FrCT3
+    sources: []
+  '2765':
+    title: 'Discussion on Physics-Aware Learning for Modeling and Control II: Control'
+    authors: Alexander Rose, Ali Mesbah
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_5.html#frct3_07
+    first_at: December 18 · FrCT3
+    sources: []
+  '1867':
+    title: Time-To-Reach Separation and Safety Filtering for Safe, Fair, and Efficient
+      Multi-Agent Coordination (I)
+    authors: Matthew Low, Jasmine Jerry Aloor, Victoria Marie Tuck, Pierluigi Nuzzo,
+      Jason J. Choi
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_5.html#frct10_03
+    first_at: December 18 · FrCT10
+    sources: []
+  '1707':
+    title: Trajectory-Regularized Stochastic Optimal Control Via KL Divergence
+    authors: Mintae Kim, Koushil Sreenath
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_5.html#frct11_01
+    first_at: December 18 · FrCT11
+    sources: []
+  '1513':
+    title: Near-Potential Policy Optimization for General-Sum Multi-Agent Reinforcement
+      Learning (I)
+    authors: Addison Kalanther, Sanika Bharvirkar, Shankar Sastry, Chinmay Maheshwari
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_5.html#frct16_02
+    first_at: December 18 · FrCT16
+    sources: []
+  '1214':
+    title: Importance Sampling for Statistical Certification of Viable Initial Sets
+    authors: Elizabeth Dietrich, Hanna Krasowski, Vegard Flovik, Murat Arcak
+    url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_5.html#frct20_05
+    first_at: December 18 · FrCT20
+    sources: []
+footer:
+- This schedule was compiled from the five daily pages of the official CDC 2026 program.
+  Full author lists are shown on each paper’s first appearance; repeat presentations
+  link back to that list.
+- Inclusion follows the Berkeley affiliations recorded in the program, rather than
+  a separate verification of BAIR membership. Workshop coverage is limited to Berkeley
+  participation listed in the official daily program; additional workshop speakers
+  may appear on individual workshop websites.
+footer_links:
+- text: CDC 2026
+  url: https://cdc2026.ieeecss.org/
+- text: Program at a glance
+  url: https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ProgramAtAGlanceWeb.html

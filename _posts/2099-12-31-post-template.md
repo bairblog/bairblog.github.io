@@ -5,7 +5,7 @@ permalink: /drafts/post-template/
 title: "Post template and style guide"
 date: 2099-12-31 09:00:00 -0800
 published: false
-visible: true
+visible: false
 display_date: "unpublished"
 draft_label: "unpublished"
 # Add approval_label: "approved" only after editorial approval.

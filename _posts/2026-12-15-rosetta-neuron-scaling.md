@@ -1,9 +1,9 @@
 ---
 slug: rosetta-neuron-scaling
-permalink: /2026/12/14/rosetta-neuron-scaling/
+permalink: /2026/12/15/rosetta-neuron-scaling/
 layout: post
 title: "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization"
-date: 2026-12-14 00:00:00 -0800
+date: 2026-12-15 00:00:00 -0800
 author_short: >-
   <a href="https://avdravid.github.io/">Amil Dravid</a>,
   <a href="https://sites.google.com/view/yasamanbahri/home/">Yasaman Bahri</a>,
