@@ -16,6 +16,12 @@ end
 Jekyll::Hooks.register :site, :after_reset do |site|
   next unless BairProductionVisibility.production?(site)
 
+  # Reproduce the release clock for feeds and cache keys without admitting future posts.
+  if ENV.key?("SOURCE_DATE_EPOCH")
+    release_time = Time.at(Integer(ENV.fetch("SOURCE_DATE_EPOCH")))
+    site.time = [site.time, release_time].min
+  end
+
   # Environment wins over accidental --unpublished, --drafts and --future flags.
   %w(unpublished show_drafts future).each do |option|
     site.config[option] = false

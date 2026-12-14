@@ -29,13 +29,17 @@ if [[ ! -d "$STAGE_ROOT/static/blog" ]]; then
   exit 1
 fi
 
-# 2. Record exactly which files and directories will receive permission changes.
+# 2. Only change paths below the shared static/blog directory.
 # The NUL-separated list handles spaces in filenames. Keep it outside the upload.
 ASSET_MANIFEST="$(mktemp "${TMPDIR:-/tmp}/bair-upload-paths.XXXXXX")"
 (
   cd "$STAGE_ROOT"
-  find static/blog \( -type d -o -type f \) -print0
+  find static/blog -mindepth 1 \( -type d -o -type f \) -print0
 ) > "$ASSET_MANIFEST"
+if [[ ! -s "$ASSET_MANIFEST" ]]; then
+  echo "No assets to upload in $STAGE_ROOT/static/blog" >&2
+  exit 1
+fi
 
 # 3. Verify group membership, then create the static asset destination.
 ssh "$REMOTE" "set -e
