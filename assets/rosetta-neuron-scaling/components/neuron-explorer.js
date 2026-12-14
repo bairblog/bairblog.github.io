@@ -439,12 +439,28 @@ export default async function mount(stage, ctx) {
     }
   }
 
-  function tile(photo, map, alt) {
+  function tile(photo, map, overlay, alt) {
     const t = h("div", "ne-tile", { tabindex: "0", role: "img", "aria-label": alt });
     const c = h("canvas", null, { "aria-hidden": "true" });
     const raw = h("img", null, { src: ctx.asset(photo), alt: "", loading: "lazy", decoding: "async", "aria-hidden": "true" });
     t.append(c, raw);
-    t.__paint = () => paintTile(c, ctx.asset(photo), ctx.asset(map));
+    // Previews cannot read pixels across origins. Draw the published overlay
+    // directly and keep the original photo available on hover, focus and tap.
+    t.__paint = async () => {
+      if (new URL(raw.src).origin === location.origin) {
+        return paintTile(c, raw.src, ctx.asset(map));
+      }
+      try {
+        const img = await loadImg(ctx.asset(overlay));
+        c.width = img.naturalWidth;
+        c.height = img.naturalHeight;
+        c.getContext("2d").drawImage(img, 0, 0);
+        c.classList.add("is-ready");
+      } catch (error) {
+        t.classList.add("is-raw");
+        console.error("[neuron-explorer]", error);
+      }
+    };
     t.addEventListener("click", () => t.classList.toggle("is-raw"));
     return t;
   }
@@ -516,7 +532,7 @@ export default async function mount(stage, ctx) {
       nm.append(h("b", null, null, k === "gen" ? "DiT" : "OpenCLIP"));
       grid.append(nm);
       p.rows.forEach((row, i) => {
-        const t = tile(row.image, mapPath(row[`${k}_map`]), `${m.display} activation on top image ${i + 1}`);
+        const t = tile(row.image, mapPath(row[`${k}_map`]), row[`${k}_overlay`], `${m.display} activation on top image ${i + 1}`);
         tiles.push(t); grid.append(t);
       });
     });
@@ -546,7 +562,7 @@ export default async function mount(stage, ctx) {
       grid.style.gridTemplateColumns = `repeat(${perRow}, ${size}px)`;
       grid.style.marginTop = "8px";
       imgs.forEach((im, i) => {
-        const t = tile(im.image, vitlMap(im.overlay), `${isNon ? "Non-Rosetta" : "Rosetta"} unit activation on top image ${i + 1}`);
+        const t = tile(im.image, vitlMap(im.overlay), im.overlay, `${isNon ? "Non-Rosetta" : "Rosetta"} unit activation on top image ${i + 1}`);
         tiles.push(t); grid.append(t);
       });
       block.append(grid);

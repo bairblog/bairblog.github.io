@@ -21,8 +21,8 @@ affiliation_list:
     name: "OpenAI"
 affiliation_source: https://avdravid.github.io/rosetta-neuron-scaling/
 affiliation_note: "Yossi Gandelsman: OpenAI, per editor correction on December 8, 2026; supersedes the project page affiliation."
-img: assets/rosetta-neuron-scaling/thumbnail.png
-card_img: assets/rosetta-neuron-scaling/og-image.png
+img: https://bair.berkeley.edu/static/blog/rosetta-neuron-scaling/thumbnail.png
+card_img: https://bair.berkeley.edu/static/blog/rosetta-neuron-scaling/og-image.png
 card_animation: rosetta
 excerpt: >-
   Rosetta Neurons recur across independently trained models. Their number grows

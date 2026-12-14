@@ -6,7 +6,7 @@
   box-shadow: 0 0 0 1px var(--viz-rule, #e5e5e5);
 }
 [data-theme="dark"] .rv-figure[data-component="paper-fig5"] .pf5-card { box-shadow: none; }
-.rv-figure[data-component="paper-fig5"] .pf5-card svg {
+.rv-figure[data-component="paper-fig5"] .pf5-card :is(svg, img) {
   display: block;
   width: 100%;
   height: auto;

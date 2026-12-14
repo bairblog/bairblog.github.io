@@ -2,11 +2,15 @@
 
 Imported from https://github.com/avdravid/rosetta-neuron-scaling-blog at `1f1b0bb952466212ddea1773237c2ec1e46049fd`.
 The author's full article, references, footnotes, and nine interactive figures are preserved.
-Adaptations: BAIR metadata/layout, Kramdown HTML blocks, date December 16, 2026,
+Adaptations: BAIR metadata/layout, Kramdown HTML blocks, date December 14, 2026,
 and removal of “upcoming” before NeurIPS 2026.
 
-Visualization assets are bundled under `assets/rosetta-neuron-scaling/` so preview
-and production use the same version. Original source credits:
+Scripts, styles and data are bundled with the blog. All image files load from
+`https://bair.berkeley.edu/static/blog/rosetta-neuron-scaling/`. Cross-origin
+previews display the supplied overlays and static Figure 5. On the Berkeley
+site the gallery computes overlays and Figure 5 animates.
+
+Original source credits:
 
 
 
