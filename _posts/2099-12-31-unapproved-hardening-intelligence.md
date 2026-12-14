@@ -28,104 +28,104 @@ visible:            True
 show_comments:      False
 ---
 
-<!-- twitter -->
-<meta name="twitter:title" content="Hardening Neural Networks for Space">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg">
-
-<meta name="keywords" content="radiation hardening, fault tolerance, neural networks, projection healing, high bandwidth memory">
-<meta name="description" content="Projection Healing lets a neural network detect radiation-induced bit flips and repair its weights and activations at inference time.">
-<meta name="author" content="Peter Ma, Joshua S. Bloom">
-
-Radiation flips bits in memory, and a neural network whose weights have been silently corrupted produces incorrect outputs without warning. Researchers are nonetheless exploring the deployment of advanced AI models where radiation is most intense: in particle accelerators, in nuclear reactors, in orbit, and in deep space. We present *Projection Healing*, a mechanism that allows a neural network to detect such damage and to repair its own weights and activations at inference time.
+With recent [excitement](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex) on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model's weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model's performance. We introduce **Projection Healing**, a runtime defense that detects this damage and repairs both the weights and activations at inference time, without keeping extra copies of the network. On commodity hardware, it gives roughly a 2x increase in survivability. [Read the paper here](https://arxiv.org/abs/2610.27621).
 
 <!--more-->
 
 <p style="text-align:center;">
-<img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image1.jpg" width="100%">
-<br>
-<i><b>Extreme environments for fault-tolerant neural networks.</b> The ATLAS detector at CERN (left), a nuclear reactor core (center), and the James Webb Space Telescope (right).</i>
+<img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image1.jpg" alt="Where these failures show up" width="100%">
+<br><i><b>Where these failures show up.</b> High-radiation settings such as particle accelerators at CERN (left), a nuclear reactor core (center), and the James Webb Space Telescope (right). Instruments and flight software in these settings are already radiation-hardened. A deployed model usually is not. Image generated with Gemini.</i>
 </p>
 
-Decades of work and hundreds of PhD theses have been devoted to hardening instruments, compute, and software to survive these environments. Neural networks, however, remain fundamentally brittle. This work addresses that gap.
+## Our Problem: even a single particle can be catastrophic
 
-The common denominator of these environments is radiation, and the vulnerable component is the High Bandwidth Memory (HBM) used to serve these models. HBM achieves its performance by vertically stacking memory dies, in some cases up to 12 layers high, to store a model’s weights.
+Typical model weights are stored on a GPU's High Bandwidth Memory (HBM). The part that gives the HBM its "high bandwidth" comes from stacking multiple layers of DRAM dies to cram more lanes to connect the memory to the compute die. For reference, DRAM stacks on an H100 are 12 layers deep.
 
 <p style="text-align:center;">
-<img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image2.png" width="80%">
-<br>
-<i><b>Stacked High Bandwidth Memory.</b> HBM reaches its bandwidth by stacking DRAM dies and connecting them with through-silicon vias. Source: Semiconductor Engineering.</i>
+<img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image2.png" alt="Stacked High Bandwidth Memory" width="80%">
+<br><i><b>Stacked High Bandwidth Memory.</b> HBM reaches its bandwidth by stacking DRAM dies and connecting them with through-silicon vias. Source: Semiconductor Engineering.</i>
 </p>
 
-When a high-energy particle strikes silicon, it ionizes a track through the chip and deposits charge that can flip a gate, silently corrupting a model’s weights. Modern memory usually includes Error Correcting Codes (ECC), but standard ECC is designed to correct isolated single-bit errors. This is insufficient for HBM, whose densely stacked 3D architecture allows a single particle to cut both laterally across a die and vertically through the stack. The result is a cluster of corrupted cells known as a Multi-Bit Upset (MBU), which standard ECC cannot correct.
+This is great news, until a high-energy particle strikes the silicon. Whether it's from nuclear reactions or cosmic rays in space, these particles interact with our chips and can leave a tracks of cascading charge that flips a stored bit as it dumps its kinetic energy into our equipment. Typically, modern memory includes error-correcting codes (ECC), but standard ECC is built for single-bit errors. In a stacked device, one particle can disturb cells both across a die and down through the stack. The result is an annoying cluster of corrupted cells—a multi-bit upset—which ECC struggles to correct. Left untreated, the model then runs on damaged weights, and when there is no label at inference time, performance fails silently.
 
-## Our solution
+## Our Solution: Projection Healing
 
-Projection Healing detects damage to a network's weights and activations and repairs it at inference time. The full details are given in [our preprint][1].
-
-A prevalent hypothesis for the effectiveness of neural networks is manifold learning: real data lies on a lower-dimensional surface embedded in a higher-dimensional ambient space, and during training a network learns to exploit this property. We use this assumption to design our fault-tolerance mechanism.
-
-Consider a random bit flip, which can corrupt the arithmetic and produce meaningless outputs. The difficulty is recognizing such outputs at inference time, when no ground truth is available. If the data and a model’s intermediate representations lie on a low-dimensional manifold, a small perturbation will readily push a representation off that manifold, because far more directions lead away from the manifold than lie along it.
+To deal with this, we introduce Projection Healing. This gives the network a chance to detect any damage and correct it on the forward pass. The core idea rests on the manifold hypothesis: that real data, and after successful training a model’s latent representations, lie on a low-dimensional surface embedded in a higher-dimensional ambient space. The simple exploit is that random perturbations like bit flips do not live on that surface, so a small (or big!) corruption tends to push a latent vector off the manifold the network expects.
 
 <p style="text-align:center;">
-<img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image3.gif" width="100%">
-<br>
-<i><b>Off the manifold.</b> Clean data lives on a lower-dimensional surface. A bit flip pushes a representation into one of the many directions that are not on that surface.</i>
+<img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image3.gif" alt="Off the manifold" width="100%">
+<br><i><b>Off the manifold.</b> Clean data lives on a lower-dimensional surface. A bit flip pushes a representation into one of the many directions that are not on that surface.</i>
 </p>
 
-Fault tolerance can therefore be restated as two questions: whether a departure from the manifold can be detected accurately, and whether the representation can then be projected back onto it. Our work shows that both are possible.
+Designing an algorithm that is fault-tolerant to these bit flips then reduces to two questions: can we tell when a vector has left the manifold, and can we put it back?
 
-In our method the manifold is represented by a low-rank subspace, which is not learned after training. We fix a simple low-rank basis in advance, a discrete cosine transform, and add a penalty during training that concentrates 95% of the clean activation signal in it. Because the basis has a closed form, it is regenerated when required and is not stored with the model, so it cannot itself be corrupted by a bit flip. No replica of the weights is kept.
+### Detection
 
-The first stage is detection. The goal is to isolate the “syndrome” vector that must be removed. We apply a projection matrix to a given row vector and subtract the projected vector from the original. The key property of a projection matrix is that vectors in the lower-dimensional subspace are left unchanged, while vectors outside it are mapped to a vector within it. Detecting a fault therefore reduces to measuring the change produced by the projection. If the difference is zero, the syndrome is zero and the gate remains closed. If the difference is large, the gate opens.
+First, detection isolates a **syndrome**, the part of the vector we will remove. Take a weight row or activation $\mathbf{t}\in\mathbb{R}^{1\times N}$ and a fixed rank-$k$ basis $B$ (we use the DCT-II basis, which can be recomputed at runtime). The first pass rebuilds $\mathbf{t}$ in that subspace and scores each coordinate by how far it moved, normalized by the peak amplitude of the row:
+
+$$
+\mathbf{t}_{\mathrm{rec}} = \mathbf{t}BB^{\mathsf{T}}, \qquad
+\mathbf{s} = \frac{(\mathbf{t}-\mathbf{t}_{\mathrm{rec}})^{2}}{\max(|\mathbf{t}|)^{2}+\epsilon}.
+\tag{1}
+$$
+
+A vector that already lies in the subspace is unchanged by $BB^{\mathsf{T}}$, so the syndrome $\mathbf{s}$ in Equation (1) is zero and we leave it alone. A row is opened for repair only when that peak score is both large and concentrated in a few coordinates,
+
+$$
+f = \mathbf{1}\!\left(\max(\mathbf{s})>\tau_{\mathrm{flag}}\;\wedge\;\max(\mathbf{s})>2\,\mathrm{mean}(\mathbf{s})+\epsilon\right),
+\tag{2}
+$$
+
+and each coordinate then gets a blend weight from a steep logistic, gated by the row flag $f$:
+
+$$
+\alpha_i = \sigma\!\left(S(s_i-T)\right)\,f.
+\tag{3}
+$$
+
+If $f=0$, Equation (3) sets every $\alpha_i$ to zero. If the syndrome is large, $\alpha_i$ near one marks that coordinate as damaged.
 
 <p style="text-align:center;">
-<img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image4.gif" width="100%">
-<br>
-<i><b>Detection.</b> Project the vector and subtract. A difference of zero means the gate stays closed. A large difference is the syndrome, and the gate opens.</i>
+<img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image4.gif" alt="Detection" width="100%">
+<br><i><b>Detection.</b> Project the vector and subtract, as in Equation (1). A difference of zero means the vector is left alone. A large difference is the syndrome, and Equation (3) marks those coordinates for repair.</i>
 </p>
 
-The second stage is correction. The syndrome vector determines which coordinates are scaled down and which are left unchanged, acting as a mask that separates intact entries from damaged ones. This is necessary because, depending on the memory layout, only certain weights or vector entries are affected, and it allows the repair to be precise. The result is a temporary “clean” vector with a corresponding mask.
+### Correction
 
-Masking a component neutralizes the immediate spike, but the missing value must still be inpainted, and the masked vector is not guaranteed to lie on the manifold. We therefore apply the projection to the masked vector to inpaint the missing values.
+The blend weights $\boldsymbol{\alpha}$ from Equation (3) tell us which coordinates to repair and which to keep. That matters because a particle strike, given a particular memory layout, corrupts some entries of a weight row or activation and not others. Masking the flagged coordinates removes the spike, but a "hole" is still not the same as a point on the manifold. We fill the hole by projecting only the surviving coordinates,
 
-This introduces a further problem: the projection also alters the clean entries that required no repair. To prevent this, we multiply the original vector by the complement of the mask and add the inpainted values. The entries that were already nearly correct are preserved, and only the damaged entries are replaced.
+$$
+\mathbf{t}_{\mathrm{clean}} = \mathbf{t}\odot(1-\boldsymbol{\alpha}), \qquad
+\mathbf{t}_{\mathrm{rec2}} = \mathbf{t}_{\mathrm{clean}}BB^{\mathsf{T}}.
+\tag{4}
+$$
+
+A single projection is not enough. The operator $BB^{\mathsf{T}}$ mixes coordinates, so applying it directly to the corrupted vector both sees the fault and keeps a piece of it, smearing the error across entries that were fine. Equation (4) avoids that by building the repair from $\mathbf{t}_{\mathrm{clean}}$. We then write the healed row as the healthy coordinates of the original plus the inpainted values only where the gate opened:
+
+$$
+\mathbf{t}'
+= \underbrace{\mathbf{t}\odot(1-\boldsymbol{\alpha})}_{\text{healthy coordinates}}
++ \underbrace{\mathbf{t}_{\mathrm{rec2}}\odot\boldsymbol{\alpha}}_{\text{repaired coordinates}}.
+\tag{5}
+$$
+
+Clean entries stay as they were. Damaged entries are replaced by values consistent with the subspace.
 
 <p style="text-align:center;">
-<img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image5.gif" width="100%">
-<br>
-<i><b>Correction.</b> Once the gate opens, only the damaged coordinates are repaired, and the missing values are inpainted back onto the manifold.</i>
+<img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image5.gif" alt="Correction" width="100%">
+<br><i><b>Correction.</b> Once damaged coordinates are flagged, only those entries are repaired, and the missing values are filled back in from the subspace.</i>
 </p>
 
-The reason for the double projection is that a single projection would both detect the fault and retain part of it. Because the projection operator mixes values together, it would spread the fault across the vector instead of removing it. This was the key insight that made the method work.
+## Getting the projection
 
-At inference, the repair is applied to every row of weights before it is used, and to the hidden activations. The second projection uses only the coordinates that were not flagged, so the repair is constructed from the part of the vector that was not corrupted.
+So far the outlined method requires us to know what projection matrix to use beforehand. In training we align the weights and activations to a computable projection basis (at inference time) of one's choosing. We show in our work that the choice of basis isn't important, but the choice of dimension matters more. This process of alignment in training is part of the growing paradigm of fault-aware training.
 
-## Training for faults
+## What we found
 
-Projection Healing requires a network that has been trained for it. We build on Fault-Aware Training, in which the network is exposed to simulated damage during training and learns to tolerate it. On each forward pass we mask a contiguous block of the inputs, and in each layer we either zero a contiguous block of columns or invert its sign. Contiguous blocks are used because a multi-bit upset appears in memory as a cluster, not as scattered single bits. The alignment penalty described above is included in the same loss.
+Putting this all together, Projection Healing gives roughly a 2x increase in survivability relative to an unprotected network on commodity hardware. The method does not replace ECC, shielding, or redundant hardware. It is a check inside the model, and it can sit alongside those defenses.
 
-After training, the weights are quantized to 8-bit integers, the form in which they are stored and in which they are struck.
+There is still a lot to do. The scrub schedule, how often a repaired value is written back, and how the same idea behaves in larger models are all open. Our work highlights that fault tolerance does not have to stop at the memory controller; instead, it can be designed into the network weights themselves.
 
-## Evaluation
-
-We evaluated the method on six regression problems drawn from the settings in which such models are expected to operate, including photometric redshifts from the Sloan Digital Sky Survey, jet momentum at CMS, critical heat flux in reactors, and the remaining useful life of jet engines. Each model is a small multilayer perceptron.
-
-Faults are injected in software. Each simulated strike selects a random bit in the stored weights and flips a burst of adjacent bits. Most strikes flip a single bit, and approximately a third flip two or more. We then measure how the prediction error grows as an increasing fraction of the memory is corrupted.
-
-## Results
-
-Together with Fault-Aware Training, Projection Healing approximately doubles survivability compared with an unprotected network on commodity hardware.
-
-In practical terms, memory in these environments must be scrubbed, that is, rewritten from a clean copy, before damage accumulates. With our method a network can operate approximately twice as long between scrubs for the same loss in accuracy (a median of 2.04× at a 5% increase in error). Standard ECC achieves 1.62× on the same measure. Enabling the runtime repair alone, with the trained network held fixed, reduces the excess error by approximately a further 23%.
-
-The method has limitations. The network must be trained in this way from the outset, so the repair cannot be applied to an existing pretrained model. In addition, the faults are simulated: the memory is corrupted in a single step before the model is run, whereas a real environment delivers a stream of strikes during inference.
-
-## Conclusion
-
-We believe that these environments call for a model co-design approach, one that is orthogonal to the traditional hardware and software lines of defense.
-
-As science moves into these environments, substantial work remains in developing the infrastructure needed to run neural networks reliably at scale.
 
 ## Citation
 
@@ -140,5 +140,3 @@ As science moves into these environments, substantial work remains in developing
   url={https://arxiv.org/abs/2610.27621}
 }
 ```
-
-[1]:https://arxiv.org/abs/2610.27621
