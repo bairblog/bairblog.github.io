@@ -1,9 +1,9 @@
 ---
 slug: rosetta-neuron-scaling
-permalink: /2026/12/15/rosetta-neuron-scaling/
+permalink: /2026/12/14/rosetta-neuron-scaling/
 layout: post
 title: "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization"
-date: 2026-12-15 00:00:00 -0800
+date: 2026-12-14 00:00:00 -0800
 author_short: >-
   <a href="https://avdravid.github.io/">Amil Dravid</a>,
   <a href="https://sites.google.com/view/yasamanbahri/home/">Yasaman Bahri</a>,
@@ -21,8 +21,8 @@ affiliation_list:
     name: "OpenAI"
 affiliation_source: https://avdravid.github.io/rosetta-neuron-scaling/
 affiliation_note: "Yossi Gandelsman: OpenAI, per editor correction on December 8, 2026; supersedes the project page affiliation."
-img: assets/rosetta-neuron-scaling/thumbnail.png
-card_img: assets/rosetta-neuron-scaling/og-image.png
+img: https://bair.berkeley.edu/static/blog/rosetta-neuron-scaling/thumbnail.png
+card_img: https://bair.berkeley.edu/static/blog/rosetta-neuron-scaling/og-image.png
 card_animation: rosetta
 excerpt: >-
   Rosetta Neurons recur across independently trained models. Their number grows
