@@ -70,6 +70,7 @@ exclude:
   - _config.production.yml
   - tools/
   # Release media is served directly from https://bair.berkeley.edu/static/blog/.
+  - assets/agentic-data-curation/
   - assets/bair-at-cdc-2026/
   - assets/fdfo/
   - assets/rosetta-neuron-scaling/img/

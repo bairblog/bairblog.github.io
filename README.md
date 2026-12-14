@@ -49,7 +49,7 @@ owned by that account. See [Push to the Server](#push-to-the-server).
 
 ### Unapproved candidate files and staging order
 
-All four candidates remain in `_posts/` as Markdown files, with the common
+Unapproved candidates remain in `_posts/` as Markdown files, with the common
 placeholder prefix `2099-12-31-unapproved-`, for example
 `_posts/2099-12-31-unapproved-supermimic.md`. This is a valid but deliberately
 far-future filename date, not a publication commitment. Invalid prefixes like
@@ -63,6 +63,7 @@ existing preview URLs and discussion keys unchanged:
 
 | Internal date (sorting only) | Candidate |
 | --- | --- |
+| 2026-12-06 | Agentic Data Curation |
 | 2026-12-14 | SuperMimic |
 | 2026-12-21 | Hardening Neural Networks for Space |
 | 2026-12-23 | Agent Plasticity |
