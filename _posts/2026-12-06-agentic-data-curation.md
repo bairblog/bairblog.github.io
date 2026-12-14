@@ -115,6 +115,8 @@ We ran thirteen experiments covering 25 tasks on nine benchmarks, with single- a
 <i>Policies trained only on agent-curated simulation data, running zero-shot on the real robot. Left, <i>RoboSimStudio Insert Plate</i> (20/20). Right, <i>RoboSimStudio Tape in Drawer</i> (19/20).</i>
 </p>
 
+**New tasks since the paper.** We have since run Agentic Data Curation on five new tasks on humanoids, dexterous hands and a mobile manipulator, bringing the total to 30 tasks from 12 benchmarks. Code, prompts and harness for the new tasks are available in our [repository](https://github.com/XinyueZhuXY/agentic-data-curation/blob/main/docs/new_tasks.md).
+
 ## What the Agents Discovered
 
 The agents' logs show how these gains were reached. In every run, the agent measures, hypothesizes, intervenes and checks, much as a careful engineer would. Here is one run on *MimicGen Coffee*.
