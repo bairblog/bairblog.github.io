@@ -20,7 +20,8 @@ gem "minima", "~> 2.0"
 
 # If you have any plugins, put them here!
 group :jekyll_plugins do
-   gem "github-pages"
+   # GitHub Pages disables directory plugins; load the visibility guard explicitly.
+   gem "github-pages", require: ["github-pages", File.expand_path("_plugins/production_visibility", __dir__)]
    gem "jekyll-feed"
    gem "jekyll-paginate"
 end

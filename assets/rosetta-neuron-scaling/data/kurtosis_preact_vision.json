@@ -1,0 +1,32 @@
+{
+ "x_label": "Model size (# MLP neurons, OpenCLIP)",
+ "y_label": "Mean excess kurtosis (pre-activation)",
+ "models": [
+  "OpenCLIP ViT-B/16 (86M)",
+  "ViT-L/14 (300M)",
+  "ViT-H/14 (630M)",
+  "ViT-bigG/14 (1.8B)",
+  "EVA-02-CLIP-E/14 (4.4B)"
+ ],
+ "x": [
+  36864,
+  98304,
+  163840,
+  393216,
+  983040
+ ],
+ "rosetta": [
+  0.91,
+  3.27,
+  3.2,
+  3.57,
+  4.11
+ ],
+ "non_rosetta": [
+  0.65,
+  0.53,
+  0.45,
+  0.33,
+  0.29
+ ]
+}

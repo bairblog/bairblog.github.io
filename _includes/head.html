@@ -15,11 +15,26 @@
     <link rel="stylesheet" href="{{ "/css/pixyll.css" | prepend: site.baseurl }}?{{ site.time | date: "%Y%m%d%H%M" }}" type="text/css">
     <link rel="stylesheet" href="{{ "/css/bair-blog.css" | prepend: site.baseurl }}?{{ site.time | date: "%Y%m%d%H%M" }}" type="text/css">
 
+    {% assign load_rosetta = page.rosetta_figures %}
+    {% for post in paginator.posts %}
+      {% if post.visible and post.card_animation == "rosetta" %}{% assign load_rosetta = true %}{% endif %}
+    {% endfor %}
+    {% if load_rosetta %}
+    <link rel="stylesheet" href="{{ site.baseurl }}/assets/rosetta-neuron-scaling/viz-theme.css">
+    <link rel="stylesheet" href="{{ site.baseurl }}/assets/rosetta-neuron-scaling/components/index.css">
+    <link rel="stylesheet" href="{{ site.baseurl }}/css/rosetta-neuron-scaling.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600;700&amp;display=swap">
+    <script type="module" src="{{ site.baseurl }}/assets/rosetta-neuron-scaling/components/index.js"></script>
+    {% endif %}
+    {% if page.population_serving %}
+    <script defer src="{{ site.baseurl }}/js/population-serving.js"></script>
+    {% endif %}
     {% include typography.html %}
     {% if site.show_social_icons or site.show_sharing_icons %}
       <link href="//maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" rel="stylesheet">
     {% endif %}
     <link rel="stylesheet" href="{{ "/css/bair-minimal.css" | prepend: site.baseurl }}?{{ site.time | date: "%Y%m%d%H%M" }}" type="text/css">
+    {% if page.population_serving %}<link rel="stylesheet" href="{{ site.baseurl }}/css/population-serving.css">{% endif %}
     <script src="{{ "/js/figures.js" | prepend: site.baseurl }}?{{ site.time | date: "%Y%m%d%H%M" }}" defer></script>
     {% if page.layout == "post" %}<script src="{{ "/js/references.js" | prepend: site.baseurl }}?{{ site.time | date: "%Y%m%d%H%M" }}" defer></script>{% endif %}
     {% if page.layout == "post" %}<script src="{{ "/js/scrubber.js" | prepend: site.baseurl }}?{{ site.time | date: "%Y%m%d%H%M" }}" defer></script>{% endif %}
@@ -49,13 +64,16 @@
     <script type="text/x-mathjax-config">
       MathJax.Hub.Config({
         extensions: ["tex2jax.js"],
-        jax: ["input/TeX", "output/HTML-CSS"],
+        jax: ["input/TeX", {% if page.population_serving %}"output/SVG"{% else %}"output/HTML-CSS"{% endif %}],
+        // Load before typesetting: boxed equations and AMS symbols need these.
+        TeX: { extensions: ["AMSmath.js", "AMSsymbols.js"] },
         tex2jax: {
           inlineMath: [ ['$','$'], ["\\(","\\)"] ],
           displayMath: [ ['$$','$$'], ["\\[","\\]"] ],
           processEscapes: true
         },
         messageStyle: "none",
+        SVG: { linebreaks: { automatic: true, width: "container" } },
         "HTML-CSS": {
           availableFonts: ["TeX"],
           // An equation wider than the column breaks at an operator

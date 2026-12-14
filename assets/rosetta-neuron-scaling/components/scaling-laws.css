@@ -1,0 +1,134 @@
+/* scaling-laws: component styles. Colors come from viz-theme.css tokens only. */
+
+.rv-figure[data-component="scaling-laws"] > .rv-stage { background: var(--viz-page, transparent); }
+
+.rv-figure[data-component="scaling-laws"] .sl-root { position: relative; }
+
+/* ---- controls ------------------------------------------------------------ */
+.rv-figure[data-component="scaling-laws"] .sl-controls {
+  gap: 8px 14px;
+  margin: 0 0 14px;
+}
+.rv-figure[data-component="scaling-laws"] .sl-group {
+  display: inline-flex; align-items: center; gap: 8px;
+}
+.rv-figure[data-component="scaling-laws"] .sl-glabel {
+  color: var(--viz-ink-2);
+  font-size: var(--viz-fs-ui);
+}
+.rv-figure[data-component="scaling-laws"] .sl-glabel i { font-style: italic; font-family: var(--viz-font-sans); }
+.rv-figure[data-component="scaling-laws"] .sl-k button { padding: 5px 11px; min-width: 34px; }
+.rv-figure[data-component="scaling-laws"] .sl-nulls { margin-left: auto; }
+.rv-figure[data-component="scaling-laws"] .sl-toggle {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 5px 12px 5px 9px;
+  color: var(--viz-ink-2);
+}
+.rv-figure[data-component="scaling-laws"] .sl-toggle .sl-sw { display: block; opacity: 0.55; transition: opacity var(--viz-dur-hover) var(--viz-ease-in); }
+/* On = the shared segmented-control on state (filled ink), so a control that is on reads the same everywhere. */
+.rv-figure[data-component="scaling-laws"] .sl-toggle[aria-pressed="true"] {
+  background: var(--viz-ctl-on-fill);
+  border-color: var(--viz-ctl-on-fill);
+  color: var(--viz-ctl-on-text);
+  font-weight: var(--viz-w-regular);
+}
+.rv-figure[data-component="scaling-laws"] .sl-toggle[aria-pressed="true"] .sl-sw { opacity: 1; }
+.rv-figure[data-component="scaling-laws"] .sl-toggle[aria-pressed="true"] .sl-sw-dot { stroke: var(--viz-ctl-on-fill); }
+.rv-figure[data-component="scaling-laws"] .sl-toggle[aria-pressed="true"] .sl-sw-dot.is-hollow { fill: var(--viz-ctl-on-fill); stroke: var(--viz-null); }
+.rv-figure[data-component="scaling-laws"] .sl-sw-line { stroke: var(--viz-null); stroke-width: 1.5px; }
+.rv-figure[data-component="scaling-laws"] .sl-sw-line.is-dotted { stroke-dasharray: var(--viz-dash-null); }
+.rv-figure[data-component="scaling-laws"] .sl-sw-dot { fill: var(--viz-null); stroke: var(--viz-ctl-fill); stroke-width: 1.2px; }
+.rv-figure[data-component="scaling-laws"] .sl-sw-dot.is-hollow { fill: var(--viz-ctl-fill); stroke: var(--viz-null); stroke-width: 1.5px; }
+
+.rv-figure[data-component="scaling-laws"] .is-disabled { opacity: 0.38; }
+.rv-figure[data-component="scaling-laws"] button:disabled { cursor: not-allowed; }
+.rv-figure[data-component="scaling-laws"] .viz-seg button:disabled[aria-pressed="true"] { background: var(--viz-ctl-edge); color: var(--viz-ink); }
+.rv-figure[data-component="scaling-laws"] .sl-toggle:disabled[aria-pressed="true"] { background: var(--viz-ctl-edge); border-color: var(--viz-ctl-edge); color: var(--viz-ink); }
+.rv-figure[data-component="scaling-laws"] .sl-toggle:disabled[aria-pressed="true"] .sl-sw-dot.is-hollow { fill: var(--viz-ctl-edge); }
+
+/* ---- plot ---------------------------------------------------------------- */
+.rv-figure[data-component="scaling-laws"] .sl-plot { position: relative; }
+.rv-figure[data-component="scaling-laws"] .sl-svg { display: block; max-width: none; outline: none; touch-action: pan-y; }
+.rv-figure[data-component="scaling-laws"] .sl-svg:focus-visible { outline: 2px solid var(--viz-focus); outline-offset: 4px; }
+
+.rv-figure[data-component="scaling-laws"] .sl-s { transition: opacity var(--viz-dur-hover) var(--viz-ease-in); }
+.rv-figure[data-component="scaling-laws"] .sl-s.is-dimmed { opacity: 0.22; }
+.rv-figure[data-component="scaling-laws"] .viz-fit { stroke-linecap: butt; }
+
+.rv-figure[data-component="scaling-laws"] .sl-null-line { fill: none; stroke: var(--viz-null); stroke-width: 1.5px; stroke-linejoin: round; }
+.rv-figure[data-component="scaling-laws"] .sl-null-line.is-dotted { stroke-dasharray: var(--viz-dash-null); }
+.rv-figure[data-component="scaling-laws"] .sl-err { stroke: var(--viz-null); stroke-width: var(--viz-stroke-err); }
+.rv-figure[data-component="scaling-laws"] .sl-null-pt { fill: var(--viz-null); stroke: var(--viz-field); stroke-width: var(--viz-marker-edge); }
+.rv-figure[data-component="scaling-laws"] .sl-null-pt.is-hollow { fill: var(--viz-field); stroke: var(--viz-null); stroke-width: 1.5px; }
+
+.rv-figure[data-component="scaling-laws"] .sl-ring {
+  fill: none; stroke: var(--viz-ink); stroke-width: 1.25px; pointer-events: none;
+  transition: opacity var(--viz-dur-hover) var(--viz-ease-in);
+}
+.rv-figure[data-component="scaling-laws"] .sl-ring.is-key { stroke: var(--viz-focus); stroke-width: 2px; }
+
+/* line-end names */
+.rv-figure[data-component="scaling-laws"] .sl-lab { cursor: default; transition: opacity var(--viz-dur-hover) var(--viz-ease-in); }
+.rv-figure[data-component="scaling-laws"] .sl-lab.is-dimmed { opacity: 0.3 !important; }
+.rv-figure[data-component="scaling-laws"] .sl-lab text {
+  paint-order: stroke;
+  stroke: var(--viz-field) !important; stroke-width: 4px; stroke-linejoin: round;
+}
+.rv-figure[data-component="scaling-laws"] .sl-leader { fill: none; stroke-width: 1px; opacity: 0.7; }
+.rv-figure[data-component="scaling-laws"] .sl-lab-hit { fill: transparent; stroke: none; }
+.rv-figure[data-component="scaling-laws"] .sl-lab-fit {
+  font-size: var(--viz-fs-note); font-weight: var(--viz-w-light);
+  font-variant-numeric: tabular-nums;
+}
+.rv-figure[data-component="scaling-laws"] .sl-lab-fit .sl-x { font-style: italic; }
+.rv-figure[data-component="scaling-laws"] .sl-lab-fit .sl-exp { font-size: 12.5px; }
+.rv-figure[data-component="scaling-laws"] .sl-lab-fit.is-set-1 { fill: var(--viz-set-1-text); }
+.rv-figure[data-component="scaling-laws"] .sl-lab-fit.is-set-2 { fill: var(--viz-set-2-text); }
+.rv-figure[data-component="scaling-laws"] .sl-lab-fit.is-set-3 { fill: var(--viz-set-3-text); }
+.rv-figure[data-component="scaling-laws"] .sl-lab-fit.is-set-4 { fill: var(--viz-set-4-text); }
+.rv-figure[data-component="scaling-laws"] .sl-lab-fit.is-set-5 { fill: var(--viz-set-5-text); }
+
+/* HTML text in a set's hue (tooltip title, key) */
+.rv-figure[data-component="scaling-laws"] .sl-t-set-1 { color: var(--viz-set-1-text); }
+.rv-figure[data-component="scaling-laws"] .sl-t-set-2 { color: var(--viz-set-2-text); }
+.rv-figure[data-component="scaling-laws"] .sl-t-set-3 { color: var(--viz-set-3-text); }
+.rv-figure[data-component="scaling-laws"] .sl-t-set-4 { color: var(--viz-set-4-text); }
+.rv-figure[data-component="scaling-laws"] .sl-t-set-5 { color: var(--viz-set-5-text); }
+
+.rv-figure[data-component="scaling-laws"] .sl-tip { white-space: nowrap; max-width: none; }
+.rv-figure[data-component="scaling-laws"] .sl-tip > div > div + div { color: var(--viz-ink); }
+
+/* ---- key (narrow screens) ---------------------------------------------- */
+.rv-figure[data-component="scaling-laws"] .sl-key {
+  list-style: none; margin: 10px 0 0; padding: 0 0 0 4px;
+  display: grid; grid-template-columns: 1fr; gap: 5px; align-content: start;
+  font-size: var(--viz-fs-name);
+}
+.rv-figure[data-component="scaling-laws"] .sl-key li {
+  display: flex; align-items: center; gap: 8px; margin: 0; padding: 0; line-height: 1.3;
+  transition: opacity var(--viz-dur-hover) var(--viz-ease-in);
+}
+.rv-figure[data-component="scaling-laws"] .sl-key li.is-dimmed { opacity: 0.3 !important; }
+.rv-figure[data-component="scaling-laws"] .sl-key-sw { flex: none; overflow: visible; }
+.rv-figure[data-component="scaling-laws"] .sl-key-name { font-weight: var(--viz-w-regular); }
+.rv-figure[data-component="scaling-laws"] .sl-key-fit { font-size: var(--viz-fs-note); margin-left: auto; padding: 0 3px 0 10px; white-space: nowrap; }
+.rv-figure[data-component="scaling-laws"] .sl-key-fit i { font-style: italic; }
+.rv-figure[data-component="scaling-laws"] .sl-key-fit sup { font-size: 0.78em; line-height: 0; }
+
+.rv-figure[data-component="scaling-laws"] .sl-sr {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap; margin: -1px; padding: 0; border: 0;
+}
+
+@media (max-width: 600px) {
+  .rv-figure[data-component="scaling-laws"] .sl-nulls { margin-left: 0; }
+}
+
+/* bigger type for this figure (JS measures labels with the same sizes: FIG_FS in scaling-laws.js) */
+.rv-figure[data-component="scaling-laws"] {
+  --viz-fs-tick: 16px; --viz-fs-label: 18px; --viz-fs-name: 17px; --viz-fs-note: 16px;
+  --viz-fs-ui: 15px; --viz-fs-tooltip: 15px;
+}
+@media (max-width: 640px) {
+  .rv-figure[data-component="scaling-laws"] { --viz-fs-ui: 13px; }
+}

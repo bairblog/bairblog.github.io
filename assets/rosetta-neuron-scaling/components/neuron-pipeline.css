@@ -1,0 +1,97 @@
+/* neuron-pipeline: scoped styles. Neutral diagram; red marks "the neuron" and
+   the cross-model correlation (as in the paper schematic); activation cells
+   use a fixed viridis-like ramp that reads on light and dark grounds. */
+.rv-figure[data-component="neuron-pipeline"] {
+  --np-sky: #a9d8f5; --np-leaf: #7bab57; --np-trunk: #8a5a3c; --np-sun: #f7c94b; --np-rock: #8d84a3; --np-snow: #f2f0f7;
+  --np-att: #f8d79a; --np-w: #9fd5f7; --np-red: #d62f2f; --np-wire: var(--viz-ink, #111);
+}
+[data-theme="dark"] .rv-figure[data-component="neuron-pipeline"] {
+  --np-sky: #4f7d9c; --np-leaf: #5f8c44; --np-trunk: #7a5038; --np-sun: #e0b73f; --np-rock: #7c7392; --np-snow: #d8d4e6;
+  --np-att: #8a6a2e; --np-w: #3d7ea8; --np-red: #ff6b6b; --np-wire: var(--viz-ink, #eee);
+}
+.rv-figure[data-component="neuron-pipeline"] > .rv-stage { background: var(--viz-page, transparent); }
+
+/* controls (same pattern as Figure 4) */
+.np-root .np-controls { justify-content: space-between; gap: 8px 12px; margin-bottom: 6px; }
+.np-root .np-seg button { padding: 5px 13px; white-space: nowrap; }
+/* small screens: numbers only, plus the current step's name */
+@media (max-width: 640px) {
+  .np-root .np-seg button { padding: 5px 11px; }
+  .np-root .np-seg button:not([aria-pressed="true"]) .np-name { display: none; }
+  .np-root .np-seg button:not([aria-pressed="true"]) .np-num { opacity: 0.8; }
+}
+.np-root .np-num { font-variant-numeric: tabular-nums; opacity: 0.55; margin-right: 1px; }
+.np-root .np-seg button[aria-pressed="true"] .np-num { opacity: 0.75; }
+.np-root .np-nav { display: inline-flex; gap: 6px; }
+.np-root .np-icon { width: 34px; height: 32px; padding: 0; display: inline-flex; align-items: center; justify-content: center; }
+.np-root .np-icon svg { display: block; }
+.np-root .np-replay { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; min-height: 32px; }
+.np-root .np-replay[hidden] { display: none; }
+.np-root .np-icon:disabled { opacity: 0.35; cursor: default; }
+
+/* stage */
+.np-root .np-svg { display: block; overflow: hidden; }
+.np-root .np-t { font-family: var(--viz-font-sans); fill: var(--viz-ink); }
+.np-root .np-strong { font-weight: 600; }
+.np-root .np-title { font-weight: 800; letter-spacing: -0.005em; }
+.np-root .np-muted { fill: var(--viz-ink-2); }
+.np-root .np-axis { fill: var(--viz-ink-2); font-style: italic; }
+.np-root .np-axis-line { stroke: var(--viz-ink-2); stroke-width: 1; stroke-dasharray: 3 3; opacity: 0.8; }
+.np-root .np-head-axis { fill: var(--viz-ink-2); }
+.np-root .np-mono { font-family: var(--viz-font-mono); }
+.np-root .np-red { fill: var(--np-red); }
+/* neuron labels sit over the faded cells: bold, with a page-coloured halo */
+.np-root .np-hl-lab { font-weight: 700; paint-order: stroke; stroke: var(--viz-page, #fff); stroke-width: 3.5px; stroke-linejoin: round; text-rendering: geometricPrecision; }
+/* moved as one layer while gliding, so its letters never snap to pixels individually */
+.np-root .np-hl-lab-g { will-change: transform; }
+.np-root .np-math .np-sub { font-style: normal; }
+.np-root .np-math { font-family: "KaTeX_Main", "Times New Roman", serif; font-style: italic; fill: var(--viz-ink); }
+
+.np-root .np-sky { fill: var(--np-sky); }
+.np-root .np-leaf { fill: var(--np-leaf); stroke: #2f3d28; stroke-width: 2; stroke-linejoin: round; }
+.np-root .np-trunk { fill: var(--np-trunk); stroke: #2f3d28; stroke-width: 2; }
+.np-root .np-sun { fill: var(--np-sun); stroke: #3a3020; stroke-width: 2; }
+.np-root .np-ray { stroke: #3a3020; stroke-width: 2.4; stroke-linecap: round; }
+.np-root .np-rock { fill: var(--np-rock); stroke: #2e2a38; stroke-width: 2; stroke-linejoin: round; }
+.np-root .np-snow { fill: var(--np-snow); }
+.np-root .np-chip { fill: var(--viz-chip-fill, #f5f5f5); stroke: var(--viz-ink-2); stroke-width: 1.2; }
+.np-root .np-divider { stroke: var(--viz-rule, #ddd); stroke-width: 2.5; stroke-dasharray: 6 7; }
+.np-root .np-in-arrow { stroke: var(--viz-rule, #d4d4d4); stroke-width: 5; }
+.np-root .np-head-grey { fill: var(--viz-rule, #d4d4d4); }
+.np-root .np-head { fill: var(--np-wire); }
+.np-root .np-head-red { fill: var(--np-red); }
+
+.np-root .np-res { stroke: var(--np-wire); stroke-width: 2.6; }
+.np-root .np-wire { stroke: var(--np-wire); stroke-width: 2; }
+.np-root .np-att { fill: var(--np-att); }
+.np-root .np-w { fill: var(--np-w); }
+.np-root .np-cell { stroke: rgba(0, 0, 0, 0.12); stroke-width: 0.6; transition: opacity 0.32s ease, fill-opacity 0.3s ease; }
+.np-root .np-hl { fill: none; stroke: var(--np-red); stroke-width: 2.4; stroke-linejoin: round; transition: opacity 0.32s ease; }
+.np-root .np-link { stroke: var(--np-red); stroke-width: 2.4; }
+.np-root .np-bar { stroke: rgba(0, 0, 0, 0.18); stroke-width: 0.8; }
+.np-root .np-cbar { stroke: rgba(0, 0, 0, 0.18); stroke-width: 0.8; }
+[data-theme="dark"] .np-root .np-bar, [data-theme="dark"] .np-root .np-cbar { stroke: rgba(255, 255, 255, 0.25); }
+.np-root .np-base { stroke: var(--viz-ink-2); stroke-width: 1; }
+.np-root .np-tick { font-variant-numeric: tabular-nums; }
+
+/* step visibility (set by JS): fade + small rise; delays staged per element */
+/* fade only: Chrome also transitions SVG transform attributes, which made moving labels lag behind their boxes */
+.np-root .np-el { opacity: 0; transition: opacity 0.32s ease; }
+.np-root .np-el.is-on { opacity: 1; }
+/* only the step-1 embedding cells pop in; everything else just fades */
+.np-root .np-emb.np-el { transform-box: fill-box; transform-origin: center; transform: scale(0.6); transition: opacity 0.32s ease, transform 0.32s ease; }
+.np-root .np-emb.np-el.is-on { transform: none; }
+/* the residual stream draws left to right */
+.np-root .np-res.np-draw { stroke-dasharray: 520; stroke-dashoffset: 520; transition: opacity 0.2s ease, stroke-dashoffset 0.75s ease; }
+.np-root .np-res.np-draw.is-on { stroke-dashoffset: 0; }
+
+/* step 3+: dim every hidden cell except the chosen neuron's */
+.np-root.np-focus .np-model-A .np-hid.is-on:not(.np-on) { opacity: 0.28; }
+.np-root.np-compare .np-model-B .np-hid.is-on:not(.np-on) { opacity: 0.28; }
+/* during the comparison sweep, B's cells switch quickly so the lit neuron keeps pace with the box */
+.np-root.np-compare .np-model-B .np-hid { transition: opacity 0.15s ease; }
+.np-root .np-hl, .np-root .np-link { transition: opacity 0.32s ease; }
+
+@media (prefers-reduced-motion: reduce) {
+  .np-root .np-el, .np-root .np-cell, .np-root .np-res.np-draw { transition: none !important; }
+}

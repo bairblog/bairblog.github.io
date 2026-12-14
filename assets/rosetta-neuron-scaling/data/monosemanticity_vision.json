@@ -1,0 +1,189 @@
+{
+ "judge": "GPT-5.4, top-20 activating images + activation maps per neuron; 5 trials x 100 neurons; 95% CI",
+ "openclip": {
+  "figure": "6b",
+  "models": [
+   "OpenCLIP ViT-B/16",
+   "ViT-L/14",
+   "ViT-H/14",
+   "ViT-bigG/14",
+   "EVA-02-CLIP-E/14"
+  ],
+  "x": [
+   36864,
+   98304,
+   163840,
+   393216,
+   983040
+  ],
+  "rosetta": {
+   "rate": [
+    0.31,
+    0.363,
+    0.367,
+    0.518,
+    0.645
+   ],
+   "ci95_half": [
+    0.043,
+    0.057,
+    0.054,
+    0.071,
+    0.084
+   ]
+  },
+  "non_rosetta": {
+   "rate": [
+    0.225,
+    0.165,
+    0.191,
+    0.165,
+    0.09
+   ],
+   "ci95_half": [
+    0.05,
+    0.053,
+    0.092,
+    0.072,
+    0.091
+   ]
+  }
+ },
+ "dinov2": {
+  "figure": "Fig 39 (left)",
+  "models": [
+   "DINOv2 ViT-B/14",
+   "ViT-L/14",
+   "ViT-g/14"
+  ],
+  "x": [
+   36864,
+   98304,
+   163840
+  ],
+  "rosetta": {
+   "rate": [
+    0.377,
+    0.402,
+    0.51
+   ],
+   "ci95_half": [
+    0.07,
+    0.076,
+    0.084
+   ]
+  },
+  "non_rosetta": {
+   "rate": [
+    0.298,
+    0.215,
+    0.155
+   ],
+   "ci95_half": [
+    0.059,
+    0.065,
+    0.079
+   ]
+  }
+ },
+ "diffusion": {
+  "figure": "Fig 39 (right)",
+  "models": [
+   "pMF DiT-B/16",
+   "DiT-L/16",
+   "DiT-H/16"
+  ],
+  "x": [
+   32768,
+   87360,
+   163968
+  ],
+  "rosetta": {
+   "rate": [
+    0.357,
+    0.442,
+    0.48
+   ],
+   "ci95_half": [
+    0.09,
+    0.11,
+    0.094
+   ]
+  },
+  "non_rosetta": {
+   "rate": [
+    0.208,
+    0.095,
+    0.085
+   ],
+   "ci95_half": [
+    0.089,
+    0.075,
+    0.069
+   ]
+  }
+ },
+ "topk_sensitivity": {
+  "figure": "Fig 38",
+  "k": [
+   2,
+   5,
+   10,
+   15,
+   20,
+   50
+  ],
+  "rosetta": [
+   0.64,
+   0.52,
+   0.4,
+   0.35,
+   0.29,
+   0.27
+  ],
+  "non_rosetta": [
+   0.45,
+   0.295,
+   0.275,
+   0.215,
+   0.2,
+   0.17
+  ]
+ },
+ "judge_validation_table": {
+  "table": "Table 7",
+  "setup": "OpenCLIP ViT-B/16; 20-image composite, predict 5 positives among 10 held-out images; 5 runs x 100 neurons; 95% CI",
+  "rows": [
+   {
+    "model": "VLM-as-a-Judge",
+    "accuracy": [
+     0.792,
+     0.032
+    ],
+    "recall": [
+     0.698,
+     0.038
+    ],
+    "f1": [
+     0.764,
+     0.037
+    ]
+   },
+   {
+    "model": "Chance (expected)",
+    "accuracy": [
+     0.5,
+     null
+    ],
+    "recall": [
+     0.5,
+     null
+    ],
+    "f1": [
+     0.487,
+     null
+    ]
+   }
+  ]
+ }
+}

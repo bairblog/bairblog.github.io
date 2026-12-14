@@ -1,0 +1,7 @@
+{%- assign is_unpublished = false -%}
+{%- assign published_flag = include.post.published | append: "" | downcase -%}
+{%- assign draft_label = include.post.draft_label | strip | downcase -%}
+{%- assign post_tags = include.post.tags | join: " " | downcase | split: " " -%}
+{%- if published_flag == "false" or draft_label == "unpublished" or post_tags contains "unpublished" -%}
+  {%- assign is_unpublished = true -%}
+{%- endif -%}

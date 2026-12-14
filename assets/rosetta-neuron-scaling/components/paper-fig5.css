@@ -1,0 +1,44 @@
+/* paper-fig5: the paper's Figure 5 on a white card (light and dark), quiet controls below. */
+.rv-figure[data-component="paper-fig5"] .pf5-card {
+  background: #ffffff;            /* the paper figure's own background, in both themes */
+  border-radius: 10px;
+  padding: clamp(4px, 1.6%, 14px) clamp(4px, 1.6%, 16px);
+  box-shadow: 0 0 0 1px var(--viz-rule, #e5e5e5);
+}
+[data-theme="dark"] .rv-figure[data-component="paper-fig5"] .pf5-card { box-shadow: none; }
+.rv-figure[data-component="paper-fig5"] .pf5-card svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+.rv-figure[data-component="paper-fig5"] .pf5-controls {
+  margin: 10px 0 4px;
+  gap: 8px 10px;
+}
+.rv-figure[data-component="paper-fig5"] .pf5-seg-label {
+  margin-left: 8px;
+  color: var(--viz-ink-2, #525252);
+}
+.rv-figure[data-component="paper-fig5"] .pf5-replay[hidden] + .pf5-seg-label { margin-left: 0; }
+.rv-figure[data-component="paper-fig5"] .pf5-sr {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+}
+
+/* concept readout (hover / tap a bar) */
+.rv-figure[data-component="paper-fig5"] .pf5-hits rect { cursor: pointer; }
+.rv-figure[data-component="paper-fig5"] .pf5-concept {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px;
+  min-height: 1.9em; margin: 10px 2px 0; font-family: var(--viz-font-sans);
+  font-size: 15px; line-height: 1.5; color: var(--viz-ink-2, #525252);
+}
+.rv-figure[data-component="paper-fig5"] .pf5-concept.is-on { color: var(--viz-ink, #171717); }
+.rv-figure[data-component="paper-fig5"] .pf5-c-rank { font-weight: 600; font-variant-numeric: tabular-nums; }
+.rv-figure[data-component="paper-fig5"] .pf5-c-reg {
+  font-size: 0.86em; padding: 0 9px; border-radius: 999px;
+  border: 1px solid var(--reg); color: var(--reg);
+}
+@media (max-width: 560px) {
+  .rv-figure[data-component="paper-fig5"] .pf5-concept { min-height: 3.2em; align-content: flex-start; font-size: 14px; }
+}

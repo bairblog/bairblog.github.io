@@ -1,3 +1,11 @@
+<!-- master is the working and GitHub Pages staging branch. -->
+
+`master` contains the staging site and is the working branch. Push site updates
+with `git push origin master`. The `test` branch is available for experiments;
+the workflow builds both branches but deploys only `master`. Production releases
+continue to use the separate `production` branch.
+
+
 # BAIR Blog Instructions
 
 This is the repository for the BAIR blog, located at `bair.berkeley.edu/blog/`.
@@ -19,6 +27,42 @@ Contents:
     - [Setting Permissions](#setting-permissions)
 - [References](#references)
 
+
+## Rosetta candidate
+
+The Rosetta Neuron scaling post uses December 16, 2026 at 9 AM Pacific as an internal sorting date; publication is unapproved.
+It is `published: false` until release. GitHub Pages previews unpublished posts
+from `master`; locally use `bundle exec jekyll serve --unpublished`.
+Production builds use `_config.yml,_config.production.yml` and exclude drafts
+and future posts. At release, set this post to `published: true`, build with the
+production override, and deploy. A post date alone does not schedule a server upload.
+
+### Unapproved candidate files and staging order
+
+All six candidates remain in `_posts/` as Markdown files, with the common
+placeholder prefix `2099-12-31-unapproved-`, for example
+`_posts/2099-12-31-unapproved-supermimic.md`. This is a valid but deliberately
+far-future filename date, not a publication commitment. Invalid prefixes like
+`12-99-99` would not work in `_posts/`. The visible marker is exactly `unpublished` in bright red, shown once per candidate
+on the homepage, article, and archive.
+
+Staging uses `--unpublished`; every candidate remains `published: false` so
+production excludes it. Explicit valid `date` fields control staging order
+instead of the filename prefix. Explicit `slug` and `permalink` fields keep
+existing preview URLs and discussion keys unchanged:
+
+| Internal date (sorting only) | Candidate |
+| --- | --- |
+| 2026-12-14 | SuperMimic |
+| 2026-12-16 | Rosetta Neuron scaling |
+| 2026-12-18 | Finite Difference Flow Optimization |
+| 2026-12-21 | Hardening Neural Networks for Space |
+| 2026-12-23 | Agent Plasticity |
+| 2026-12-28 | Learning Continually from Inference Compute |
+
+At approval, rename the file with its real date prefix, update `date`, remove
+`draft_label` and `display_date`, and set `published: true`. Review `permalink`
+if the public URL should change with the publication date.
 
 ## Global typography
 
@@ -194,20 +238,19 @@ should have gotten confirmation from the student authors that the preview on
 - When you're ready to deploy, do `git checkout production` and then `git merge
   master` to get the production branch updated. However ...
 
-- ... that production branch has specific `baseurls` and `urls` that shouldn't
-  change in `_config.yml`. This will be different from the master branch, so watch out!  The
-  master branch uses:
+- Production uses the explicit `_config.production.yml` override. Keep staging
+  defaults in `_config.yml`; do not edit them when merging. The staging config uses:
 
   ```
   baseurl:     ""
   url:         "https://bairblog.github.io/"
   ```
 
-  But the production branch needs to use:
+  The production override uses:
 
   ```
   baseurl:     "/blog"
-  url:         "http://bair.berkeley.edu"
+  url:         "https://bair.berkeley.edu"
   ```
 
 - Comments: every post ends with a Discussion block
@@ -224,9 +267,9 @@ should have gotten confirmation from the student authors that the preview on
   - Disqus is no longer used. `show_comments` in a post's front matter has no
     effect.
 
-- Make posts invisible (by setting `visible: False`) until we are ready for them
-  to be pushed live. This isn't a problem if it's the master branch, but if it's
-  production, and we copy things over, then people will see future posts ...
+- Keep unreleased posts `published: false`. They can safely remain on the
+  production branch: the production visibility guard removes them from builds.
+  `visible: false` only controls listings and is not a publication safeguard.
 
 - Once things have been [deployed to the server](#push-to-the-server), you're
   not done! You have to change permissions of any file you may have created. For
@@ -239,9 +282,8 @@ should have gotten confirmation from the student authors that the preview on
 
   See the [corresponding subsection on setting permissions](#setting-permissions).
 
-- For the next post, switch back to the master branch and merge production
-  there. You will need to update `_config.yml` again. Unfortunately I don't know
-  of a better way around it.
+- For the next post, switch back to `master` and merge production. Keep the
+  staging defaults and use the production override for server builds.
 
 **TODO add instructions on how to manage potential merging issues?**
 
@@ -258,7 +300,7 @@ However, if you want to get this actually deployed online, you need to run it in
 **production mode**:
 
 ```
-JEKYLL_ENV=production bundle exec jekyll serve
+JEKYLL_ENV=production bundle exec jekyll serve --config _config.yml,_config.production.yml
 ```
 
 This should *still* generate an appropriate blog for you to preview *locally* at
@@ -341,3 +383,54 @@ version][9].
 [7]:https://jekyllrb.com/docs/installation/
 [8]:https://jekyllrb.com/docs/installation/
 [9]:https://bundler.io/blog/2019/01/04/an-update-on-the-bundler-2-release.html
+
+### Author affiliations and contribution notes
+
+Use the shared FrontierCS-style credit block when the source supplies affiliations.
+Keep author profile links in `author`; append a numbered marker to each author
+whose affiliation is known, for example:
+
+```yaml
+author: '<a href="https://example.com/">Author Name</a><sup class="author-affiliation-mark">1</sup>'
+author_short: '<a href="https://example.com/">Author Name</a>'
+affiliation_list:
+  - id: "1"
+    name: UC Berkeley
+  - id: "2"
+    name: Princeton University
+author_notes:
+  - symbol: "*"
+    text: Equal contribution
+  - symbol: "†"
+    text: Correspondence
+```
+
+Use the same IDs beside names and in `affiliation_list`; multiple affiliations
+can use a marker such as `1,2`. Keep contribution symbols beside the applicable
+authors and include only the corresponding notes. `author_short` keeps markers
+off homepage cards. An institution shared by all authors can omit its `id` and
+use no author markers. Both lists are optional: omit unknown affiliations and
+unconfirmed contribution roles rather than inferring them. Existing HTML in
+`affiliations` remains supported for older posts. Paper-author credits can use
+the same markers in `paper_authors`.
+
+### Production visibility guard
+
+Unpublished source posts can remain on any branch. `_plugins/production_visibility.rb`
+removes them before pagination, feeds, sitemaps, and article pages are generated
+when `JEKYLL_ENV=production` or the production config's
+`deployment_environment: production` is set. Any of these marks a post unpublished:
+
+- `published: false` (the canonical release flag)
+- `tags: [unpublished]`
+- `draft_label: unpublished`
+
+The production guard overrides accidental `--unpublished`, `--drafts`, and
+`--future` flags. Staging uses `JEKYLL_ENV=staging` with `--unpublished`.
+For release, clear all unpublished markers and set the approved date. Build
+production with `make build-prod`. The Gemfile explicitly loads the guard even
+when the GitHub Pages gem enables safe mode; retain that require and use
+`bundle exec` for builds.
+This controls generated output, not source visibility or separately uploaded assets.
+
+Verify the guard with `bundle exec ruby tools/check_production_visibility.rb`.

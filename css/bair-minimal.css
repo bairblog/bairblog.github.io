@@ -1330,6 +1330,7 @@ html {
   color: var(--bm-faint);
 }
 .post-content .post-disclosure p:last-child { margin-bottom: 0; }
+.post-content .post-disclosure .post-disclosure__subtitle { margin-top: 16px; }
 .post-content .post-disclosure a {
   color: var(--bm-muted);
   text-decoration: underline;
@@ -1368,6 +1369,17 @@ html {
 .post-content .post-refs {
   margin: 48px 0 0;
   border-top: 1px solid var(--bm-rule);
+}
+
+/* Generated notes share the reference disclosure's spacing and divider. */
+.post-content .post-refs + .post-notes {
+  margin-top: 0;
+}
+
+.post-content .post-notes > .footnotes {
+  margin: 0;
+  padding: 0;
+  border: 0;
 }
 
 .post-content .post-refs > summary {
@@ -1509,3 +1521,16 @@ body .post-refs-card a:hover { color: var(--bm-accent) !important; }
 #main-content .author-expand__all { display: block; max-width: 46em; line-height: 1.6; }
 #main-content .author-expand:not([open]) .author-expand__all { display: none; }
 #main-content .author-expand::details-content { display: inline; }
+
+/* Editorial staging markers use labels, never invalid publication dates. */
+.post-draft-label { display: block; margin-bottom: .6rem; font-size: .9rem; line-height: 1.4; font-weight: 600; color: #e00000; letter-spacing: .02em; }
+
+.post-draft-label--inline { display: inline; margin: 0; }
+
+/* Shared author credits, following the FrontierCS affiliation layout. */
+.post-header .post-author { display: inline-block; }
+.post-header .post-affiliation-list,
+.post-header .post-author-notes { display: flex; flex-wrap: wrap; gap: .2em 1.1em; }
+.post-header .post-affiliation { max-width: 100%; }
+.post-header .post-author-notes { margin-top: .35em; }
+.post-header .author-affiliation-mark { color: var(--bm-muted); }

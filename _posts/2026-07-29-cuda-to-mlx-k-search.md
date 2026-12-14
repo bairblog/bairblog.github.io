@@ -3,7 +3,11 @@ layout: post
 title: "From CUDA to MLX: How K-Search Brings Decades of Kernel Expertise to Apple Silicon"
 date: 2026-07-29 09:00:00
 author: "<a href=\"https://shiyicao.com/\">Shiyi Cao</a><sup class=\"author-affiliation-mark\">1</sup>, <a href=\"https://github.com/Gal-bloch\">Gal Bloch</a><sup class=\"author-affiliation-mark\">2</sup>, <a href=\"https://www.linkedin.com/in/assaf-toledo-a3608b27\">Assaf Toledo</a><sup class=\"author-affiliation-mark\">2</sup>, <a href=\"https://research.ibm.com/people/michael-factor\">Michael Factor</a><sup class=\"author-affiliation-mark\">2</sup>, <a href=\"https://www.linkedin.com/in/gil-vernik-1a50a316\">Gil Vernik</a><sup class=\"author-affiliation-mark\">2</sup>, and <a href=\"https://people.eecs.berkeley.edu/~jegonzal/\">Joseph E. Gonzalez</a><sup class=\"author-affiliation-mark\">1</sup>"
-affiliations: "<span class=\"author-affiliation-mark\">1</span> UC Berkeley &nbsp;&nbsp;&nbsp; <span class=\"author-affiliation-mark\">2</span> IBM Research"
+affiliation_list:
+  - id: "1"
+    name: UC Berkeley
+  - id: "2"
+    name: IBM Research
 img: https://bair.berkeley.edu/static/blog/cuda-to-mlx-k-search/cover.png
 excerpt_separator: <!--more-->
 links:

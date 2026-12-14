@@ -1,0 +1,103 @@
+{
+ "metric": "Mean excess kurtosis of vocabulary-space projections (cosine of neuron output weight with each unembedding row)",
+ "x_label": "Model size (# MLP neurons)",
+ "families": {
+  "Pythia": {
+   "paper_figure": "Figure 6a (p.8)",
+   "models": [
+    "Pythia-160M",
+    "Pythia-410M",
+    "Pythia-1.4B",
+    "Pythia-2.8B",
+    "Pythia-6.9B",
+    "Pythia-12B"
+   ],
+   "neurons": [
+    36864,
+    98304,
+    196608,
+    393216,
+    524288,
+    737280
+   ],
+   "rosetta_mean_excess_kurtosis": [
+    3.23,
+    3.5,
+    7.5,
+    10.54,
+    14.59,
+    22.0
+   ],
+   "non_rosetta_mean_excess_kurtosis": [
+    2.73,
+    0.44,
+    0.76,
+    0.8,
+    0.89,
+    0.99
+   ]
+  },
+  "OPT": {
+   "paper_figure": "Figure 28a (p.38)",
+   "models": [
+    "OPT-1.3B",
+    "OPT-2.7B",
+    "OPT-6.7B",
+    "OPT-13B",
+    "OPT-30B"
+   ],
+   "neurons": [
+    196608,
+    327680,
+    524288,
+    819200,
+    1376256
+   ],
+   "rosetta_mean_excess_kurtosis": [
+    7.3,
+    9.65,
+    12.7,
+    13.7,
+    19.5
+   ],
+   "non_rosetta_mean_excess_kurtosis": [
+    1.6,
+    1.53,
+    1.9,
+    1.5,
+    1.25
+   ]
+  },
+  "Qwen2.5": {
+   "paper_figure": "Figure 28b (p.38)",
+   "models": [
+    "Qwen2.5-1.5B",
+    "Qwen2.5-3B",
+    "Qwen2.5-7B",
+    "Qwen2.5-14B",
+    "Qwen2.5-32B"
+   ],
+   "neurons": [
+    250880,
+    396288,
+    530432,
+    663552,
+    1769472
+   ],
+   "rosetta_mean_excess_kurtosis": [
+    3.9,
+    6.2,
+    7.0,
+    8.0,
+    14.05
+   ],
+   "non_rosetta_mean_excess_kurtosis": [
+    1.3,
+    1.49,
+    1.82,
+    3.2,
+    1.8
+   ]
+  }
+ }
+}

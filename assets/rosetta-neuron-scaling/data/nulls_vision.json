@@ -1,0 +1,71 @@
+{
+ "x_label": "Model size (# MLP neurons)",
+ "x": [
+  35498.67,
+  94656.0,
+  163882.67,
+  266709.33,
+  616448.0
+ ],
+ "x_models_trained_curve": [
+  [
+   "pMF DiT-B/16",
+   "Pixio ViT-B/16",
+   "OpenCLIP ViT-B/16"
+  ],
+  [
+   "pMF DiT-L/16",
+   "Pixio ViT-L/16",
+   "OpenCLIP ViT-L/14"
+  ],
+  [
+   "pMF DiT-H/16",
+   "Pixio ViT-H/16",
+   "OpenCLIP ViT-H/14"
+  ],
+  [
+   "Sana DiT-1.6B",
+   "Pixio ViT-1B/16",
+   "OpenCLIP ViT-bigG/14"
+  ],
+  [
+   "Flux.2-Klein-DiT-4B",
+   "Pixio ViT-5B/16",
+   "OpenCLIP EVA-02-CLIP-E/14"
+  ]
+ ],
+ "random_init": {
+  "mean": [
+   3.7,
+   2.5,
+   1.9,
+   2.1,
+   0.8
+  ],
+  "ci95_half": [
+   2.47,
+   2.9,
+   1.5,
+   1.3,
+   1.7
+  ],
+  "seeds": 3
+ },
+ "input_permutation": {
+  "mean": [
+   23.7,
+   33.5,
+   20.0,
+   30.1,
+   20.8
+  ],
+  "ci95_half": [
+   8.47,
+   7.9,
+   9.5,
+   7.3,
+   15.7
+  ],
+  "permutations": 3
+ }
+}

@@ -3,11 +3,120 @@ layout:             post
 title:              "Fantastic ML Discoveries and Where to Find Them"
 date:               2026-12-05  9:00:00
 author: >-
-  Bohan Lyu*, Hengyu Fu*, Zhifei Li*, Siqiao Huang*, Jiaru Zhang*, Fang Wu*, Wenduo Cheng*, Wenkun He*, Zichen Wang*, Ji Xie*, Shuaike Shen*, Bingda Tang*, Qixin Xu*, Haozhe Jiang*, Zixuan Wang*, Xingyu Dang*, Jingxu Xie*, Zhining Zhang*, Yucheng Yang*, Haixu Wu, Kazusato Oko, Gan Luo, Ruogu Chen, Ming Liu, Jayden Teoh, Kunjun Li, Zirui Wang, Zeyun Deng, Benhao Huang, Sumanth Varambally, Salva Rühling Cachay, Kun Wang, Hantao Lou, Yihan Geng, Hermann Kumbong, Yichuan Wang, Wenhao Chai, Xingyang Li, Runhan Huang, Xiangcheng Zhang, Yanay Rosen, Xinyue Ai, Zeyuan Hu, Evan Trop, Fan Nie, Haotian Ye, Yiran Zhang, Rushi Qiang, Yunjia He, Xinghan Li, Yuetai Li, Xinyang Han, Chengshuai Shi, Yadi Cao, Ruqi Zhang, Ziran Wang, Chao Beyond Zhou*, Rose Yu, Serina Chang, Max Simchowitz, Louis-Philippe Morency, Jian Ma, Yilun Du, Kannan Ramchandran, Trevor Darrell, Pieter Abbeel, Jason D. Lee, Jose Blanchet, Jure Leskovec, Ravi Netravali, Tri Dao, Danqi Chen, Jiantao Jiao, Ion Stoica and Dawn Song
+  <span class="post-author">Bohan Lyu*<sup class="author-affiliation-mark">1</sup></span>,
+  <span class="post-author">Hengyu Fu*<sup class="author-affiliation-mark">1,2</sup></span>,
+  <span class="post-author">Zhifei Li*<sup class="author-affiliation-mark">3</sup></span>,
+  <span class="post-author">Siqiao Huang*<sup class="author-affiliation-mark">4</sup></span>,
+  <span class="post-author">Jiaru Zhang*<sup class="author-affiliation-mark">7</sup></span>,
+  <span class="post-author">Fang Wu*<sup class="author-affiliation-mark">5</sup></span>,
+  <span class="post-author">Wenduo Cheng*<sup class="author-affiliation-mark">4</sup></span>,
+  <span class="post-author">Wenkun He*<sup class="author-affiliation-mark">6</sup></span>,
+  <span class="post-author">Zichen Wang*<sup class="author-affiliation-mark">3</sup></span>,
+  <span class="post-author">Ji Xie*<sup class="author-affiliation-mark">4</sup></span>,
+  <span class="post-author">Shuaike Shen*<sup class="author-affiliation-mark">4</sup></span>,
+  <span class="post-author">Bingda Tang*<sup class="author-affiliation-mark">1</sup></span>,
+  <span class="post-author">Qixin Xu*<sup class="author-affiliation-mark">4</sup></span>,
+  <span class="post-author">Haozhe Jiang*<sup class="author-affiliation-mark">1</sup></span>,
+  <span class="post-author">Zixuan Wang*<sup class="author-affiliation-mark">1,3</sup></span>,
+  <span class="post-author">Xingyu Dang*<sup class="author-affiliation-mark">3</sup></span>,
+  <span class="post-author">Jingxu Xie*<sup class="author-affiliation-mark">1</sup></span>,
+  <span class="post-author">Zhining Zhang*<sup class="author-affiliation-mark">1</sup></span>,
+  <span class="post-author">Yucheng Yang*<sup class="author-affiliation-mark">5</sup></span>,
+  <span class="post-author">Haixu Wu<sup class="author-affiliation-mark">6</sup></span>,
+  <span class="post-author">Kazusato Oko<sup class="author-affiliation-mark">1</sup></span>,
+  <span class="post-author">Gan Luo<sup class="author-affiliation-mark">5</sup></span>,
+  <span class="post-author">Ruogu Chen<sup class="author-affiliation-mark">8</sup></span>,
+  <span class="post-author">Ming Liu<sup class="author-affiliation-mark">1</sup></span>,
+  <span class="post-author">Jayden Teoh<sup class="author-affiliation-mark">6</sup></span>,
+  <span class="post-author">Kunjun Li<sup class="author-affiliation-mark">1</sup></span>,
+  <span class="post-author">Zirui Wang<sup class="author-affiliation-mark">1</sup></span>,
+  <span class="post-author">Zeyun Deng<sup class="author-affiliation-mark">7</sup></span>,
+  <span class="post-author">Benhao Huang<sup class="author-affiliation-mark">4</sup></span>,
+  <span class="post-author">Sumanth Varambally<sup class="author-affiliation-mark">9</sup></span>,
+  <span class="post-author">Salva Rühling Cachay<sup class="author-affiliation-mark">9</sup></span>,
+  <span class="post-author">Kun Wang<sup class="author-affiliation-mark">3</sup></span>,
+  <span class="post-author">Hantao Lou<sup class="author-affiliation-mark">1</sup></span>,
+  <span class="post-author">Yihan Geng<sup class="author-affiliation-mark">1</sup></span>,
+  <span class="post-author">Hermann Kumbong<sup class="author-affiliation-mark">5</sup></span>,
+  <span class="post-author">Yichuan Wang<sup class="author-affiliation-mark">1</sup></span>,
+  <span class="post-author">Wenhao Chai<sup class="author-affiliation-mark">3</sup></span>,
+  <span class="post-author">Xingyang Li<sup class="author-affiliation-mark">6</sup></span>,
+  <span class="post-author">Runhan Huang<sup class="author-affiliation-mark">12</sup></span>,
+  <span class="post-author">Xiangcheng Zhang<sup class="author-affiliation-mark">12</sup></span>,
+  <span class="post-author">Yanay Rosen<sup class="author-affiliation-mark">5</sup></span>,
+  <span class="post-author">Xinyue Ai<sup class="author-affiliation-mark">10</sup></span>,
+  <span class="post-author">Zeyuan Hu<sup class="author-affiliation-mark">2</sup></span>,
+  <span class="post-author">Evan Trop<sup class="author-affiliation-mark">4</sup></span>,
+  <span class="post-author">Fan Nie<sup class="author-affiliation-mark">5</sup></span>,
+  <span class="post-author">Haotian Ye<sup class="author-affiliation-mark">5</sup></span>,
+  <span class="post-author">Yiran Zhang<sup class="author-affiliation-mark">1</sup></span>,
+  <span class="post-author">Rushi Qiang<sup class="author-affiliation-mark">11</sup></span>,
+  <span class="post-author">Yunjia He<sup class="author-affiliation-mark">13</sup></span>,
+  <span class="post-author">Xinghan Li<sup class="author-affiliation-mark">14</sup></span>,
+  <span class="post-author">Yuetai Li<sup class="author-affiliation-mark">14</sup></span>,
+  <span class="post-author">Xinyang Han<sup class="author-affiliation-mark">1</sup></span>,
+  <span class="post-author">Chengshuai Shi<sup class="author-affiliation-mark">3</sup></span>,
+  <span class="post-author">Yadi Cao<sup class="author-affiliation-mark">15</sup></span>,
+  <span class="post-author">Ruqi Zhang<sup class="author-affiliation-mark">7</sup></span>,
+  <span class="post-author">Ziran Wang<sup class="author-affiliation-mark">7</sup></span>,
+  <span class="post-author">Chao Beyond Zhou*<sup class="author-affiliation-mark">16</sup></span>,
+  <span class="post-author">Rose Yu<sup class="author-affiliation-mark">9</sup></span>,
+  <span class="post-author">Serina Chang<sup class="author-affiliation-mark">1</sup></span>,
+  <span class="post-author">Max Simchowitz<sup class="author-affiliation-mark">4</sup></span>,
+  <span class="post-author">Louis-Philippe Morency<sup class="author-affiliation-mark">4</sup></span>,
+  <span class="post-author">Jian Ma<sup class="author-affiliation-mark">4</sup></span>,
+  <span class="post-author">Yilun Du<sup class="author-affiliation-mark">12</sup></span>,
+  <span class="post-author">Kannan Ramchandran<sup class="author-affiliation-mark">1</sup></span>,
+  <span class="post-author">Trevor Darrell<sup class="author-affiliation-mark">1</sup></span>,
+  <span class="post-author">Pieter Abbeel<sup class="author-affiliation-mark">1</sup></span>,
+  <span class="post-author">Jason D. Lee<sup class="author-affiliation-mark">1</sup></span>,
+  <span class="post-author">Jose Blanchet<sup class="author-affiliation-mark">5</sup></span>,
+  <span class="post-author">Jure Leskovec<sup class="author-affiliation-mark">5</sup></span>,
+  <span class="post-author">Ravi Netravali<sup class="author-affiliation-mark">3</sup></span>,
+  <span class="post-author">Tri Dao<sup class="author-affiliation-mark">3</sup></span>,
+  <span class="post-author">Danqi Chen<sup class="author-affiliation-mark">3</sup></span>,
+  <span class="post-author">Jiantao Jiao<sup class="author-affiliation-mark">1,2</sup></span>,
+  <span class="post-author">Ion Stoica<sup class="author-affiliation-mark">1</sup></span> and
+  <span class="post-author">Dawn Song<sup class="author-affiliation-mark">1</sup></span>
 author_short:       'Bohan Lyu, Hengyu Fu, Zhifei Li, Siqiao Huang, Jiaru Zhang, <span class="author-expand__more">…</span>, Tri Dao, Danqi Chen, Jiantao Jiao, Ion Stoica and Dawn Song'
 author_expand:      true
-affiliations: >-
-  <span class="fcs2-legend">* Core contributors</span>
+affiliation_source: https://arxiv.org/html/2612.03329v1
+affiliation_list:
+  - id: "1"
+    name: "University of California, Berkeley"
+  - id: "2"
+    name: "NVIDIA"
+  - id: "3"
+    name: "Princeton University"
+  - id: "4"
+    name: "Carnegie Mellon University"
+  - id: "5"
+    name: "Stanford University"
+  - id: "6"
+    name: "Massachusetts Institute of Technology"
+  - id: "7"
+    name: "Purdue University"
+  - id: "8"
+    name: "University of Alberta"
+  - id: "9"
+    name: "University of California, San Diego"
+  - id: "10"
+    name: "University of Pennsylvania"
+  - id: "11"
+    name: "Georgia Institute of Technology"
+  - id: "12"
+    name: "Harvard University"
+  - id: "13"
+    name: "Kulta AI"
+  - id: "14"
+    name: "University of Washington"
+  - id: "15"
+    name: "University of Central Florida"
+  - id: "16"
+    name: "Meta"
+author_notes:
+  - symbol: "*"
+    text: Core contributors
 img:                https://bair.berkeley.edu/static/blog/fantasticml/teaser.jpg
 card_img:           https://bair.berkeley.edu/static/blog/fantasticml/social-card.jpg
 home_card:          true
