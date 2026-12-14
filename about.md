@@ -29,9 +29,9 @@ once every two weeks.
     <div class="editor-meta"><span class="editor-role">Editor</span> <a class="editor-x" href="https://x.com/addikala" aria-label="Addison Kalanther on X">𝕏</a></div>
   </div>
   <div class="editor-card" role="listitem">
-    <img class="editor-photo" src="https://bair.berkeley.edu/static/blog/editors/ishan-gaur.jpg" alt="Portrait of Ishan Gaur" width="80" height="80" loading="lazy">
-    <div class="editor-name"><a href="https://ishan-gaur.github.io/">Ishan Gaur</a></div>
-    <div class="editor-meta"><span class="editor-role">Editor</span> <a class="editor-x" href="https://x.com/ishan__gaur" aria-label="Ishan Gaur on X">𝕏</a></div>
+    <img class="editor-photo" src="https://bair.berkeley.edu/static/blog/editors/zeyu-yun.jpg" alt="Portrait of Zeyu Yun" width="80" height="80" loading="lazy">
+    <div class="editor-name"><a href="https://zeyuyun1.github.io/">Zeyu Yun</a></div>
+    <div class="editor-meta"><span class="editor-role">Editor</span></div>
   </div>
 </div>
 
@@ -69,11 +69,6 @@ once every two weeks.
     <img class="editor-photo" src="https://bair.berkeley.edu/static/blog/editors/simeon-adebola.jpg" alt="Portrait of Simeon Adebola" width="80" height="80" loading="lazy">
     <div class="editor-name"><a href="https://simeonoa.github.io/">Simeon Adebola</a></div>
     <div class="editor-meta"><a class="editor-x" href="https://x.com/funmilore" aria-label="Simeon Adebola on X">𝕏</a></div>
-  </div>
-  <div class="editor-card" role="listitem">
-    <img class="editor-photo" src="https://bair.berkeley.edu/static/blog/editors/ishan-gaur.jpg" alt="Portrait of Ishan Gaur" width="80" height="80" loading="lazy">
-    <div class="editor-name"><a href="https://ishan-gaur.github.io/">Ishan Gaur</a></div>
-    <div class="editor-meta"><a class="editor-x" href="https://x.com/ishan__gaur" aria-label="Ishan Gaur on X">𝕏</a></div>
   </div>
 </div>
 
