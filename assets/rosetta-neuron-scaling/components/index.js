@@ -15,14 +15,12 @@
  * change ('theme') and on width change ('resize'). See README.md here and
  * AUTHORING.md for the full contract.
  *
- * Keep images same-origin for canvas pixel reads and SVG fetches in previews.
+ * Use the BAIR static host for article images on every deployment.
  */
 
 const COMPONENTS_URL = new URL("./", import.meta.url);      // .../static/rosetta/components/
 const ROSETTA_URL    = new URL("../", import.meta.url);     // .../static/rosetta/
-const IMAGE_BASE = ROSETTA_URL.origin === "https://bair.berkeley.edu"
-  ? "https://bair.berkeley.edu/static/blog/rosetta-neuron-scaling/"
-  : ROSETTA_URL;
+const IMAGE_BASE = "https://bair.berkeley.edu/static/blog/rosetta-neuron-scaling/";
 const DATA_URL       = new URL("data/", ROSETTA_URL);       // .../static/rosetta/data/
 const D3_URL         = new URL("vendor/d3.v7.9.0.min.js", ROSETTA_URL);
 const NAME_RE        = /^[a-z0-9][a-z0-9-]*$/;

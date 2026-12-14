@@ -69,6 +69,13 @@ exclude:
   - server_push.sh
   - _config.production.yml
   - tools/
+  # Release media is served directly from https://bair.berkeley.edu/static/blog/.
+  - assets/bair-at-cdc-2026/
+  - assets/fdfo/
+  - assets/rosetta-neuron-scaling/img/
+  - assets/rosetta-neuron-scaling/thumbnail.png
+  - assets/rosetta-neuron-scaling/og-image.png
+  - assets/rosetta-neuron-scaling/teaser.png
 markdown:     kramdown
 redcarpet:
   extensions: ['smart', 'tables', 'with_toc_data']

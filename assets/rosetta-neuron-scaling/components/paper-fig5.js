@@ -69,14 +69,23 @@ const lerp = (a, b, p) => a + (b - a) * p;
 const num = (el, a) => parseFloat(el.getAttribute(a));
 
 export default async function mount(stage, ctx) {
-  const res = await fetch(ctx.asset("img/paper-fig5/fig5.svg"));
-  if (!res.ok) throw new Error(`HTTP ${res.status} for fig5.svg`);
-  const svgText = await res.text();
-
+  const url = ctx.asset("img/paper-fig5/fig5.svg");
   const card = document.createElement("div");
   card.className = "pf5-card";
-  card.innerHTML = svgText;                     // our own static asset
   stage.appendChild(card);
+  // The BAIR server permits embedding the SVG across origins, but only
+  // the production site can read its paths to animate the chart.
+  if (new URL(url).origin !== location.origin) {
+    const image = new Image();
+    image.alt = "Feature-isolation frontiers by feature importance rank";
+    image.src = url;
+    card.appendChild(image);
+    stage.style.minHeight = "";
+    return;
+  }
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`HTTP ${res.status} for fig5.svg`);
+  card.innerHTML = await res.text();
   const svg = card.querySelector("svg");
   svg.setAttribute("role", "img");
   // screen-reader label only (an SVG <title> would also pop up as a hover tooltip)
