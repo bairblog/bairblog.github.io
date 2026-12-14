@@ -25,7 +25,8 @@
   <p>Based on the paper {% if page.based_on.url %}<a href="{{ page.based_on.url | escape }}">{% endif %}“{{ page.based_on.title }}”{% if page.based_on.url %}</a>{% endif %}{% if page.based_on.authors %} by {{ page.based_on.authors }}{% endif %}.{% if page.based_on.written_by %} Written for the BAIR Blog by {{ page.based_on.written_by }}.{% endif %}</p>
   {%- endif %}
   {%- if page.disclosure %}
-  <p><span class="post-disclosure__label">Disclosure.</span> {{ page.disclosure }}</p>
+  <h3 class="post-disclosure__title post-disclosure__subtitle">Disclosure</h3>
+  <p>{{ page.disclosure }}</p>
   {%- endif %}
 </aside>
 {% endif -%}

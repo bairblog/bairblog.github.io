@@ -1330,6 +1330,7 @@ html {
   color: var(--bm-faint);
 }
 .post-content .post-disclosure p:last-child { margin-bottom: 0; }
+.post-content .post-disclosure .post-disclosure__subtitle { margin-top: 16px; }
 .post-content .post-disclosure a {
   color: var(--bm-muted);
   text-decoration: underline;
@@ -1368,6 +1369,17 @@ html {
 .post-content .post-refs {
   margin: 48px 0 0;
   border-top: 1px solid var(--bm-rule);
+}
+
+/* Generated notes share the reference disclosure's spacing and divider. */
+.post-content .post-refs + .post-notes {
+  margin-top: 0;
+}
+
+.post-content .post-notes > .footnotes {
+  margin: 0;
+  padding: 0;
+  border: 0;
 }
 
 .post-content .post-refs > summary {

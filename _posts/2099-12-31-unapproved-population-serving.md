@@ -34,6 +34,7 @@ visible: true
 published: false
 display_date: "unpublished"
 draft_label: "unpublished"
+approval_label: "approved"
 figure_numbers: false
 population_serving: true
 originally_at:

@@ -12,7 +12,7 @@ layout: default
         
       <h1 class="h1 post-title">
       <center>
-      <a href="{{ post.url | prepend: site.baseurl }}" class="post-link">{% if post.draft_label %}<span class="post-draft-label">{{ post.draft_label | escape }}</span>{% endif %}{{ post.title }}</a>
+      <a href="{{ post.url | prepend: site.baseurl }}" class="post-link">{% if post.draft_label %}<span class="post-draft-label">{{ post.draft_label | escape }}{% if post.approval_label %} ({{ post.approval_label | escape }}){% endif %}</span>{% endif %}{{ post.title }}</a>
       </center>
       </h1>
       <p class="post-summary">

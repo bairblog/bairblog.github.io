@@ -4,6 +4,7 @@ permalink: /2026/12/18/fdfo/
 published: false
 display_date: "unpublished"
 draft_label: "unpublished"
+approval_label: "approved"
 layout:             post
 title:              "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators"
 date:               2026-12-18  9:00:00

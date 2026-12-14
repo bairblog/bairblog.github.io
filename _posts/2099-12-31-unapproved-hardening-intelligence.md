@@ -14,7 +14,7 @@ affiliation_list:
     name: "Department of Astronomy, UC Berkeley"
 affiliation_source: https://arxiv.org/html/2610.27621v1
 img:                https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg
-cover:              '<p style="text-align:center;"><img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image1.jpg" alt="Three extreme environments for neural networks, side by side. The ATLAS detector at CERN, a nuclear reactor core and the James Webb Space Telescope" width="100%"><br><i><b>Extreme environments for fault-tolerant neural networks.</b> The ATLAS detector at CERN (left), a nuclear reactor core (center), and the James Webb Space Telescope (right).</i></p>'
+cover:              '<p style="text-align:center;"><img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image1.jpg" alt="ATLAS detector at CERN, a nuclear reactor core, and the James Webb Space Telescope" width="100%"><br><i><b>Where these failures show up.</b> High-radiation settings such as particle accelerators at CERN (left), a nuclear reactor core (center), and the James Webb Space Telescope (right). Instruments and flight software in these settings are already radiation-hardened. A deployed model usually is not. Image generated with Gemini.</i></p>'
 excerpt_separator:  <!--more-->
 links:
   - label: Paper
@@ -28,16 +28,18 @@ visible:            True
 show_comments:      False
 ---
 
-With recent [excitement](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex) on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model's weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model's performance. We introduce **Projection Healing**, a runtime defense that detects this damage and repairs both the weights and activations at inference time, without keeping extra copies of the network. On commodity hardware, it gives roughly a 2x increase in survivability. [Read the paper here](https://arxiv.org/abs/2610.27621).
+With recent [excitement](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex) on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model's weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model's performance. We introduce [**Projection Healing**]({{ page.based_on.url }}), a runtime defense that detects this damage and repairs both the weights and activations at inference time, without keeping extra copies of the network. On commodity hardware, it gives roughly a 2× increase in survivability.
 
 <!--more-->
 
+<p class="post-origin">This post is based on the paper <a href="{{ page.based_on.url | escape }}">{{ page.based_on.title | escape }}</a>.</p>
+
 <p style="text-align:center;">
-<img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image1.jpg" alt="Where these failures show up" width="100%">
+<img src="https://bair.berkeley.edu/static/blog/hardening-intelligence/image1.jpg" alt="ATLAS detector at CERN, a nuclear reactor core, and the James Webb Space Telescope" width="100%">
 <br><i><b>Where these failures show up.</b> High-radiation settings such as particle accelerators at CERN (left), a nuclear reactor core (center), and the James Webb Space Telescope (right). Instruments and flight software in these settings are already radiation-hardened. A deployed model usually is not. Image generated with Gemini.</i>
 </p>
 
-## Our Problem: even a single particle can be catastrophic
+## Our problem: even a single particle can be catastrophic
 
 Typical model weights are stored on a GPU's High Bandwidth Memory (HBM). The part that gives the HBM its "high bandwidth" comes from stacking multiple layers of DRAM dies to cram more lanes to connect the memory to the compute die. For reference, DRAM stacks on an H100 are 12 layers deep.
 
@@ -48,7 +50,7 @@ Typical model weights are stored on a GPU's High Bandwidth Memory (HBM). The par
 
 This is great news, until a high-energy particle strikes the silicon. Whether it's from nuclear reactions or cosmic rays in space, these particles interact with our chips and can leave a tracks of cascading charge that flips a stored bit as it dumps its kinetic energy into our equipment. Typically, modern memory includes error-correcting codes (ECC), but standard ECC is built for single-bit errors. In a stacked device, one particle can disturb cells both across a die and down through the stack. The result is an annoying cluster of corrupted cells—a multi-bit upset—which ECC struggles to correct. Left untreated, the model then runs on damaged weights, and when there is no label at inference time, performance fails silently.
 
-## Our Solution: Projection Healing
+## Our solution: Projection Healing
 
 To deal with this, we introduce Projection Healing. This gives the network a chance to detect any damage and correct it on the forward pass. The core idea rests on the manifold hypothesis: that real data, and after successful training a model’s latent representations, lie on a low-dimensional surface embedded in a higher-dimensional ambient space. The simple exploit is that random perturbations like bit flips do not live on that surface, so a small (or big!) corruption tends to push a latent vector off the manifold the network expects.
 
@@ -122,10 +124,9 @@ So far the outlined method requires us to know what projection matrix to use bef
 
 ## What we found
 
-Putting this all together, Projection Healing gives roughly a 2x increase in survivability relative to an unprotected network on commodity hardware. The method does not replace ECC, shielding, or redundant hardware. It is a check inside the model, and it can sit alongside those defenses.
+Putting this all together, Projection Healing gives roughly a 2× increase in survivability relative to an unprotected network on commodity hardware. The method does not replace ECC, shielding, or redundant hardware. It is a check inside the model, and it can sit alongside those defenses.
 
 There is still a lot to do. The scrub schedule, how often a repaired value is written back, and how the same idea behaves in larger models are all open. Our work highlights that fault tolerance does not have to stop at the memory controller; instead, it can be designed into the network weights themselves.
-
 
 ## Citation
 

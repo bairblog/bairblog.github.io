@@ -1,9 +1,9 @@
 ---
 slug: rosetta-neuron-scaling
-permalink: /2026/12/16/rosetta-neuron-scaling/
+permalink: /2026/12/14/rosetta-neuron-scaling/
 layout: post
 title: "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization"
-date: 2026-12-16 09:00:00 -0800
+date: 2026-12-14 00:00:00 -0800
 author_short: >-
   <a href="https://avdravid.github.io/">Amil Dravid</a>,
   <a href="https://sites.google.com/view/yasamanbahri/home/">Yasaman Bahri</a>,
@@ -30,9 +30,7 @@ excerpt: >-
   population. We connect this scaling law to superposition and show how these
   shared neurons become more selective and specialized as models grow.
 visible: true
-published: false
-display_date: "unpublished"
-draft_label: "unpublished"
+published: true
 figure_numbers: false
 rosetta_figures: true
 originally_at:
@@ -53,11 +51,11 @@ links:
 </div>
 </div>
 
-## 0 Overview {#overview}
+## <span class="section-number">0</span> Overview {#overview}
 
 In this post, I discuss our NeurIPS 2026 paper, [*Neuron Populations Exhibit Divergent Selectivity with Scale*](https://arxiv.org/abs/2606.03990), sharing the motivation, thought process, and lore behind the work. We study **Rosetta Neurons** ([Dravid\*, Gandelsman\* et al., 2023](https://arxiv.org/abs/2306.09346)): “universal” MLP neurons that exhibit similar activation patterns across independently trained models. We characterize how their number grows with model size, develop a theory explaining these trends, and investigate what they encode, connecting universality and specialization to questions of mono-/polysemanticity and superposition. Along the way, I argue for an approach to understanding deep learning that combines the “Physics of AI” — characterizing statistical regularities and developing predictive theories using mathematical heuristics — with the “Biology of AI” — studying the microscopic components inside of models that implement specific behaviors. Finally, I connect our findings to ongoing discussions of representational alignment (e.g., Platonic Representation Hypothesis; [Huh et al., 2024](https://arxiv.org/abs/2405.07987)) and the renewed interest in interpreting models directly in the neuron basis (e.g., Neural Networks Are Already Clean; [Cammarata, 2026](https://already-clean.goodfire.com/)).
 
-## 1 Introduction {#introduction}
+## <span class="section-number">1</span> Introduction {#introduction}
 
 One day in 1958, David Hubel and Torsten Wiesel had spent hours projecting spots of light and dark into a cat’s eye, trying to understand what excites a single neuron in its visual cortex. Nothing seemed to be working. Then, as they slid a piece of glass into the apparatus, the neuron suddenly fired vigorously. It took some time to figure out why the neuron was firing, until they realized that the glass’s edge casts a faint shadow, and the neuron responds when that edge is at a particular angle. An accidental stimulus had just revealed how a neuron can encode a meaningful feature of its input.[^nobel]
 
@@ -80,7 +78,7 @@ The main motivation behind our recent NeurIPS 2026 paper, [*Neuron Populations E
 
 A more formal discussion of related works can be found in the paper. Here, I weave it throughout the post as part of my thought process and the story behind the work.
 
-## 2 Mining for Rosetta Neurons {#mining-for-rosetta-neurons}
+## <span class="section-number">2</span> Mining for Rosetta Neurons {#mining-for-rosetta-neurons}
 
 <div class="post-tldr" markdown="1">
 <p class="post-tldr-label">TL;DR</p>
@@ -91,11 +89,11 @@ We find Rosetta Neurons by 1) comparing neurons’ activation patterns across mo
 
 In this section, I first motivate studying neurons and then summarize how we find Rosetta Neurons. By “neuron” I mean one coordinate of a multilayer perceptron (MLP) block’s activation vector, right after the nonlinearity and before the output projection.
 
-### 2.1 Motivation for studying neurons {#motivation-for-studying-neurons}
+### <span class="section-number">2.1</span> Motivation for studying neurons {#motivation-for-studying-neurons}
 
 Why does taking a look at individual neurons even make sense in the first place? After all, the interpretability community has largely turned towards Sparse Autoencoders ([Bricken et al., 2023b](https://transformer-circuits.pub/2023/monosemantic-features); [Cunningham et al., 2023](https://arxiv.org/abs/2309.08600)) to disentangle interpretable features that may be spread across many neurons or packed together in the residual stream.[^sparsecoding] However, MLP neurons are not just arbitrary directions in activation space. Unlike the residual stream, where a rotation can be absorbed into the surrounding weight matrices, MLP layers apply nonlinearities to each coordinate separately. This breaks this rotational symmetry and gives the neuron basis a special computational role, which is called a privileged basis ([Elhage et al., 2021](https://transformer-circuits.pub/2021/framework/index.html)). This does not rule out that multiple features can be packed in superposition in a single neuron, but it raises the question: when do features align with individual neurons, and how does this change as models scale?
 
-### 2.2 How should we discover interesting neurons? {#how-should-we-discover-interesting-neurons}
+### <span class="section-number">2.2</span> How should we discover interesting neurons? {#how-should-we-discover-interesting-neurons}
 
 If we want to characterize some lawful behavior of neurons, we can’t naively enumerate all potential explanations for every single neuron — neurons may reflect quirks of a particular model, while others may not respond to anything we can easily recognize. A very natural thing to try is the approach of [Bau et al. (2017)](https://arxiv.org/abs/1704.05796). In their “Network Dissection” line of work, they compare where individual units activate in an image with labeled segmentation masks corresponding to concepts such as objects, colors, etc. We could try a similar approach for language by labeling particular tokens. This gives a systematic way to identify interpretable units, but limits the search to the concepts covered by those annotations. The real world is heavy-tailed, and we can’t possibly label every single concept. In fact, we may not even know what concepts to look for a priori.
 
@@ -105,7 +103,7 @@ Instead we are motivated by a theme that has been quite powerful in the natural 
 
 The intuition is that if similar neurons emerge across independently trained models, they may reflect stable structure in the data and the learning process, even across different datasets, architectures, or objectives. This motivated our paper [*Rosetta Neurons: Mining the Common Units in a Model Zoo*](https://arxiv.org/abs/2306.09346), which introduced “Rosetta Neurons”: units that respond to the same stimuli across independently trained vision models. We call them “Rosetta” because the [Rosetta Stone](https://en.wikipedia.org/wiki/Rosetta_Stone) is an ancient Egyptian artifact that records the same text in three different scripts. In the same spirit, these neurons express similar concepts across different models. Due to this universality prior, they tend to encode interpretable patterns without specifying what those patterns should be in advance (e.g., see [Figure 1](#figure-1)). Next, I will outline how we find these neurons and extend our original notion of Rosetta Neurons to language models.
 
-### 2.3 Rosetta Neuron matching procedure {#rosetta-neuron-matching-procedure}
+### <span class="section-number">2.3</span> Rosetta Neuron matching procedure {#rosetta-neuron-matching-procedure}
 
 **Measuring similarity.** We compare MLP neurons (i.e., post-nonlinearity, single-channel activations) between two models at a time.[^rsa] To begin, we need to make sure the inputs are aligned between two models. In vision models, activations are aligned to a common spatial grid, while in language models they are aligned to a shared sequence of text positions. [Our paper](https://arxiv.org/abs/2606.03990) gives details on this.
 
@@ -135,7 +133,7 @@ $$
 
 In words, a Rosetta Neuron in this case is a tuple of an anchor neuron $u$ in model $A$ together with its mutual nearest neighbor $v_j$ in each other model $B_j$.
 
-## 3 Scaling Laws for Rosetta Neurons {#scaling-laws-for-rosetta-neurons}
+## <span class="section-number">3</span> Scaling Laws for Rosetta Neurons {#scaling-laws-for-rosetta-neurons}
 
 <div class="post-tldr" markdown="1">
 <p class="post-tldr-label">TL;DR</p>
@@ -146,7 +144,7 @@ Rosetta Neurons appear to encode interpretable concepts. They grow predictably w
 
 I start off this section by motivating why I was particularly interested in studying what happens to Rosetta Neurons as models scale. I then give the experimental set-up, visualize what Rosetta Neurons can look like, and what happens to their count as models get bigger.
 
-### 3.1 Motivation {#motivation}
+### <span class="section-number">3.1</span> Motivation {#motivation}
 
 I was excited to understand how Rosetta Neurons scale because they bring together two lines of research that have shaped my thinking: scaling laws and representational alignment.
 
@@ -158,15 +156,15 @@ I was particularly inspired by the Quantization Model of Neural Scaling ([Michau
 
 I was also encouraged by Universal Neurons in GPT2 Language Models ([Gurnee et al., 2024](https://arxiv.org/abs/2401.12181)), which explored a similar idea to Rosetta Neurons in language models, identifying interpretable neurons that recur across GPT-2 models trained from different random seeds. Their findings made me curious about how these shared neurons change with scale, even across different model families.
 
-### 3.2 Experimental setup {#experimental-setup}
+### <span class="section-number">3.2</span> Experimental setup {#experimental-setup}
 
 **Model families and data.** We matched pairs of models across several base model families: Pythia, GPT-2, OPT and Qwen-2.5 for language; DINOv2, Pixio, OpenCLIP and conditional diffusion transformers for vision. We go up to ~30B parameters for language and ~5B for vision. In the language setting, each pair of models used for matching was evaluated on a shared set of approximately 10 million tokens formed by sampling sequences i.i.d. from The Pile ([Gao et al., 2020](https://arxiv.org/abs/2101.00027)). For vision models, we follow the procedure from our original paper and match a generative model with a discriminative model. We sample 50,000 class-balanced images from a diffusion model by conditioning on ImageNet-1k labels and then pass these images through the discriminative model. Ablations on these choices are provided in [the paper](https://arxiv.org/pdf/2606.03990#page=48).
 
 **Forming the scaling curves.** We form our scaling curves by taking two model families at approximately matched scale, finding the Rosetta Neurons, and repeating at increasingly larger model sizes from the same two families. This gives a scaling law for the Rosetta Neurons among that pair of models. We can collapse these curves into a single trajectory based on the more general notion of a Rosetta Neuron from [Section 2.3](#rosetta-neuron-matching-procedure): if two or more curves share a single model family, then we use that family as the anchor and retain only neurons that have a match in every other family. This produces a stricter notion of universality by keeping neurons shared across more than two model families.
 
-We hypothesize that the number of Rosetta Neurons follows a power law as a function of model size — as do [many things in the world](https://www.youtube.com/watch?v=fCn8zs912OE)! So, we model the number of discovered Rosetta Neurons as a power law in model size, $|\mathcal{R}| = c\,x^{\alpha}$, where $|\mathcal{R}|$ denotes the number of discovered neuron correspondences. Since the matched models are at approximately the same scale, we use their average total neuron count $x$ to represent the scale of the matched models. Here, the exponent $\alpha$ is the most interesting quantity,[^exponent] since it tells us how quickly the number of Rosetta Neurons grows with scale. The constant $c$ depends more strongly on the particular model families and experimental setting.
+We hypothesize that the number of Rosetta Neurons follows a power law as a function of model size — as do [many things in the world](https://www.youtube.com/watch?v=fCn8zs912OE)! So, we model the number of discovered Rosetta Neurons as a power law in model size, $\lvert\mathcal{R}\rvert = c\,x^{\alpha}$, where $\lvert\mathcal{R}\rvert$ denotes the number of discovered neuron correspondences. Since the matched models are at approximately the same scale, we use their average total neuron count $x$ to represent the scale of the matched models. Here, the exponent $\alpha$ is the most interesting quantity,[^exponent] since it tells us how quickly the number of Rosetta Neurons grows with scale. The constant $c$ depends more strongly on the particular model families and experimental setting.
 
-### 3.3 Visualizing Rosetta Neurons {#visualizing-rosetta-neurons}
+### <span class="section-number">3.3</span> Visualizing Rosetta Neurons {#visualizing-rosetta-neurons}
 
 In [Figure 3](#figure-3), we show what Rosetta Neurons can encode. While looking at top-activating examples does not reliably establish whether a neuron encodes a single concept or fully characterize its function, the examples appear semantically coherent. The matched neurons respond to similar patterns across models, which is consistent with the *universality* idea that they capture shared structure. Qualitatively, the language Rosetta Neurons appear to specialize with scale, which we will measure more objectively in a later section. For example, Rosetta Neurons in 12B-parameter models respond to physics concepts or specialized clinical terms. In vision, they capture patterns I would not have thought to label beforehand, such as bokeh — an aesthetic blur quality of an image.
 
@@ -176,7 +174,7 @@ In [Figure 3](#figure-3), we show what Rosetta Neurons can encode. While looking
 </div>
 </div>
 
-### 3.4 Rosetta Neurons follow power-law scaling {#rosetta-neurons-follow-power-law-scaling}
+### <span class="section-number">3.4</span> Rosetta Neurons follow power-law scaling {#rosetta-neurons-follow-power-law-scaling}
 
 Across both language and vision model families we study, the number of Rosetta Neurons increases predictably with model size as shown in [Figure 4](#figure-4). The curves are well fit by power laws, with $R^2$ values around 0.99. We found that alternative functional forms (e.g., logarithmic and linear relationships) didn’t fit the trends as well as a power law. Notably, the fitted exponents lie in a consistently sublinear range, between around 0.5–0.7. This means that the number of Rosetta Neurons grows predictably with model size, but slower than the rate at which the models are scaling. The Rosetta Neurons are becoming a shrinking fraction of the total neuron population!
 
@@ -188,7 +186,7 @@ Before we interpret these trends, we first need to rule out trivial explanations
 </div>
 </div>
 
-## 4 Why Do Rosetta Neurons Grow Sublinearly? {#why-do-rosetta-neurons-grow-sublinearly}
+## <span class="section-number">4</span> Why Do Rosetta Neurons Grow Sublinearly? {#why-do-rosetta-neurons-grow-sublinearly}
 
 <div class="post-tldr" markdown="1">
 <p class="post-tldr-label">TL;DR</p>
@@ -199,13 +197,13 @@ Our theory explains sublinear Rosetta Neuron growth through a trade-off between 
 
 To understand the Rosetta scaling law, we developed a *phenomenological model*, or an effective theory that provides a mathematical description of the phenomena without necessarily deriving them from first principles.[^phenom] This section walks through the intuition, with full derivations in [the paper](https://arxiv.org/abs/2606.03990).
 
-### 4.1 Features compete for neurons {#features-compete-for-neurons}
+### <span class="section-number">4.1</span> Features compete for neurons {#features-compete-for-neurons}
 
 We adopt the assumption that modern large-scale models are in a superposition regime, where they must pack a lot more features into a small set of coordinates ([Liu et al., 2025](https://arxiv.org/abs/2505.10465); [Elhage et al., 2022](https://transformer-circuits.pub/2022/toy_model/index.html)).[^clean] Formally, a network with $N$ neuron coordinates represents $A(N) > N$ latent features with $A(N) = \Omega(N)$, meaning that the set of active features it’s representing grows at least linearly with model size in order to maintain the superposition regime that has been empirically observed. This setting could arise in several ways, which we don’t attempt to distinguish here. For instance, it could come from effectively infinite data relative to finite model size ([Elhage et al., 2022](https://transformer-circuits.pub/2022/toy_model/index.html)), or from regularization pressures ([Liu et al., 2025](https://arxiv.org/abs/2505.10465); [Bricken et al., 2023a](https://proceedings.mlr.press/v202/bricken23a.html)).
 
 The second main assumption is that feature importance follows a power law. This means that a few features are highly important, followed by a long tail of progressively less important ones as we move down the ranking. Formally, ranking features by importance $r = 1, 2, \dots$, we take $w_r = C\, r^{-\beta}$ with $\beta > 1$ to ensure finite total importance. This is motivated by prior scaling-law theories that describe learnable structure through ranked skills or spectral modes with power-law decays ([Michaud et al., 2023](https://arxiv.org/abs/2303.13506); [Bordelon et al., 2020](https://arxiv.org/abs/2002.02561); [Bahri et al., 2024](https://arxiv.org/abs/2102.06701)).[^zipf] We keep the notion of feature abstract for the purposes of our analytical model, since finding a good operational definition remains an open problem.[^featdef] You can think of “features” for our purposes as interpretable data patterns (e.g., periods at the ends of sentences would be common, while specialized clinical terms would lie in the tail).[^theoryfeat] Finally, you could think of *importance* intuitively as measuring a feature’s value for reducing loss, reflecting factors such as frequency, predictiveness, and task relevance.
 
-### 4.2 A neuron as a Gaussian channel {#a-neuron-as-a-gaussian-channel}
+### <span class="section-number">4.2</span> A neuron as a Gaussian channel {#a-neuron-as-a-gaussian-channel}
 
 The key step toward the formal allocation problem in the next subsection is to treat a neuron as a [Gaussian channel](https://en.wikipedia.org/wiki/Additive_white_Gaussian_noise): a noisy readout of a latent feature $r$ in the input. We can think of a neuron’s activation as a signal from the feature $r$ it’s most aligned with, plus interference from other features packed into that neuron. This interference is modeled as noise with variance $1/s_r$. For the feature $r$ that the neuron is trying to read out, we call the ratio of its signal to this interference its isolation score, $s_r \ge 0$. From the model’s perspective, it wants the activation to tell it as much as possible about feature $r$. A Gaussian channel with signal-to-noise ratio $s_r$ carries $\tfrac{1}{2}\log(1 + s_r)$ of information, so reducing the noise variance, i.e., increasing isolation, helps, but with diminishing returns.[^shannon] A neuron that represents feature $r$ with large $s_r$ is isolated, or monosemantic: it represents one feature or concept. Assigning low $s_r$ instead packs features into polysemantic, or mixed, neurons.
 
@@ -217,7 +215,7 @@ To give a bit more intuition behind this modeling choice, monosemantic neurons a
 </div>
 </div>
 
-### 4.3 Optimal allocation explains sublinear growth {#optimal-allocation-explains-sublinear-growth}
+### <span class="section-number">4.3</span> Optimal allocation explains sublinear growth {#optimal-allocation-explains-sublinear-growth}
 
 Based on the feature-superposition setup and the Gaussian-channel modeling choice,[^ansatz] this leads to the following allocation problem:
 
@@ -253,11 +251,11 @@ This gives us an intuition for the sublinear Rosetta Neuron scaling law we obser
 </div>
 </div>
 
-### 4.4 Prediction: the Neuron Polarization Effect {#prediction-the-neuron-polarization-effect}
+### <span class="section-number">4.4</span> Prediction: the Neuron Polarization Effect {#prediction-the-neuron-polarization-effect}
 
 Beyond explaining the sublinear scaling, our analytical model makes a further prediction. As the model size $N$ grows, the average isolation of the Rosetta-detectable features rises as $N^{(\beta-1)/\beta}$. But at the same time, because so many features are being packed into non-Rosetta neurons at a faster rate, the isolation available to each non-Rosetta neuron shrinks as $N^{(1-\beta)/\beta}$. So, we can interpret this as the Rosetta Neurons becoming increasingly clean and selective with scale, while the unresolved feature tail remains packed in a polysemantic background. We will test this in the next section.
 
-## 5 Neuron Polarization and Specialization {#neuron-polarization-and-specialization}
+## <span class="section-number">5</span> Neuron Polarization and Specialization {#neuron-polarization-and-specialization}
 
 <div class="post-tldr" markdown="1">
 <p class="post-tldr-label">TL;DR</p>
@@ -268,7 +266,7 @@ Based on proxy measures, Rosetta Neurons become more selective/monosemantic with
 
 This section shows that the predicted Neuron Polarization Effect appears across modalities. I then examine evidence that Rosetta Neurons in language models become more specialized with scale. I focus on a small set of models here, and more extensive results across families are in [the paper](https://arxiv.org/abs/2606.03990).
 
-### 5.1 Rosetta Neurons become more selective with scale {#rosetta-neurons-become-more-selective-with-scale}
+### <span class="section-number">5.1</span> Rosetta Neurons become more selective with scale {#rosetta-neurons-become-more-selective-with-scale}
 
 The Neuron Polarization Effect predicts that Rosetta Neurons become more isolated, responding more selectively to individual features. At the same time, the remaining neurons form a growing polysemantic pool, with individual neurons responding to mixtures of unrelated features.
 
@@ -288,7 +286,7 @@ All the proxies point to the same trend where Rosetta Neurons become more select
 </div>
 </div>
 
-### 5.2 Specialization: from broad patterns to code and math {#specialization-from-broad-patterns-to-code-and-math}
+### <span class="section-number">5.2</span> Specialization: from broad patterns to code and math {#specialization-from-broad-patterns-to-code-and-math}
 
 What types of concepts do Rosetta Neurons encode, and how does that change with scale? Based on our analytical model and [Figure 6](#figure-6), we would expect that with scale, Rosetta Neurons resolve rarer, more specialized patterns. We test this by taking a look at document-type firing. For each Rosetta Neuron, we take its 20 top-activating contexts and label each by the type of Pile document it came from: code, math, formal and scientific writing, general prose, or conversation. Different types of documents show up in the dataset with different frequencies. So, we first measure a category’s share of a neuron’s top contexts. Then, we normalize by the fraction of tokens in the dataset that belong to this category. A value of 1.0 would mean the neuron fires on that category exactly as often as that category shows up in the entire dataset.
 
@@ -300,7 +298,7 @@ What types of concepts do Rosetta Neurons encode, and how does that change with 
 </div>
 </div>
 
-## 6 Discussion {#discussion}
+## <span class="section-number">6</span> Discussion {#discussion}
 
 <div class="post-tldr" markdown="1">
 <p class="post-tldr-label">TL;DR</p>
@@ -311,7 +309,7 @@ Our results suggest that neural nets are not already clean, and they won’t get
 
 I end this blog post by connecting our paper to some ongoing discussions in the field. I conclude by making the case for an approach I hope this work encourages.
 
-### 6.1 Are networks already clean in the neuron basis? {#are-networks-already-clean-in-the-neuron-basis}
+### <span class="section-number">6.1</span> Are networks already clean in the neuron basis? {#are-networks-already-clean-in-the-neuron-basis}
 
 There is a long history of studying individual neurons (i.e., post-nonlinearity, single-channel activations) to understand deep networks. This includes (but is not limited to) the early CNN single-channel visualizations of [Zeiler and Fergus (2014)](https://arxiv.org/abs/1311.2901), object detectors in CNNs ([Bau et al., 2017](https://arxiv.org/abs/1704.05796)), sentiment neurons in language models ([Radford et al., 2017](https://arxiv.org/abs/1704.01444)), and multimodal concept neurons in CLIP ([Goh et al., 2021](https://distill.pub/2021/multimodal-neurons/)). In modern language models, researchers have studied MLP neurons through the concepts they promote in vocabulary space ([Geva et al., 2022](https://arxiv.org/abs/2203.14680)), uncovered interpretable neurons using sparse probes ([Gurnee et al., 2023](https://arxiv.org/abs/2305.01610)), and identified sparse circuits directly in the neuron basis ([Arora et al., 2026](https://arxiv.org/abs/2601.22594)). However, interpreting neurons has generally fallen out of favor in the interpretability community because neurons have been thought to be polysemantic, mixing too many unrelated features to admit a clear interpretation ([Elhage et al., 2022](https://transformer-circuits.pub/2022/toy_model/index.html); [Bricken et al., 2023b](https://transformer-circuits.pub/2023/monosemantic-features)).
 
@@ -319,13 +317,13 @@ Recently, however, neurons have reentered the zeitgeist following the release of
 
 Our results suggest that, as models grow, more of their neurons may be mixing more features together. This aligns with a previous observation from [Bills et al. (2023)](https://openaipublic.blob.core.windows.net/neuron-explainer/paper/index.html), who found that larger models tended to have less interpretable neurons in their setup. [Tigges et al. (2026)](https://www.goodfire.com/research/neurons-as-an-interpretable-basis) observe that many neurons have only a few semantic modes in their setup, often with one accounting for most of their causal effect. While this is encouraging, it doesn’t mean that we can easily understand *all* the functionality of each neuron.
 
-### 6.2 How much do representations converge? {#how-much-do-representations-converge}
+### <span class="section-number">6.2</span> How much do representations converge? {#how-much-do-representations-converge}
 
 Understanding the extent to which representations are shared across systems has been of interest in both deep learning ([Raghu et al., 2017](https://arxiv.org/abs/1706.05806); [Morcos et al., 2018](https://arxiv.org/abs/1806.05759); [Kornblith et al., 2019](https://arxiv.org/abs/1905.00414); [Bansal et al., 2021](https://arxiv.org/abs/2106.07682); [Lenc & Vedaldi, 2015](https://arxiv.org/abs/1411.5908); [Li et al., 2015](https://arxiv.org/abs/1511.07543)) and neuroscience ([Kriegeskorte et al., 2008](https://doi.org/10.3389/neuro.06.004.2008); [Haxby et al., 2011](https://doi.org/10.1016/j.neuron.2011.08.026); [Hasson et al., 2004](https://doi.org/10.1126/science.1089506); [Williams et al., 2021](https://arxiv.org/abs/2110.14739); [Canatar et al., 2023](https://arxiv.org/abs/2309.12821)). Recently, this question has gained renewed attention through the Platonic Representation Hypothesis ([Huh et al., 2024](https://arxiv.org/abs/2405.07987)), which proposes that models converge toward a shared representation of reality with scale, even when trained on different modalities. Recent work has questioned what is actually converging: shared neighborhoods rather than global geometry ([Gröger et al., 2026](https://arxiv.org/abs/2602.14486)), relational structure rather than metric distances ([You et al., 2026](https://arxiv.org/abs/2609.27252)), and coarse semantic overlap rather than fine-grained alignment ([Koepke et al., 2026](https://arxiv.org/abs/2604.18572)).
 
 For future work in this area, I think we would benefit from being precise about what we mean by “representational convergence.” For example, [Doshi et al. (2026)](https://arxiv.org/abs/2610.07168) distinguish *similarity*, where representations organize inputs into similar neighborhoods, from *alignment*, where shared information is encoded along the same directions within a common representation space. Both capture meaningful overlap, but at different levels. Two representations can have similar structure without actually using the same coordinate system. Our results suggest that as models scale, they are not aligning at the most native coordinate system: the neuron basis.
 
-### 6.3 Bridging the “biology” and “physics” of AI {#bridging-the-biology-and-physics-of-ai}
+### <span class="section-number">6.3</span> Bridging the “biology” and “physics” of AI {#bridging-the-biology-and-physics-of-ai}
 
 One common approach in the “Physics of AI” is to study macroscopic trends that average over many tiny, individual components, which could potentially obscure the different roles they may play. On the other hand, a “Biology of AI” or mechanistic interpretability approach oftentimes focuses on case studies of particular neurons or circuits, their semantics, and how they contribute to model behavior, which may leave broader statistical regularities unexplored. I believe that combining these two approaches can be quite fruitful, which is the approach I tried to take in this work. The paper [*There Will Be a Scientific Theory of Deep Learning*](https://arxiv.org/abs/2604.21691) ([Simon et al., 2026](https://arxiv.org/abs/2604.21691)) says it quite nicely:
 

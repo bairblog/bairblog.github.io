@@ -17,3 +17,10 @@ Gemfile.lock
 
 # Local Claude Code working files (agent guides, notes, etc.)
 .claude/
+
+# Local social announcement drafts (not for publication)
+/.social-drafts/
+
+# Python bytecode caches
+__pycache__/
+*.py[cod]
