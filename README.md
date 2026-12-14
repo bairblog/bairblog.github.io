@@ -28,18 +28,28 @@ Contents:
 - [References](#references)
 
 
-## Rosetta candidate
+## Rebuilding a production release
 
-The Rosetta Neuron scaling post uses December 16, 2026 at 9 AM Pacific as an internal sorting date; publication is unapproved.
-It is `published: false` until release. GitHub Pages previews unpublished posts
-from `master`; locally use `bundle exec jekyll serve --unpublished`.
-Production builds use `_config.yml,_config.production.yml` and exclude drafts
-and future posts. At release, set this post to `published: true`, build with the
-production override, and deploy. A post date alone does not schedule a server upload.
+Use the `production` checkout with the Ruby version in `.ruby-version`.
+Run `bundle install` once on a new checkout, then run `make pbuild` to build
+the full site in `_site/` without contacting the EECS server. The build uses
+the committed `Gemfile.lock`, both Jekyll config files and the commit time
+for feeds, cache keys and publication eligibility. Commit changes before
+building a release. A later publication date needs a new release commit.
+
+To reproduce a release, check out its commit and run the same commands.
+Generated files stay out of Git. Images served by the BAIR static server
+are managed separately. For a current-time production preview use
+`make build-prod`.
+
+To publish, the editor runs `bash server_push.sh EECS_USERNAME` from the
+production checkout. It runs `make pbuild`, copies all of `_site/*` to the
+blog directory and applies the documented permissions to uploaded paths
+owned by that account. See [Push to the Server](#push-to-the-server).
 
 ### Unapproved candidate files and staging order
 
-All six candidates remain in `_posts/` as Markdown files, with the common
+All four candidates remain in `_posts/` as Markdown files, with the common
 placeholder prefix `2099-12-31-unapproved-`, for example
 `_posts/2099-12-31-unapproved-supermimic.md`. This is a valid but deliberately
 far-future filename date, not a publication commitment. Invalid prefixes like
@@ -54,8 +64,6 @@ existing preview URLs and discussion keys unchanged:
 | Internal date (sorting only) | Candidate |
 | --- | --- |
 | 2026-12-14 | SuperMimic |
-| 2026-12-16 | Rosetta Neuron scaling |
-| 2026-12-18 | Finite Difference Flow Optimization |
 | 2026-12-21 | Hardening Neural Networks for Space |
 | 2026-12-23 | Agent Plasticity |
 | 2026-12-28 | Learning Continually from Inference Compute |

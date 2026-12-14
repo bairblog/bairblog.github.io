@@ -26,7 +26,7 @@ ASSET_CHECK_BASE ?= origin/production^1
 
 .DEFAULT_GOAL := help
 
-.PHONY: help setup check-env build build-prod serve test validate check-url check-output check-links check-assets preflight clean
+.PHONY: help setup check-env build build-prod pbuild serve test validate check-url check-output check-links check-assets preflight clean
 
 help: ## Show this help
 	@echo "BAIR Blog make targets:"
@@ -49,6 +49,10 @@ build: check-env ## Development build into ./_site
 build-prod: check-env ## Production build into ./_site (JEKYLL_ENV=production)
 	$(PROD_ENV) bundle exec jekyll build --config _config.yml,_config.production.yml
 	@echo "OK: production build complete -> ./$(SITE_DIR)"
+
+pbuild: export SOURCE_DATE_EPOCH = $(shell git log -1 --format=%ct)
+pbuild: export BUNDLE_FROZEN = true
+pbuild: build-prod check-output ## Rebuild the release with locked gems and the commit timestamp
 
 serve: check-env ## Local preview at http://localhost:4000 (production env)
 	$(PROD_ENV) bundle exec jekyll serve

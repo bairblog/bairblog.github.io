@@ -27,15 +27,21 @@ REMOTE="$USERNAME@login.eecs.berkeley.edu"
 DESTINATION=/project/eecs/bair/www-bair/blog
 
 printf 'Building the production site...\n'
-JEKYLL_ENV=production bundle exec jekyll build --config _config.yml,_config.production.yml
+make pbuild
 
 printf 'Uploading to %s:%s/ ...\n' "$REMOTE" "$DESTINATION"
 scp -r _site/* "$REMOTE:$DESTINATION/"
 
-printf 'Applying group bair-www and mode 775...\n'
-if ! ssh "$REMOTE" "cd '$DESTINATION' && chgrp -R bair-www . && chmod -R 775 ."; then
+# Limit permission changes to the uploaded paths owned by this account.
+# The shared blog root and other editors' files may reject chmod.
+printf 'Applying group bair-www and mode 775 to your uploaded paths...\n'
+if ! (cd _site && find . -mindepth 1 ! -path './.*' \( -type d -o -type f \) -print0) |
+  ssh "$REMOTE" "cd '$DESTINATION' && xargs -0 -r sh -c '
+    find \"\$@\" -prune ! -type l -user \"\$(id -un)\" ! -group bair-www -exec chgrp bair-www {} + &&
+    find \"\$@\" -prune ! -type l -user \"\$(id -un)\" ! -perm 775 -exec chmod 775 {} +
+  ' sh"; then
   printf 'ERROR: site uploaded, but permissions did not complete. Review the errors above.\n' >&2
   exit 1
 fi
 
-printf 'Done: site uploaded and permissions applied.\n'
+printf 'Done: site uploaded and permissions applied to paths you own.\n'
