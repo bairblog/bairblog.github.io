@@ -15,12 +15,14 @@
  * change ('theme') and on width change ('resize'). See README.md here and
  * AUTHORING.md for the full contract.
  *
- * All URLs are resolved from import.meta.url, so the site works at any base
- * path (e.g. user.github.io/repo/) without path_prefix in JS.
+ * Keep images same-origin for canvas pixel reads and SVG fetches in previews.
  */
 
 const COMPONENTS_URL = new URL("./", import.meta.url);      // .../static/rosetta/components/
 const ROSETTA_URL    = new URL("../", import.meta.url);     // .../static/rosetta/
+const IMAGE_BASE = ROSETTA_URL.origin === "https://bair.berkeley.edu"
+  ? "https://bair.berkeley.edu/static/blog/rosetta-neuron-scaling/"
+  : ROSETTA_URL;
 const DATA_URL       = new URL("data/", ROSETTA_URL);       // .../static/rosetta/data/
 const D3_URL         = new URL("vendor/d3.v7.9.0.min.js", ROSETTA_URL);
 const NAME_RE        = /^[a-z0-9][a-z0-9-]*$/;
@@ -142,7 +144,7 @@ function makeContext(el, stage, name) {
     base: ROSETTA_URL.href,      // .../static/rosetta/
 
     /** Absolute URL for a path relative to static/rosetta/ (e.g. "img/x.png"). */
-    asset: (path) => new URL(path, ROSETTA_URL).href,
+    asset: (path) => new URL(path, IMAGE_BASE).href,
     /** fetch + parse static/rosetta/data/<file> (cached, shared across components). */
     data: (file) => fetchJSON(new URL(file, DATA_URL)),
     /** fetch + parse any JSON path relative to static/rosetta/. */
