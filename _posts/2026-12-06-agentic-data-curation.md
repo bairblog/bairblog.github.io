@@ -28,9 +28,9 @@ However, the success of the student policy depends heavily on the quality of the
 
 <!--more-->
 
-<!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agentic-data-curation/teaser.png" alt="Agentic Data Curation overview"> -->
+<!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agentic-data-curation/teaser.svg" alt="Agentic Data Curation overview"> -->
 <p style="text-align:center;">
-<img src="/assets/agentic-data-curation/teaser.png" alt="Agentic Data Curation. A coding agent iteratively writes privileged code, curates demonstrations, trains policies, analyzes failures and refines the code. Policies trained this way reach near privileged-code success and far exceed those trained on published benchmark data." width="100%"><br>
+<img src="/assets/agentic-data-curation/teaser.svg" alt="Agentic Data Curation. A coding agent iteratively writes privileged code, curates demonstrations, trains policies, analyzes failures and refines the code. Policies trained this way reach near privileged-code success and far exceed those trained on published benchmark data." width="100%"><br>
 <i>Agentic Data Curation. A coding agent writes privileged code, curates demonstrations, trains a policy, analyzes its failures and refines the code, the data and the training recipe, over and over, with no human in the loop.</i>
 </p>
 
@@ -38,9 +38,9 @@ However, the success of the student policy depends heavily on the quality of the
 
 To see where the gap comes from, we held everything fixed except the data. For each of four *MimicGen* tasks, four different coding agents each wrote their own privileged code. All sixteen programs succeed on at least 97% of scenes. We then trained the same ACT policy, with identical settings, on 1,000 demonstrations from each program.
 
-<!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agentic-data-curation/gap.png" alt="The teacher-student performance gap"> -->
+<!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agentic-data-curation/gap.svg" alt="The teacher-student performance gap"> -->
 <p style="text-align:center;">
-<img src="/assets/agentic-data-curation/gap.png" alt="For four MimicGen tasks, four programs all succeed on at least 97% of scenes (blue), yet the policies trained on their data (orange) range from 10% to 69% success." width="80%"><br>
+<img src="/assets/agentic-data-curation/gap.svg" alt="For four MimicGen tasks, four programs all succeed on at least 97% of scenes (blue), yet the policies trained on their data (orange) range from 10% to 69% success." width="80%"><br>
 <i>The teacher–student performance gap. Every program (blue) succeeds on at least 97% of scenes, yet policies trained on their demonstrations (orange) reach only 10–69%. Success on 200 held-out scenes.</i>
 </p>
 
@@ -108,10 +108,10 @@ We ran thirteen experiments covering 25 tasks on nine benchmarks, with single- a
 
 **Policies transfer zero-shot to a real robot.** We also ran Agentic Data Curation on two real bimanual tasks, *RoboSimStudio Insert Plate* and *RoboSimStudio Tape in Drawer*, each with a simulation digital twin. Appearance, lighting, object poses, object geometry and arm actuation noise are randomized in the twin. The final policies were trained only in simulation, with no real demonstrations or fine-tuning, and succeed in 20 of 20 real trials on *RoboSimStudio Insert Plate* and 19 of 20 on *RoboSimStudio Tape in Drawer*. The one failure came from a physics mismatch, where the tape slid deeper into the gripper than it does in simulation.
 
-<!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agentic-data-curation/insert_plate_after_real.gif"> and tape_drawer_after_real.gif -->
+<!-- PRODUCTION: https://bair.berkeley.edu/static/blog/agentic-data-curation/insert_plate_after_real.mp4 (.jpg poster) and tape_drawer_after_real.mp4 (.jpg) -->
 <p style="text-align:center;">
-<img src="/assets/agentic-data-curation/insert_plate_after_real.gif" alt="Real robot inserting a plate into a rack" width="48%">
-<img src="/assets/agentic-data-curation/tape_drawer_after_real.gif" alt="Real robot placing tape in a drawer and closing it" width="48%"><br>
+<video autoplay loop muted playsinline preload="metadata" width="48%" poster="/assets/agentic-data-curation/insert_plate_after_real.jpg" src="/assets/agentic-data-curation/insert_plate_after_real.mp4" aria-label="Real robot inserting a plate into a rack"></video>
+<video autoplay loop muted playsinline preload="metadata" width="48%" poster="/assets/agentic-data-curation/tape_drawer_after_real.jpg" src="/assets/agentic-data-curation/tape_drawer_after_real.mp4" aria-label="Real robot placing tape in a drawer and closing it"></video><br>
 <i>Policies trained only on agent-curated simulation data, running zero-shot on the real robot. Left, <i>RoboSimStudio Insert Plate</i> (20/20). Right, <i>RoboSimStudio Tape in Drawer</i> (19/20).</i>
 </p>
 
@@ -121,24 +121,24 @@ We ran thirteen experiments covering 25 tasks on nine benchmarks, with single- a
 
 The agents' logs show how these gains were reached. In every run, the agent measures, hypothesizes, intervenes and checks, much as a careful engineer would. Here is one run on *MimicGen Coffee*.
 
-<!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agentic-data-curation/coffee_run.png" alt="One improvement run on MimicGen Coffee"> -->
+<!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agentic-data-curation/coffee_run.svg" alt="One improvement run on MimicGen Coffee"> -->
 <p style="text-align:center;">
-<img src="/assets/agentic-data-curation/coffee_run.png" alt="Each iteration of the MimicGen Coffee run measures, hypothesizes, intervenes and checks. The agent switches to one grasp angle, replans after 2 instead of 20 actions and adds action noise, raising held-out success from 42.5% to 98.5%." width="70%"><br>
+<img src="/assets/agentic-data-curation/coffee_run.svg" alt="Each iteration of the MimicGen Coffee run measures, hypothesizes, intervenes and checks. The agent switches to one grasp angle, replans after 2 instead of 20 actions and adds action noise, raising held-out success from 42.5% to 98.5%." width="70%"><br>
 <i>One improvement run on <i>MimicGen Coffee</i>. The agent rewrites the code to use one grasp angle, replans after 2 instead of 20 actions so the policy reacts faster, and adds action noise so the data contain recovery behavior. Held-out success rose from 42.5% to 98.5%.</i>
 </p>
 
-<!-- PRODUCTION: coffee_before.gif / coffee_after.gif -->
+<!-- PRODUCTION: coffee_before.mp4 / coffee_after.mp4 (.jpg posters) -->
 <p style="text-align:center;">
-<img src="/assets/agentic-data-curation/coffee_before.gif" alt="MimicGen Coffee policy before Agentic Data Curation" width="48%">
-<img src="/assets/agentic-data-curation/coffee_after.gif" alt="MimicGen Coffee policy after Agentic Data Curation" width="48%"><br>
+<video autoplay loop muted playsinline preload="metadata" width="48%" poster="/assets/agentic-data-curation/coffee_before.jpg" src="/assets/agentic-data-curation/coffee_before.mp4" aria-label="MimicGen Coffee policy before Agentic Data Curation"></video>
+<video autoplay loop muted playsinline preload="metadata" width="48%" poster="/assets/agentic-data-curation/coffee_after.jpg" src="/assets/agentic-data-curation/coffee_after.mp4" aria-label="MimicGen Coffee policy after Agentic Data Curation"></video><br>
 <i><i>MimicGen Coffee</i>. Left, the policy trained on initial code data jams the pod tilted on the holder, so the lid cannot close. Right, the policy trained on final code data inserts the pod and closes the lid.</i>
 </p>
 
 Across all experiments, every flaw the agents fixed falls into one of the three categories above.
 
-<!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agentic-data-curation/data_flaws.png" alt="Data flaws the agents found and fixed"> -->
+<!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agentic-data-curation/data_flaws.svg" alt="Data flaws the agents found and fixed"> -->
 <p style="text-align:center;">
-<img src="/assets/agentic-data-curation/data_flaws.png" alt="Eight data flaws the agents found and fixed, grouped by observability, consistency and robustness, each showing the flaw in orange and the fix in green." width="100%"><br>
+<img src="/assets/agentic-data-curation/data_flaws.svg" alt="Eight data flaws the agents found and fixed, grouped by observability, consistency and robustness, each showing the flaw in orange and the fix in green." width="100%"><br>
 <i>Data flaws the agents found and fixed. Observability, (1) pauses, (2) ambiguous cues and (3) an occluded view. Consistency, (4) ambiguous strategy, (5) large motion and (6) retry loops. Robustness, (7) little error margin and (8) no recovery data. Each example shows the flaw (orange) and the agent's fix (green).</i>
 </p>
 
@@ -154,9 +154,9 @@ Across all experiments, every flaw the agents fixed falls into one of the three 
 
 **Not every change helps.** The agents kept a change only if development success improved, and many changes did not improve it. Doubling the noise on *MimicGen Coffee* dropped development success from 97 to 46 of 100. On *robomimic Square*, the agent tried adding demonstrations in which the gripper deliberately closed too high and then retried, hoping to teach recovery. Instead, the policy learned to close too high itself, and success dropped from 98 to 60 of 100, so the agent discarded the change. More noise or longer training helped in some experiments and not in others, which is why the agents checked every change.
 
-<!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agentic-data-curation/agent_changes.png" alt="What the agents changed, kept and discarded"> -->
+<!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/agentic-data-curation/agent_changes.svg" alt="What the agents changed, kept and discarded"> -->
 <p style="text-align:center;">
-<img src="/assets/agentic-data-curation/agent_changes.png" alt="A grid with one row per experiment and one column per change, grouped into code, data collection and training. Filled green dots mark changes kept in the final data or recipe, hollow circles mark changes tried with no gain, and orange slashed circles mark changes that hurt." width="100%"><br>
+<img src="/assets/agentic-data-curation/agent_changes.svg" alt="A grid with one row per experiment and one column per change, grouped into code, data collection and training. Filled green dots mark changes kept in the final data or recipe, hollow circles mark changes tried with no gain, and orange slashed circles mark changes that hurt." width="100%"><br>
 <i>What the agents changed, kept and discarded. Each row is an experiment and each column a change, grouped into changes to the code, the data collection and the training. Filled marks are in the final data or recipe, hollow marks were tried with no gain, and slashed marks were tried and hurt.</i>
 </p>
 
