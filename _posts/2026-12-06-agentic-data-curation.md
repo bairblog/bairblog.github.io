@@ -2,12 +2,12 @@
 layout: post
 title: "Agentic Data Curation: Coding Agents Can Train Robot Policies to Privileged-Code Success Rates"
 date: 2026-12-06 09:00:00
-author: <a href="https://xinyuezhu.com/">Xinyue Zhu</a>, <a href="https://ehehee.github.io/">Shuangyu Xie</a>, <a href="https://keplerc.github.io/">Kaiyuan Chen</a>, <a href="https://uksangyoo.github.io/">Uksang Yoo</a>, <a href="https://yukezhu.me/">Yuke Zhu</a>, <a href="https://jimfan.me/">Linxi “Jim” Fan</a>, <a href="https://blogs.nvidia.com/blog/author/spencerhuang/">Spencer Huang</a>, <a href="https://goldberg.berkeley.edu/">Ken Goldberg</a>
+author: <a href="https://yolandaxzhu.com/">Yolanda X. Zhu</a>, <a href="https://ehehee.github.io/">Shuangyu Xie</a>, <a href="https://keplerc.github.io/">Kaiyuan Chen</a>, <a href="https://uksangyoo.github.io/">Uksang Yoo</a>, <a href="https://yukezhu.me/">Yuke Zhu</a>, <a href="https://jimfan.me/">Linxi “Jim” Fan</a>, <a href="https://blogs.nvidia.com/blog/author/spencerhuang/">Spencer Huang</a>, <a href="https://goldberg.berkeley.edu/">Ken Goldberg</a>
 img: assets/agentic-data-curation/teaser.png
 excerpt_separator: <!--more-->
 based_on:
   title: "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates"
-  authors: "Xinyue Zhu, Shuangyu Xie, Kaiyuan Chen, Uksang Yoo, Yuke Zhu, Linxi Fan, Spencer Huang and Ken Goldberg"
+  authors: "Yolanda X. Zhu, Shuangyu Xie, Kaiyuan Chen, Uksang Yoo, Yuke Zhu, Linxi Fan, Spencer Huang and Ken Goldberg"
   url: "https://arxiv.org/abs/2612.06252"
 visible: True
 show_comments: True
@@ -20,7 +20,7 @@ show_comments: True
 
 <meta name="keywords" content="robot learning, imitation learning, coding agents, data curation, agentic robotics">
 <meta name="description" content="Agentic Data Curation is a fully autonomous Agentic Robotics paradigm in which a coding agent writes privileged code, collects demonstrations, trains a policy, analyzes its failures and refines the code, the data and the training recipe, training policies on eleven tasks to 98.0% average success.">
-<meta name="author" content="Xinyue Zhu, Shuangyu Xie, Kaiyuan Chen, Uksang Yoo, Yuke Zhu, Linxi Fan, Spencer Huang, Ken Goldberg">
+<meta name="author" content="Yolanda X. Zhu, Shuangyu Xie, Kaiyuan Chen, Uksang Yoo, Yuke Zhu, Linxi Fan, Spencer Huang, Ken Goldberg">
 
 Many imitation learning robot policies are trained in simulation with a teacher–student approach, in which a *student* policy imitates a *teacher* that has access to privileged information. The teacher is often privileged code, a program that reads ground-truth object states and contacts, and the student is a policy that sees only sensor inputs such as camera images. With Agentic Robotics, coding agents can write such code easily and quickly, and the code succeeds reliably and can generate millions of demonstrations without human teleoperation.
 
@@ -115,7 +115,7 @@ We ran thirteen experiments covering 25 tasks on nine benchmarks, with single- a
 <i>Policies trained only on agent-curated simulation data, running zero-shot on the real robot. Left, <i>RoboSimStudio Insert Plate</i> (20/20). Right, <i>RoboSimStudio Tape in Drawer</i> (19/20).</i>
 </p>
 
-**New tasks since the paper.** We have since run Agentic Data Curation on five new tasks on humanoids, dexterous hands and a mobile manipulator, bringing the total to 30 tasks from 12 benchmarks. Code, prompts and harness for the new tasks are available in our [repository](https://github.com/XinyueZhuXY/agentic-data-curation/blob/main/docs/new_tasks.md).
+**New tasks since the paper.** We have since run Agentic Data Curation on five new tasks on humanoids, dexterous hands and a mobile manipulator, bringing the total to 30 tasks from 12 benchmarks. Code, prompts and harness for the new tasks are available in our [repository](https://github.com/YolandaXZhu/agentic-data-curation/blob/main/docs/new_tasks.md).
 
 ## What the Agents Discovered
 
@@ -173,7 +173,7 @@ There is much left to do. Agentic Data Curation relies on a simulator with privi
 @article{agenticdatacuration2026,
   title  = {Agentic Data Curation: Coding Agents Can Train Policies
             to Privileged-Code Success Rates},
-  author = {Zhu, Xinyue and Xie, Shuangyu and Chen, Kaiyuan and
+  author = {Zhu, Yolanda X. and Xie, Shuangyu and Chen, Kaiyuan and
             Yoo, Uksang and Zhu, Yuke and Fan, Linxi and
             Huang, Spencer and Goldberg, Ken},
   url    = {https://arxiv.org/abs/2612.06252},
