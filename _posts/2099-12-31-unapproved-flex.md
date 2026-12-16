@@ -8,7 +8,50 @@ display_date: "unpublished"
 draft_label: "unpublished"
 title: "Thanks for Failing: Better Test-Time Search from Wrong Attempts"
 date: 2026-12-15 09:00:00
-author: <a href="https://zwcolin.github.io/">Zirui Wang</a>, Shishir G. Patil, Han Zhang, Wen Ye, Shixing Yu, Yichuan Wang, Qiuyang Mang, Tianyi Jin, Junwei Yu, Jiaxin Ge, Qi Qi, Vishrav Chaudhary, Trevor Darrell, Joseph E. Gonzalez and Ankit Ramchandani
+author_short: >-
+  <a href="https://zwcolin.github.io/">Zirui Wang</a>,
+  <a href="https://shishirpatil.github.io/">Shishir G. Patil</a>,
+  <a href="https://zhhhhahahaha.github.io/">Han Zhang</a>,
+  <a href="https://wen-ye-xwz.github.io/">Wen Ye</a>,
+  <a href="https://billysx.github.io/">Shixing Yu</a>,
+  <a href="https://yichuan-w.github.io/">Yichuan Wang</a>,
+  <a href="https://joyemang33.github.io/">Qiuyang Mang</a>,
+  <a href="https://aclanthology.org/people/tianyi-jin/">Tianyi Jin</a>,
+  <a href="https://yujunwei04.github.io/">Junwei Yu</a>,
+  <a href="https://gejiaxin.org/">Jiaxin Ge</a>,
+  <a href="https://qiqi-helloworld.github.io/">Qi Qi</a>,
+  <a href="https://scholar.google.com/citations?user=CXlp-fcAAAAJ">Vishrav Chaudhary</a>,
+  <a href="https://people.eecs.berkeley.edu/~trevor/">Trevor Darrell</a>,
+  <a href="https://people.eecs.berkeley.edu/~jegonzal/">Joseph E. Gonzalez</a> and
+  <a href="https://www.linkedin.com/in/ankitramchandani/">Ankit Ramchandani</a>
+author: >-
+  <a href="https://zwcolin.github.io/">Zirui Wang</a><sup class="author-affiliation-mark">1,2</sup>,
+  <a href="https://shishirpatil.github.io/">Shishir G. Patil</a><sup class="author-affiliation-mark">1</sup>,
+  <a href="https://zhhhhahahaha.github.io/">Han Zhang</a><sup class="author-affiliation-mark">1,3</sup>,
+  <a href="https://wen-ye-xwz.github.io/">Wen Ye</a><sup class="author-affiliation-mark">1,4</sup>,
+  <a href="https://billysx.github.io/">Shixing Yu</a><sup class="author-affiliation-mark">1,5</sup>,
+  <a href="https://yichuan-w.github.io/">Yichuan Wang</a><sup class="author-affiliation-mark">1,2</sup>,
+  <a href="https://joyemang33.github.io/">Qiuyang Mang</a><sup class="author-affiliation-mark">2</sup>,
+  <a href="https://aclanthology.org/people/tianyi-jin/">Tianyi Jin</a><sup class="author-affiliation-mark">2</sup>,
+  <a href="https://yujunwei04.github.io/">Junwei Yu</a><sup class="author-affiliation-mark">2</sup>,
+  <a href="https://gejiaxin.org/">Jiaxin Ge</a><sup class="author-affiliation-mark">1,2</sup>,
+  <a href="https://qiqi-helloworld.github.io/">Qi Qi</a><sup class="author-affiliation-mark">1</sup>,
+  <a href="https://scholar.google.com/citations?user=CXlp-fcAAAAJ">Vishrav Chaudhary</a><sup class="author-affiliation-mark">1</sup>,
+  <a href="https://people.eecs.berkeley.edu/~trevor/">Trevor Darrell</a><sup class="author-affiliation-mark">2</sup>,
+  <a href="https://people.eecs.berkeley.edu/~jegonzal/">Joseph E. Gonzalez</a><sup class="author-affiliation-mark">2</sup> and
+  <a href="https://www.linkedin.com/in/ankitramchandani/">Ankit Ramchandani</a><sup class="author-affiliation-mark">1</sup>
+affiliation_source: https://arxiv.org/html/2612.21487v1
+affiliation_list:
+  - id: "1"
+    name: Meta Superintelligence Labs
+  - id: "2"
+    name: UC Berkeley
+  - id: "3"
+    name: UCLA
+  - id: "4"
+    name: University of Southern California
+  - id: "5"
+    name: Cornell University
 # PRODUCTION (uncomment after uploading to /static/blog/flex/):
 # img: https://bair.berkeley.edu/static/blog/flex/cover.png
 # PREVIEW (github.io) - use until server static upload:
@@ -30,6 +73,7 @@ forward pass per token.
 
 <style>
 .flex-fig { text-align: center; margin: 1.8em 0; }
+.flex-fig a { display: block; cursor: zoom-in; }
 .flex-fig img { display: block; width: 100%; height: auto; margin: 0 auto; }
 .flex-fig figcaption { font-size: 0.9em; font-style: italic; line-height: 1.45; max-width: 94%; margin: 0.7em auto 0; }
 .flex-fig table { margin: 0 auto; font-size: 0.9em; }
@@ -40,7 +84,7 @@ forward pass per token.
 
 <figure class="flex-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/flex/trap.png" alt="Eight attempts per method on one AIME 2025 problem"> -->
-<img src="/assets/flex/trap.png" alt="Eight attempts per method on one AIME 2025 problem: independent sampling scatters across wrong answers, sequential revision returns 1274 eight times, and FLEx finds 588 on its second attempt">
+<a href="/assets/flex/trap.png" title="Open full-size figure"><img src="/assets/flex/trap.png" alt="Eight attempts per method on one AIME 2025 problem: independent sampling scatters across wrong answers, sequential revision returns 1274 eight times, and FLEx finds 588 on its second attempt"></a>
 <figcaption>AIME 2025 problem 2, Qwen3 4B, reference answer <b>588</b>. After eight attempts, independent
 sampling has produced seven distinct answers and no solution, sequential revision has returned 1274
 eight times, and FLEx <b>solved it on its second attempt and stopped</b>.</figcaption>
@@ -61,7 +105,7 @@ difference at 8.2 points of solve@8 across eight models and six benchmarks.
 
 <figure class="flex-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/flex/flex-animated.gif" alt="FLEx decoding animation"> -->
-<img src="/assets/flex/flex-animated.gif" alt="A clean context and a failure-conditioned context decode together; their logits are contrasted at every token, and each failed attempt is appended to the failure context">
+<a href="/assets/flex/flex-animated.gif" title="Open full-size figure"><img src="/assets/flex/flex-animated.gif" alt="A clean context and a failure-conditioned context decode together; their logits are contrasted at every token, and each failed attempt is appended to the failure context"></a>
 <figcaption>Two contexts decode in lockstep from one set of weights. The clean context holds the
 problem alone. The failure-conditioned context grows by one failed attempt and its feedback after
 every try. At each token we contrast the two sets of logits and sample from the result.</figcaption>
@@ -101,7 +145,7 @@ attempt went modular and botched it. That gap is exactly what we subtract.
 
 <figure class="flex-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/flex/logit.png" alt="Next-token probabilities at one decoding step"> -->
-<img src="/assets/flex/logit.png" alt="Next-token probabilities under the clean context, the failure-conditioned context, and the FLEx combination">
+<a href="/assets/flex/logit.png" title="Open full-size figure"><img src="/assets/flex/logit.png" alt="Next-token probabilities under the clean context, the failure-conditioned context, and the FLEx combination"></a>
 <figcaption>Qwen3 8B, AIME 2025, decoding step 251, at λ = 0.8 and α = 1e−3. For each candidate the
 three bars are the clean context, the failure context, and the FLEx combination; the number on the
 right is FLEx's probability. Both contexts lead with <b>modular</b>; the combination leads with
@@ -130,7 +174,7 @@ because the two contexts agree there and the difference term is near zero.
 
 <figure class="flex-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/flex/walk.png" alt="A span of the generated attempt"> -->
-<img src="/assets/flex/walk.png" alt="A span of the generated attempt with two highlighted tokens, substitution and consider, where the contrast changes the leading token">
+<a href="/assets/flex/walk.png" title="Open full-size figure"><img src="/assets/flex/walk.png" alt="A span of the generated attempt with two highlighted tokens, substitution and consider, where the contrast changes the leading token"></a>
 <figcaption>A span of the generated attempt around that step. <b>The highlighted tokens are the
 positions where the contrast changes which token leads</b>; "substitution" is the step shown above.</figcaption>
 </figure>
@@ -147,7 +191,7 @@ Solve@8 is the fraction of problems solved by at least one of them.
 
 <figure class="flex-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/flex/scale.png" alt="Solve rate against attempt budget for eight models"> -->
-<img src="/assets/flex/scale.png" alt="Cumulative solve rate against attempt budget for eight models, comparing independent sampling, sequential revision and FLEx">
+<a href="/assets/flex/scale.png" title="Open full-size figure"><img src="/assets/flex/scale.png" alt="Cumulative solve rate against attempt budget for eight models, comparing independent sampling, sequential revision and FLEx"></a>
 <figcaption>Cumulative solve rate against attempt budget <i>k</i>, averaged over the six benchmarks, for
 all eight models. Every panel spans 30 percentage points, so a gap of the same height means the same
 gap in solve rate anywhere in the grid; the starting value differs by model. The shaded band is FLEx's
@@ -177,7 +221,7 @@ $$z_c+\lambda(z_c-z_f)$$, which adds the last 1.63pp and wins on seven of the ei
 
 <figure class="flex-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/flex/t1.png" alt="Difference in solve@8 against independent sampling"> -->
-<img src="/assets/flex/t1.png" alt="Difference in average solve@8 against independent sampling, with 95% confidence intervals, for five methods on eight models">
+<a href="/assets/flex/t1.png" title="Open full-size figure"><img src="/assets/flex/t1.png" alt="Difference in average solve@8 against independent sampling, with 95% confidence intervals, for five methods on eight models"></a>
 <figcaption>Solve@8 averaged over the six benchmarks, as the difference against independent sampling,
 with a bootstrapped 95% confidence interval. The zero line is independent sampling itself; the number
 at the right of each row is that method's absolute average. <b>FLEx clears zero on all eight models,
@@ -192,7 +236,7 @@ across the eight attempts on the four mathematics benchmarks:
 
 <figure class="flex-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/flex/div.png" alt="Increase in unique-answer fraction"> -->
-<img src="/assets/flex/div.png" alt="Increase in unique-answer fraction for FLEx over independent sampling, per model">
+<a href="/assets/flex/div.png" title="Open full-size figure"><img src="/assets/flex/div.png" alt="Increase in unique-answer fraction for FLEx over independent sampling, per model"></a>
 <figcaption>Unique-answer fraction, FLEx minus independent sampling, in percentage points.
 <b>Averages: +5.9pp over all problems, +7.3pp restricted to problems that no method solves.</b>
 The gap widens on the hard problems, where the extra exploration is still searching.</figcaption>
@@ -205,7 +249,7 @@ The method keeps paying out on each.
 
 <figure class="flex-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/flex/nfail.png" alt="Solve rate for different numbers of retained failures"> -->
-<img src="/assets/flex/nfail.png" alt="Solve rate against attempt budget for different numbers of retained failures">
+<a href="/assets/flex/nfail.png" title="Open full-size figure"><img src="/assets/flex/nfail.png" alt="Solve rate against attempt budget for different numbers of retained failures"></a>
 <figcaption>Qwen3 4B, Avg@5 over AIME 2025, AIME 2026 and HMMT 2026, where we keep <i>n</i> failures in
 the failure-conditioned context. <b>Solve@8 rises monotonically with retained failures: 35.5 → 40.0.</b>
 With <i>n</i> = 0 the contrast has nothing to subtract and the curve lands at 35.5, within 0.7pp of the
@@ -221,7 +265,7 @@ context window:
 
 <figure class="flex-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/flex/k256.png" alt="Cumulative solve rate from 1 to 256 attempts"> -->
-<img src="/assets/flex/k256.png" alt="Cumulative solve rate from 1 to 256 attempts">
+<a href="/assets/flex/k256.png" title="Open full-size figure"><img src="/assets/flex/k256.png" alt="Cumulative solve rate from 1 to 256 attempts"></a>
 <figcaption>Qwen3 4B, Avg@5 over AIME 2025 and HMMT 2026, log-scaled budget. <b>FLEx is above
 independent sampling from k = 2 onward, peaking at +9.4pp around k = 125, and reaches the coverage of
 256 independent attempts after about 104.</b> The shaded band is that gain. Sequential revision flattens
@@ -268,7 +312,7 @@ budget:
 
 <figure class="flex-fig">
 <!-- PRODUCTION: <img src="https://bair.berkeley.edu/static/blog/flex/t2.png" alt="Out-of-distribution pass@8 after fine-tuning"> -->
-<img src="/assets/flex/t2.png" alt="Out-of-distribution pass@8 after fine-tuning on data collected by each search, across four training configurations">
+<a href="/assets/flex/t2.png" title="Open full-size figure"><img src="/assets/flex/t2.png" alt="Out-of-distribution pass@8 after fine-tuning on data collected by each search, across four training configurations"></a>
 <figcaption>Downstream accuracy after rejection sampling and supervised fine-tuning on Qwen3 4B,
 averaged over the four held-out mathematics benchmarks. The dashed line is the base model. All
 evaluation uses independent sampling. <b>Under a matched token budget keeping all correct trajectories,
