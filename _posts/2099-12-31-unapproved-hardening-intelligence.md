@@ -4,6 +4,7 @@ permalink: /2026/12/21/hardening-intelligence/
 published: false
 display_date: "unpublished"
 draft_label: "unpublished"
+approval_label: "approved"
 layout:             post
 title:              "Hardening Neural Networks for Space"
 date:               2026-12-21  9:00:00
