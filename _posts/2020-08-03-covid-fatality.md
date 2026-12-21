@@ -204,4 +204,4 @@ This blog post is based on the following paper:
 [2]:https://statistics.fas.harvard.edu/files/statistics-2/files/statistical_paradises_and_paradoxes.pdf
 [3]:http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=08B82F2D1BB0D1C5EEDE33856D698AF5?doi=10.1.1.44.5270&rep=rep1&type=pdf
 [4]:https://www.umass.edu/sphhs/person/faculty/nicholas-g-reich
-[5]:"https://hdsr.mitpress.mit.edu/pub/y9vc2u36/release/6"
+[5]:https://hdsr.mitpress.mit.edu/pub/y9vc2u36/release/6

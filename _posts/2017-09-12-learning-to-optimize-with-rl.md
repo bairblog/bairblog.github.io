@@ -24,7 +24,7 @@ Doing so, however, requires overcoming a fundamental obstacle: how do we paramet
 
 One of the most common types of algorithms used in machine learning is continuous optimization algorithms. Several popular algorithms exist, including gradient descent, momentum, AdaGrad and ADAM. We consider the problem of automatically designing such algorithms. Why do we want to do this? There are two reasons: first, many optimization algorithms are devised under the assumption of convexity and applied to non-convex objective functions; by learning the optimization algorithm under the same setting as it will actually be used in practice, the learned optimization algorithm could hopefully achieve better performance. Second, devising new optimization algorithms manually is usually laborious and can take months or years; learning the optimization algorithm could reduce the amount of manual labour.
 
-## <a name="framework"></a> Learning to Optimize
+## <span id="framework"></span> Learning to Optimize
 
 In our paper last year \([Li & Malik, 2016][li2016]\), we introduced a framework for learning optimization algorithms, known as "Learning to Optimize". We note that soon after our paper appeared, \([Andrychowicz et al., 2016][andrychowicz2016]\) also independently proposed a similar idea.
 

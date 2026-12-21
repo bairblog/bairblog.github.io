@@ -98,7 +98,7 @@ S. Tulsiani, T. Zhou, A. A. Efros, J. Malik. In CVPR, 2017 . ([pdf](https://arxi
 T. Zhou, M. Brown, N. Snavely, D. Lowe. In CVPR, 2017. ([pdf](https://arxiv.org/pdf/1704.07813.pdf), [code](https://github.com/tinghuiz/SfMLearner), [webpage](https://people.eecs.berkeley.edu/~tinghuiz/projects/SfMLearner/))
 
 
-**Other recent multi-view supervised 3D prediction approaches:**<a name="refs"></a>
+**Other recent multi-view supervised 3D prediction approaches:**<span id="refs"></span>
 
 * [*Unsupervised CNN for Single View Depth Estimation: Geometry to the Rescue.*](https://arxiv.org/abs/1603.04992) <br>
 R. Garg, B. G. Vijay Kumar, G. Carneiro, I. Reid. In ECCV, 2016.

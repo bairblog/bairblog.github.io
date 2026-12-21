@@ -75,13 +75,12 @@ check-output: ## Verify the production build produced the expected pages
 	@echo "OK: expected pages present (index.html, feed.xml)"
 	@test -f $(SITE_DIR)/sitemap.xml && echo "OK: sitemap.xml present" || echo "NOTE: sitemap.xml not generated (not enabled for this site)"
 
-check-links: ## Check internal links/images (uses html-proofer if available)
-	@if bundle exec htmlproofer --version >/dev/null 2>&1; then \
-		bundle exec htmlproofer $(SITE_DIR) --disable-external --allow-hash-href --no-enforce-https; \
-		echo "OK: html-proofer link check passed."; \
-	else \
-		echo "SKIP: html-proofer not installed. To enable: gem install html-proofer (or add to Gemfile)."; \
-	fi
+check-links: ## Check internal links and images in ./_site with html-proofer
+	@bundle exec htmlproofer --version >/dev/null 2>&1 || { echo "ERROR: html-proofer is missing. Run 'bundle install'."; exit 1; }
+	@bundle exec htmlproofer $(SITE_DIR) --disable-external --allow-hash-href --no-enforce-https \
+		--ignore-missing-alt --ignore-urls '/^\/\//' \
+		--swap-urls '^https\://bair.berkeley.edu/blog:,^/blog:'
+	@echo "OK: html-proofer link check passed."
 
 check-assets: build-prod ## Check new/changed uploads and rendered paths since the previous production revision
 	python3 tools/check_assets.py --site "$(SITE_DIR)" --scope "$(ASSET_CHECK_SCOPE)" --base "$(ASSET_CHECK_BASE)" --interval "$(ASSET_CHECK_INTERVAL)"

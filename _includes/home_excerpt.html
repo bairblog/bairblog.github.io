@@ -4,7 +4,9 @@
   Captions (centred or italic paragraphs), media, footnotes and commented-out
   markup are passed over. Only a teaser with no text at all puts it on its own line.
 {% endcomment -%}
-{%- assign ex = post.excerpt | strip -%}
+{%- comment %} Footnotes and references are only in the full post, so jump links open it there. {% endcomment -%}
+{%- capture post_jump %}href="{{ post.url | prepend: site.baseurl }}#{% endcapture -%}
+{%- assign ex = post.excerpt | strip | replace: 'href="#', post_jump -%}
 {%- assign last_char = ex | slice: -1, 1 -%}
 {%- capture arrow %}href="{{ post.url | prepend: site.baseurl }}" aria-label="Continue reading: {{ post.title | strip_html | escape_once }}"><span aria-hidden="true">&rarr;</span></a>{% endcapture -%}
 {%- if last_char != '>' -%}
