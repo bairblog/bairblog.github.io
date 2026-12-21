@@ -1,13 +1,10 @@
 ---
 slug: hardening-intelligence
-permalink: /2026/12/21/hardening-intelligence/
-published: false
-display_date: "unpublished"
-draft_label: "unpublished"
-approval_label: "approved"
+permalink: /2026/12/22/hardening-intelligence/
+published: true
 layout:             post
 title:              "Hardening Neural Networks for Space"
-date:               2026-12-21  9:00:00
+date:               2026-12-22 09:00:00 -0800
 author_short:             <a href="https://peterma.ca/">Peter Ma</a> and <a href="https://joshbloom.org/">Joshua S. Bloom</a>
 author:             <a href="https://peterma.ca/">Peter Ma</a><sup class="author-affiliation-mark">1</sup> and <a href="https://joshbloom.org/">Joshua S. Bloom</a><sup class="author-affiliation-mark">1</sup>
 affiliation_list:
@@ -29,7 +26,7 @@ visible:            True
 show_comments:      False
 ---
 
-With recent [excitement](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex) on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model's weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model's performance. We introduce [**Projection Healing**]({{ page.based_on.url }}), a runtime defense that detects this damage and repairs both the weights and activations at inference time, without keeping extra copies of the network. On commodity hardware, it gives roughly a 2× increase in survivability.
+With recent [excitement](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex) on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model's weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model's performance. We introduce [Projection Healing]({{ page.based_on.url }}), a runtime defense that detects this damage and repairs both the weights and activations at inference time, without keeping extra copies of the network. On commodity hardware, it gives roughly a 2× increase in survivability.
 
 <!--more-->
 
@@ -49,7 +46,7 @@ Typical model weights are stored on a GPU's High Bandwidth Memory (HBM). The par
 <br><i><b>Stacked High Bandwidth Memory.</b> HBM reaches its bandwidth by stacking DRAM dies and connecting them with through-silicon vias. Source: Semiconductor Engineering.</i>
 </p>
 
-This is great news, until a high-energy particle strikes the silicon. Whether it's from nuclear reactions or cosmic rays in space, these particles interact with our chips and can leave a tracks of cascading charge that flips a stored bit as it dumps its kinetic energy into our equipment. Typically, modern memory includes error-correcting codes (ECC), but standard ECC is built for single-bit errors. In a stacked device, one particle can disturb cells both across a die and down through the stack. The result is an annoying cluster of corrupted cells—a multi-bit upset—which ECC struggles to correct. Left untreated, the model then runs on damaged weights, and when there is no label at inference time, performance fails silently.
+This is great news, until a high-energy particle strikes the silicon. Whether it's from nuclear reactions or cosmic rays in space, these particles interact with our chips and can leave tracks of cascading charge that flips a stored bit as it dumps its kinetic energy into our equipment. Typically, modern memory includes error-correcting codes (ECC), but standard ECC is built for single-bit errors. In a stacked device, one particle can disturb cells both across a die and down through the stack. The result is an annoying cluster of corrupted cells—a multi-bit upset—which ECC struggles to correct. Left untreated, the model then runs on damaged weights, and when there is no label at inference time, performance fails silently.
 
 ## Our solution: Projection Healing
 

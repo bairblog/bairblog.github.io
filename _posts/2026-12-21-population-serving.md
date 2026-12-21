@@ -1,9 +1,9 @@
 ---
 slug: population-serving
-permalink: /2026/12/28/population-serving/
+permalink: /2026/12/21/population-serving/
 layout: post
 title: "Learning Continually from Inference Compute"
-date: 2026-12-28 09:00:00 -0800
+date: 2026-12-21 12:54:00 -0800
 author_short: >-
   <a href="https://akshat57.github.io/">Akshat Gupta</a>,
   <a href="https://www.linkedin.com/in/marquita-ellis-97509439/">Marquita Ellis</a>,
@@ -31,10 +31,7 @@ excerpt: >-
   scores them on their own traffic, and periodically merges them. We study
   learning under heterogeneous requests, imperfect verifiers, and forgetting.
 visible: true
-published: false
-display_date: "unpublished"
-draft_label: "unpublished"
-approval_label: "approved"
+published: true
 figure_numbers: false
 population_serving: true
 originally_at:

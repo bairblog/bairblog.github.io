@@ -65,19 +65,57 @@ However, the success of the student policy depends heavily on the quality of the
 .adc-figure { margin: 2rem auto; }
 .adc-figure a { display: block; cursor: zoom-in; }
 .adc-figure img { display: block; width: 100%; height: auto; }
+/* The artwork is drawn to one scale, 486 units across or 234. Showing the narrow
+   figures at 234/486 of the 720px column keeps lettering the same size in all. */
+.adc-figure--half a { width: 347px; max-width: 100%; margin: 0 auto; }
+#main-content .adc-figure--half figcaption { width: fit-content; max-width: min(100%, 520px); margin-left: auto; margin-right: auto; text-wrap: balance; }
 .adc-pair {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
 }
-.adc-results {
-  margin: 0 auto;
-  min-width: 680px;
-  font: 15px/1.5 var(--font-ui);
+/* Results table. The site numbers figure captions; this one is a table, so it
+   takes its own label and leaves the figure count alone. */
+#main-content .adc-figure.adc-table figcaption::before { counter-increment: none; content: "Table " "1. "; }
+.post-content .adc-results {
+  display: table;
+  width: 100%;
+  margin: 0;
+  border-bottom: 1px solid var(--bm-ink);
+  font: 14px/1.4 var(--font-ui);
   font-variant-numeric: tabular-nums;
   overflow-wrap: normal;
 }
-.adc-results :is(th, td):nth-child(n+3) { text-align: right; }
+.post-content .adc-results > :is(thead, tbody) > tr > :is(th, td) { padding: 7px 8px; border: 0; line-height: 1.4; text-align: right; }
+.post-content .adc-results > :is(thead, tbody) > tr > :first-child { padding-left: 0; }
+.post-content .adc-results > thead > tr > th { vertical-align: bottom; font-size: 13px; }
+.post-content .adc-results > thead > tr:first-child > th { border-top: 1px solid var(--bm-ink); }
+.post-content .adc-results > thead > tr > th[colspan] { border-bottom: 1px solid var(--bm-rule-strong); text-align: center; }
+.post-content .adc-results > thead > tr:first-child > :nth-child(-n+2),
+.post-content .adc-results > tbody > tr > :nth-child(-n+2) { text-align: left; }
+.post-content .adc-results > thead > tr:last-child > th { padding-left: 8px; }
+.post-content .adc-results > tbody > tr > th { font-weight: 400; color: inherit; }
+.post-content .adc-results > tbody > tr + tr > * { border-top: 1px solid var(--bm-rule); }
+.post-content .adc-results > tbody > tr:first-child > *,
+.post-content .adc-results > tbody > tr.adc-mean > * { border-top: 1px solid var(--bm-ink); }
+.post-content .adc-results > tbody > tr.adc-mean > * { font-weight: 600; }
+.post-content .adc-results > tbody > tr > td:last-child,
+.post-content .adc-results > thead > tr:last-child > th:last-child { background: var(--bm-tint); color: var(--bm-ink); font-weight: 600; }
+.post-content .adc-results > thead > tr > th,
+.post-content .adc-results > tbody > tr > td { white-space: nowrap; }
+.post-content .adc-results sup { display: inline-block; width: 0; overflow: visible; line-height: 0; }
+.adc-policy { display: none; }
+@media (max-width: 700px) {
+  /* The policy moves under the task, so every result column fits without scrolling. */
+  .post-content .adc-results > thead > tr:first-child > :nth-child(2),
+  .post-content .adc-results > tbody > tr > :nth-child(2) { display: none; }
+  .adc-policy { display: block; color: var(--bm-muted); font-size: 12px; font-style: normal; }
+  .post-content .adc-results { font-size: 13px; }
+  .post-content .adc-results > thead > tr > th { font-size: 11px; }
+  .post-content .adc-results > :is(thead, tbody) > tr > :is(th, td) { padding: 6px 5px; }
+  .post-content .adc-results > :is(thead, tbody) > tr > :first-child { padding-left: 0; }
+  .post-content .adc-results > thead > tr:last-child > th { padding-left: 5px; }
+}
 </style>
 
 <figure class="adc-figure">
@@ -92,7 +130,7 @@ However, the success of the student policy depends heavily on the quality of the
 
 To see where the gap comes from, we held everything fixed except the data. For each of four *MimicGen* tasks, four different coding agents each wrote their own privileged code. All sixteen programs succeed on at least 97% of scenes. We then trained the same ACT policy, with identical settings, on 1,000 demonstrations from each program.
 
-<figure class="adc-figure" style="max-width: 640px;">
+<figure class="adc-figure adc-figure--half">
   <a href="{{ adc_media }}/gap.svg" title="Open full-size image">
     <img src="{{ adc_media }}/gap.svg" width="715" height="586"
          alt="For four MimicGen tasks, four programs all succeed on at least 97% of scenes (blue), yet the policies trained on their data (orange) range from 10% to 69% success.">
@@ -133,30 +171,33 @@ To keep the reported numbers honest, the agent works only on development scenes,
 
 We ran thirteen experiments covering 25 tasks on nine benchmarks, with single- and dual-arm robots, state and image inputs, and six policy architectures, from state-based BC-RNN to the vision-language-action models SmolVLA and π<sub>0.5</sub>. For each task we compare policies that differ only in their training data and recipe. **Benchmark data** are the benchmark's published demonstrations with its official training recipe. **Initial code data** come from the agent's first privileged code. **Final code data** come from its final code after all iterations.
 
-<div style="overflow-x:auto;">
-<table class="adc-results" aria-describedby="adc-results-note">
+<figure class="adc-figure adc-table">
+<table class="adc-results">
 <thead>
-<tr><th style="text-align:left">Task</th><th style="text-align:left">Policy</th><th>Privileged code</th><th>Benchmark data</th><th>Initial code data</th><th>Final code data</th></tr>
+<tr><th scope="col" rowspan="2">Task</th><th scope="col" rowspan="2">Policy</th><th scope="col" rowspan="2">Privileged<br>code</th><th scope="colgroup" colspan="3">Policy trained on</th></tr>
+<tr><th scope="col">Benchmark<br>data</th><th scope="col">Initial<br>code data</th><th scope="col">Final<br>code data</th></tr>
 </thead>
 <tbody>
-<tr><td><i>robomimic Square</i></td><td>BC-RNN</td><td>100.0</td><td>69.0</td><td>0.0</td><td><b>100.0</b></td></tr>
-<tr><td><i>MimicGen Three Piece Assembly</i></td><td>BC-Transformer</td><td>97.0</td><td>11.5</td><td>15.5</td><td><b>97.0</b></td></tr>
-<tr><td><i>RoboTwin 2.0 Pick Dual Bottles</i></td><td>Diffusion Policy</td><td>99.2</td><td>41.5</td><td>85.5</td><td><b>100.0</b></td></tr>
-<tr><td><i>MimicGen Kitchen</i></td><td>Diffusion Policy</td><td>98.2</td><td>61.0</td><td>33.5</td><td><b>98.0</b></td></tr>
-<tr><td><i>SimScale Put Pot on Cooktop</i></td><td>Diffusion Policy</td><td>100.0</td><td>42.0</td><td>2.5</td><td><b>97.5</b></td></tr>
-<tr><td><i>ALOHA Insertion</i></td><td>ACT</td><td>100.0</td><td>22.5</td><td>37.0</td><td><b>99.5</b></td></tr>
-<tr><td><i>MimicGen Coffee</i></td><td>ACT</td><td>98.6</td><td>45.0</td><td>42.5</td><td><b>98.5</b></td></tr>
-<tr><td><i>VABAR Scissor Hanging</i></td><td>ACT</td><td>100.0</td><td>13.5</td><td>8.5</td><td><b>97.0</b></td></tr>
-<tr><td><i>ManiSkill3 LiftPegUpright</i></td><td>ACT</td><td>99.4</td><td>51.5</td><td>97.0</td><td><b>98.0</b></td></tr>
-<tr><td><i>RoboSimStudio Insert Plate</i> (twin)</td><td>ACT</td><td>99.4</td><td>N/A</td><td>16.0</td><td><b>95.0</b></td></tr>
-<tr><td><i>RoboSimStudio Tape in Drawer</i> (twin)</td><td>ACT</td><td>98.2</td><td>N/A</td><td>6.5</td><td><b>97.5</b></td></tr>
-<tr><td><b>Mean</b></td><td></td><td>99.1</td><td>39.7*</td><td>31.3</td><td><b>98.0</b></td></tr>
-<tr><td><i>LIBERO-Long</i>, 10 tasks, one policy</td><td>SmolVLA</td><td>99.6</td><td>71.4</td><td>33.4</td><td><b>93.6</b></td></tr>
-<tr><td><i>RoboTwin 2.0</i>, 5 bimanual tasks, one policy</td><td>π<sub>0.5</sub></td><td>99.5</td><td>47.6</td><td>82.8</td><td><b>96.8</b></td></tr>
+<tr><th scope="row"><i>robomimic Square</i><span class="adc-policy">BC-RNN</span></th><td>BC-RNN</td><td>100.0</td><td>69.0</td><td>0.0</td><td>100.0</td></tr>
+<tr><th scope="row"><i>MimicGen Three Piece Assembly</i><span class="adc-policy">BC-Transformer</span></th><td>BC-Transformer</td><td>97.0</td><td>11.5</td><td>15.5</td><td>97.0</td></tr>
+<tr><th scope="row"><i>RoboTwin 2.0 Pick Dual Bottles</i><span class="adc-policy">Diffusion Policy</span></th><td>Diffusion Policy</td><td>99.2</td><td>41.5</td><td>85.5</td><td>100.0</td></tr>
+<tr><th scope="row"><i>MimicGen Kitchen</i><span class="adc-policy">Diffusion Policy</span></th><td>Diffusion Policy</td><td>98.2</td><td>61.0</td><td>33.5</td><td>98.0</td></tr>
+<tr><th scope="row"><i>SimScale Put Pot on Cooktop</i><span class="adc-policy">Diffusion Policy</span></th><td>Diffusion Policy</td><td>100.0</td><td>42.0</td><td>2.5</td><td>97.5</td></tr>
+<tr><th scope="row"><i>ALOHA Insertion</i><span class="adc-policy">ACT</span></th><td>ACT</td><td>100.0</td><td>22.5</td><td>37.0</td><td>99.5</td></tr>
+<tr><th scope="row"><i>MimicGen Coffee</i><span class="adc-policy">ACT</span></th><td>ACT</td><td>98.6</td><td>45.0</td><td>42.5</td><td>98.5</td></tr>
+<tr><th scope="row"><i>VABAR Scissor Hanging</i><span class="adc-policy">ACT</span></th><td>ACT</td><td>100.0</td><td>13.5</td><td>8.5</td><td>97.0</td></tr>
+<tr><th scope="row"><i>ManiSkill3 LiftPegUpright</i><span class="adc-policy">ACT</span></th><td>ACT</td><td>99.4</td><td>51.5</td><td>97.0</td><td>98.0</td></tr>
+<tr><th scope="row"><i>RoboSimStudio Insert Plate</i> (twin)<span class="adc-policy">ACT</span></th><td>ACT</td><td>99.4</td><td><span title="No benchmark data">–</span></td><td>16.0</td><td>95.0</td></tr>
+<tr><th scope="row"><i>RoboSimStudio Tape in Drawer</i> (twin)<span class="adc-policy">ACT</span></th><td>ACT</td><td>98.2</td><td><span title="No benchmark data">–</span></td><td>6.5</td><td>97.5</td></tr>
+<tr class="adc-mean"><th scope="row">Mean</th><td></td><td>99.1</td><td>39.7<sup>*</sup></td><td>31.3</td><td>98.0</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="row"><i>LIBERO-Long</i>, 10 tasks, one policy<span class="adc-policy">SmolVLA</span></th><td>SmolVLA</td><td>99.6</td><td>71.4</td><td>33.4</td><td>93.6</td></tr>
+<tr><th scope="row"><i>RoboTwin 2.0</i>, 5 bimanual tasks, one policy<span class="adc-policy">π<sub>0.5</sub></span></th><td>π<sub>0.5</sub></td><td>99.5</td><td>47.6</td><td>82.8</td><td>96.8</td></tr>
 </tbody>
 </table>
-</div>
-<p><i class="wordWide" id="adc-results-note">Success (%) on 200 held-out scenes per single task and 50 per task for the multi-task suites. *The two digital-twin tasks have no benchmark data, so the benchmark mean is over the other nine tasks.</i></p>
+<figcaption><b>Success rate (%) by training data.</b> Each single task is tested on 200 held-out scenes, and the two multi-task suites (bottom) on 50 per task. <sup>*</sup>The two digital-twin tasks have no benchmark data, so the benchmark mean is over the other nine tasks.</figcaption>
+</figure>
 
 **Agents close the gap.** Starting from their initial code data, the agents raise average success over the eleven single tasks from 31.3% to 98.0%, and every task reaches at least 95%. On each of the nine tasks with benchmark data, the final policies beat those trained on the benchmark's published data and recipe by at least 31 points, and by 58.7 points on average. The agents' *first* code is no better than the benchmarks (35.8% vs. 39.7% on these nine tasks), so the gains come from the iterations that follow.
 
@@ -186,7 +227,7 @@ We ran thirteen experiments covering 25 tasks on nine benchmarks, with single- a
 
 The agents' logs show how these gains were reached. In every run, the agent measures, hypothesizes, intervenes and checks, much as a careful engineer would. Here is one run on *MimicGen Coffee*.
 
-<figure class="adc-figure" style="max-width: 640px;">
+<figure class="adc-figure adc-figure--half">
   <a href="{{ adc_media }}/coffee_run.svg" title="Open full-size image">
     <img src="{{ adc_media }}/coffee_run.svg" width="715" height="744"
          alt="Each iteration of the MimicGen Coffee run measures, hypothesizes, intervenes and checks. The agent switches to one grasp angle, replans after 2 instead of 20 actions and adds action noise, raising held-out success from 42.5% to 98.5%.">
@@ -197,17 +238,17 @@ The agents' logs show how these gains were reached. In every run, the agent meas
 <figure class="adc-figure">
   <div class="adc-pair">
     <div>
-      <video data-scrub controls autoplay loop muted playsinline preload="metadata"
+      <video data-scrub data-speed="2" controls autoplay loop muted playsinline preload="metadata"
              poster="{{ adc_media }}/coffee_before.jpg" src="{{ adc_media }}/coffee_before.mp4"
              aria-label="MimicGen Coffee policy before Agentic Data Curation"></video>
     </div>
     <div>
-      <video data-scrub controls autoplay loop muted playsinline preload="metadata"
+      <video data-scrub data-speed="2" controls autoplay loop muted playsinline preload="metadata"
              poster="{{ adc_media }}/coffee_after.jpg" src="{{ adc_media }}/coffee_after.mp4"
              aria-label="MimicGen Coffee policy after Agentic Data Curation"></video>
     </div>
   </div>
-  <figcaption><b><i>MimicGen Coffee</i>.</b> Left, the policy trained on initial code data jams the pod tilted on the holder, so the lid cannot close. Right, the policy trained on final code data inserts the pod and closes the lid.</figcaption>
+  <figcaption><b><i>MimicGen Coffee</i>.</b> Left, the policy trained on initial code data jams the pod tilted on the holder, so the lid cannot close. Right, the policy trained on final code data inserts the pod and closes the lid. Videos play at 2× speed.</figcaption>
 </figure>
 
 Across all experiments, every flaw the agents fixed falls into one of the three categories above.

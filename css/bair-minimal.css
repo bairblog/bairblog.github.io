@@ -70,6 +70,7 @@ html {
   --bm-rule-strong: #C9CED4; /* link underlines */
   --bm-field: #BCC2C9;       /* input underlines, disabled labels */
   --bm-brand: #003262;       /* Berkeley blue: quote and notice edges */
+  --bm-date: #56A9F2;        /* dates under a byline: a soft blue, quieter than a link */
   --bm-accent: #0066CC;      /* the site's link blue: hover */
   --bm-tint: #EFF5FB;        /* light blue: the editors' posts in the home list */
   --bm-sans: var(--font-ui);
@@ -250,26 +251,28 @@ html {
   color: inherit;
 }
 
-/* The date sits on its own line under the authors, in a quieter grey, so a
+/* The date sits on its own line under the authors, in a soft blue, so a
    byline of any length wraps without stranding it mid-line. */
-.post-header .post-date,
-/* Author names are in the brand blue, on the list and on the post; the date stays grey. */
+.post-header .post-date { color: var(--bm-date); }
+
+/* Author names are in the brand blue, on the list and on the post; the date is a softer blue. */
 #main-content .post-authors,
 #main-content .post-authors a {
   color: var(--bm-brand);
 }
 
-.posts .post-meta + .post-meta {
-  font-size: 13px;
+.posts .post-meta ~ .post-meta {
   font-weight: 400;
   letter-spacing: 0;
-  color: var(--bm-faint);
+  color: var(--bm-date);
 }
 
 .post-header .post-date,
-.posts .post-meta + .post-meta {
+.posts .post-meta ~ .post-meta {
   display: block;
   margin-top: 6px;
+  font-family: "IBM Plex Mono", var(--bm-mono);
+  font-size: 12.5px;
   white-space: nowrap;
 }
 
@@ -283,7 +286,7 @@ html {
 }
 
 .post-header .post-affiliations {
-  margin-top: 8px;
+  margin-top: 6px;
   font-size: 12px;
   line-height: 1.6;
   color: var(--bm-muted);
@@ -348,14 +351,33 @@ html {
   display: none;
 }
 
-/* "Continue" */
-.posts .post > a:last-of-type {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  font-size: 14px;
-  font-weight: 600;
+/* The arrow that opens a post: a bare grey arrow, angled up like a link's,
+   closing the last paragraph. It lifts on hover and dips when pressed. */
+.posts .post a.post-more {
+  position: relative;
+  display: inline-block;
+  margin-left: 3px;
+  color: #84909B;
+  font-family: var(--bm-sans);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1;
+  text-decoration: none;
+  transition: color .15s ease, transform .15s ease;
 }
+
+.posts .post a.post-more--line { display: block; width: max-content; margin: 16px 0 0; }
+
+/* Enlarges the tap area without moving the text around it. */
+.posts .post a.post-more::before { content: ""; position: absolute; inset: -12px; }
+
+.posts .post a.post-more:hover,
+.posts .post a.post-more:focus { color: var(--bm-brand); text-decoration: none; transform: translate(2px, -2px); }
+.posts .post a.post-more:active { transform: scale(.88); }
+
+/* Turned, not set as the diagonal arrow character, which phones draw as an emoji. */
+.posts .post a.post-more span { display: inline-block; transform: rotate(-45deg); }
+@media (prefers-reduced-motion: reduce) { .posts .post a.post-more { transition: none; } }
 
 /* Posts written by the editors (conference round-ups, the graduate showcase)
    sit on a light blue block. The class is set in index.html from the byline.
@@ -384,42 +406,49 @@ html {
   padding-top: 56px;
 }
 
+/* A bar across the column, so the page links do not read as part of the last post. */
 .pagination {
+  display: flex;
+  justify-content: space-between;
   margin-top: 48px;
+  padding: 0 20px;
+  background: var(--bm-tint);
+  border-top: 2px solid var(--bm-brand);
   font-family: var(--bm-sans);
   font-size: 14px;
   font-weight: 600;
 }
 
-/* "Newer" / "Older" are text links; the padding only enlarges the tap area. */
+/* The padding enlarges the tap area. */
 .pagination a,
 .pagination .disabled {
   display: inline-block;
-  padding: 16px 0;
+  padding: 18px 0;
   border: 0;
   border-radius: 0;
   background: none;
-  color: var(--bm-ink);
+  color: var(--bm-brand);
   line-height: 1;
-}
-
-.pagination a {
-  text-decoration: underline;
-  text-decoration-color: var(--bm-rule-strong);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 4px;
+  text-decoration: none;
 }
 
 .pagination .disabled {
-  color: var(--bm-field);
+  color: #98A3AE;
+  font-weight: 400;
+  opacity: 1;
 }
 
 .pagination a:hover,
 .pagination a:focus {
   background: none;
   color: var(--bm-accent);
-  text-decoration-color: var(--bm-accent);
 }
+
+/* The arrow leans the way it points. */
+.pagination__arrow { display: inline-block; margin: 0 .2em; transition: transform .15s ease; }
+.pagination a[data-dir="back"]:hover .pagination__arrow { transform: translateX(-3px); }
+.pagination a[data-dir="on"]:hover .pagination__arrow { transform: translateX(3px); }
+@media (prefers-reduced-motion: reduce) { .pagination__arrow { transition: none; } }
 
 /* ------------------------------------------------------------------------
    7. Figures, captions, media
@@ -1529,13 +1558,16 @@ body .post-refs-card a:hover { color: var(--bm-accent) !important; }
 
 /* Shared author credits, following the FrontierCS affiliation layout. */
 .post-header .post-author { display: inline-block; }
-.post-header .post-affiliation-list,
 .post-header .post-author-notes { display: flex; flex-wrap: wrap; gap: .2em 1.1em; }
-.post-header .post-affiliation { max-width: 100%; }
 .post-header .post-author-notes { margin-top: .35em; }
-.post-header .author-affiliation-mark { color: var(--bm-muted); }
-
-/* The same affiliation line under each byline on the home page. */
-.posts .post-affiliation-list { display: flex; flex-wrap: wrap; gap: .2em 1.1em; margin-top: 8px; font-family: var(--font-ui); font-size: 12px; font-weight: 400; line-height: 1.6; letter-spacing: 0; color: var(--bm-muted); }
-.posts .post-affiliation { max-width: 100%; }
+.post-header .author-affiliation-mark,
 .posts .author-affiliation-mark { color: var(--bm-muted); }
+
+/* Affiliations, on the post and under each byline on the home page: raised
+   numbers like the ones in the byline, with a dot between places. The dot
+   belongs to the item before it, so a wrapped line never starts with one. */
+.post-affiliation-list { display: flex; flex-wrap: wrap; font-family: var(--font-ui); font-size: 13px; font-weight: 400; line-height: 1.6; letter-spacing: 0; color: var(--bm-muted); }
+.posts .post-affiliation-list { margin-top: 6px; }
+.post-affiliation { max-width: 100%; }
+.post-affiliation:not(:last-child)::after { content: "\00b7"; margin: 0 .5em; color: var(--bm-faint); }
+.post-affiliation .author-affiliation-mark { font-size: .72em; line-height: 0; vertical-align: super; }

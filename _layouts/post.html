@@ -8,13 +8,15 @@ layout: default
   {% if page.author %}
   {% if page.author == "Berkeley AI Research Editors" %}<a class="post-meta__editors post-authors" href="{{ site.baseurl }}/about/">Berkeley AI Research Editors</a>{% else %}<span class="post-authors">{{ page.author }}</span>{% endif %} &nbsp;&nbsp;
   {% endif %}
-  {% if page.date and page.draft_label == nil %}
-  <span class="post-date">{% if page.display_date %}{{ page.display_date | escape }}{% else %}{{ page.date | date: site.date_format }}{% endif %}</span>
-  {% endif %}
+  {%- comment %} The date closes the credits, so the affiliations follow the names they
+  number. A long paper credit (paper_authors) keeps the date up under the byline. {% endcomment %}
+  {% capture post_date %}{% if page.date and page.draft_label == nil %}<span class="post-date">{% if page.display_date %}{{ page.display_date | escape }}{% else %}{{ page.date | date: site.date_format }}{% endif %}</span>{% endif %}{% endcapture %}
+  {% if page.paper_authors %}{{ post_date }}{% endif %}
   {% if page.paper_authors %}
   <div class="post-paper-authors">{{ page.paper_authors }}</div>
   {% endif %}
   {% include post_affiliations.html %}
+  {% unless page.paper_authors %}{{ post_date }}{% endunless %}
   </div>
 </div>
 

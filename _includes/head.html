@@ -34,7 +34,7 @@
       <link href="//maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" rel="stylesheet">
     {% endif %}
     <link rel="stylesheet" href="{{ "/css/bair-minimal.css" | prepend: site.baseurl }}?{{ site.time | date: "%Y%m%d%H%M" }}" type="text/css">
-    {% if page.population_serving %}<link rel="stylesheet" href="{{ site.baseurl }}/css/population-serving.css">{% endif %}
+    {% if page.population_serving %}<link rel="stylesheet" href="{{ site.baseurl }}/css/population-serving.css?{{ site.time | date: "%Y%m%d%H%M" }}">{% endif %}
     <script src="{{ "/js/figures.js" | prepend: site.baseurl }}?{{ site.time | date: "%Y%m%d%H%M" }}" defer></script>
     {% if page.layout == "post" %}<script src="{{ "/js/references.js" | prepend: site.baseurl }}?{{ site.time | date: "%Y%m%d%H%M" }}" defer></script>{% endif %}
     {% if page.layout == "post" %}<script src="{{ "/js/scrubber.js" | prepend: site.baseurl }}?{{ site.time | date: "%Y%m%d%H%M" }}" defer></script>{% endif %}

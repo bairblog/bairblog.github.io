@@ -2,7 +2,11 @@
 layout: post
 title: "Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling"
 date: 2026-05-08 09:00:00
-author: <a href="https://www.stephenxie.com/">Stephen Xie</a> and <a href="https://tonylian.com/">Long (Tony) Lian</a>
+author: <a href="https://www.stephenxie.com/">Stephen Xie</a><sup class="author-affiliation-mark">1</sup> and <a href="https://tonylian.com/">Long (Tony) Lian</a><sup class="author-affiliation-mark">1</sup>
+affiliation_list:
+  - id: "1"
+    name: "UC Berkeley"
+affiliation_source: https://arxiv.org/abs/2512.07843
 img: "https://bair.berkeley.edu/static/blog/adaptive-parallel-reasoning/cover.png"
 excerpt_separator: <!--more-->
 visible: True

@@ -1,5 +1,6 @@
 /* A play/pause button and a position slider under a looping, silent video.
-   Add data-scrub to the <video>. Without this script the video keeps the
+   Add data-scrub to the <video>, and data-speed="2" to play it at twice the
+   recorded speed. Without this script the video keeps the
    browser's own controls. */
 (function () {
   'use strict';
@@ -26,6 +27,12 @@
     bar.appendChild(slider);
     video.removeAttribute('controls');
     video.parentNode.insertBefore(bar, video.nextSibling);
+
+    var speed = parseFloat(video.getAttribute('data-speed'));
+    if (speed > 0) {
+      video.defaultPlaybackRate = speed;
+      video.playbackRate = speed;
+    }
 
     var dragging = false;
     var resume = false;
