@@ -4,7 +4,8 @@ permalink: /2026/12/22/hardening-intelligence/
 published: true
 layout:             post
 title:              "Hardening Neural Networks for Space"
-date:               2026-12-22 09:00:00 -0800
+date:               2026-12-21 13:30:00 -0800
+display_date:       "Dec 22, 2026"
 author_short:             <a href="https://peterma.ca/">Peter Ma</a> and <a href="https://joshbloom.org/">Joshua S. Bloom</a>
 author:             <a href="https://peterma.ca/">Peter Ma</a><sup class="author-affiliation-mark">1</sup> and <a href="https://joshbloom.org/">Joshua S. Bloom</a><sup class="author-affiliation-mark">1</sup>
 affiliation_list:
