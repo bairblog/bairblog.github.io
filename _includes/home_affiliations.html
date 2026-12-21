@@ -1,0 +1,13 @@
+{%- comment %}
+  Numbered affiliations under a home page byline. When a post credits its paper's
+  authors separately (paper_authors), only affiliations cited in the byline are
+  listed; the post page has the full list.
+{% endcomment -%}
+<span class="post-affiliation-list" aria-label="Author affiliations">
+{%- for affiliation in post.affiliation_list -%}
+  {%- assign cited = affiliation.id | prepend: '>' | append: '<' -%}
+  {%- if post.paper_authors == nil or post.author contains cited %}
+  <span class="post-affiliation">{% if affiliation.id %}<span class="author-affiliation-mark">{{ affiliation.id | escape }}</span> {% endif %}{{ affiliation.name | escape }}</span>
+  {%- endif -%}
+{%- endfor %}
+</span>

@@ -1534,3 +1534,8 @@ body .post-refs-card a:hover { color: var(--bm-accent) !important; }
 .post-header .post-affiliation { max-width: 100%; }
 .post-header .post-author-notes { margin-top: .35em; }
 .post-header .author-affiliation-mark { color: var(--bm-muted); }
+
+/* The same affiliation line under each byline on the home page. */
+.posts .post-affiliation-list { display: flex; flex-wrap: wrap; gap: .2em 1.1em; margin-top: 8px; font-family: var(--font-ui); font-size: 12px; font-weight: 400; line-height: 1.6; letter-spacing: 0; color: var(--bm-muted); }
+.posts .post-affiliation { max-width: 100%; }
+.posts .author-affiliation-mark { color: var(--bm-muted); }
