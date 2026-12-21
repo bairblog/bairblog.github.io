@@ -1,0 +1,52 @@
+{%- comment %}
+  A post's teaser on the home page, with an arrow button that opens the post.
+  One rule for every post: the arrow closes the last paragraph of running text.
+  Captions (centred or italic paragraphs), media, footnotes and commented-out
+  markup are passed over. Only a teaser with no text at all puts it on its own line.
+{% endcomment -%}
+{%- assign ex = post.excerpt | strip -%}
+{%- assign last_char = ex | slice: -1, 1 -%}
+{%- capture arrow %}href="{{ post.url | prepend: site.baseurl }}" aria-label="Continue reading: {{ post.title | strip_html | escape_once }}"><span aria-hidden="true">&rarr;</span></a>{% endcapture -%}
+{%- if last_char != '>' -%}
+{{ ex }} <a class="post-more" {{ arrow }}
+{%- else -%}
+  {%- assign parts = ex | split: '</p>' -%}
+  {%- assign target = -1 -%}
+  {%- assign in_comment = false -%}
+  {%- for part in parts -%}
+    {%- if part contains 'class="footnotes"' -%}{%- break -%}{%- endif -%}
+    {%- assign tail = part | split: '<!--' | last -%}
+    {%- if part contains '<!--' -%}
+      {%- if tail contains '-->' -%}{%- assign in_comment = false -%}{%- else -%}{%- assign in_comment = true -%}{%- endif -%}
+    {%- elsif part contains '-->' -%}{%- assign in_comment = false -%}{%- endif -%}
+    {%- if in_comment -%}{%- continue -%}{%- endif -%}
+    {%- assign para = part | split: '<p' | last -%}
+    {%- assign text = para | prepend: '<p' | strip_html | strip -%}
+    {%- assign bits = para | split: '<' -%}
+    {%- assign lead = bits[0] | split: '>' | last | strip -%}
+    {%- assign first_tag = '' -%}
+    {%- if lead == '' or bits[0] == '>' -%}{%- assign first_tag = bits[1] | split: '>' | first | strip -%}{%- endif -%}
+    {%- comment %} A caption is italic from end to end; a paragraph may merely open with an italic phrase. {% endcomment -%}
+    {%- assign closer = para | strip | slice: -4, 4 -%}
+    {%- assign caption = false -%}
+    {%- if closer == '</i>' or closer == '/em>' -%}{%- if first_tag == 'i' or first_tag == 'em' -%}{%- assign caption = true -%}{%- endif -%}{%- endif -%}
+    {%- comment %} A picture floated beside the text does not make its paragraph a figure. {% endcomment -%}
+    {%- assign media = false -%}
+    {%- if para contains '<img' or para contains '<video' or para contains '<iframe' -%}{%- assign media = true -%}{%- endif -%}
+    {%- if para contains 'align="right"' or para contains 'align="left"' -%}{%- assign media = false -%}{%- endif -%}
+    {%- if part contains '<p' and text.size > 40 -%}
+      {%- unless media or caption or para contains 'text-align' or para contains '-->' -%}
+        {%- assign target = forloop.index0 -%}
+      {%- endunless -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- if target == -1 -%}
+{{ ex }} <a class="post-more post-more--line" {{ arrow }}
+  {%- else -%}
+    {%- assign part_count = parts.size | minus: 1 -%}
+    {%- assign ex_end = ex | slice: -4, 4 -%}
+    {%- for part in parts -%}
+{{ part }}{% if forloop.index0 == target %} <a class="post-more" {{ arrow }}{% endif %}{% if forloop.index0 < part_count or ex_end == '</p>' %}</p>{% endif %}
+    {%- endfor -%}
+  {%- endif -%}
+{%- endif %}

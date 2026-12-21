@@ -91,6 +91,6 @@ sass:
 # enabled: true turns it on, false turns it off. It only runs on the hosts listed
 # here, and is never built when url is bair.berkeley.edu, so it cannot reach production.
 staging_gate:
-  enabled:          false
+  enabled:          true
   password_sha256:  "87be7f6899a24d54ea55019fe1d2d3fb8bd6e54524023f8ad5cb2a4a01040696"   # SHA-256 of the password: printf 'PASSWORD' | shasum -a 256
   hosts:            ["bairblog.github.io", "localhost", "127.0.0.1"]

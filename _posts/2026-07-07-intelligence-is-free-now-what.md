@@ -2,7 +2,13 @@
 layout: post
 title: "Intelligence is Free, Now What? <br> Data Systems for, of, and by Agents"
 date: 2026-07-07 09:00:00
-author: <a href="https://people.eecs.berkeley.edu/~adityagp/">Aditya G. Parameswaran</a>, <a href="https://skejriwal44.github.io/">Shubham Agarwal</a>, <a href="https://keremakillioglu.github.io/">Kerem Akillioglu</a>, <a href="https://www.sh-reya.com/">Shreya Shankar</a>, <a href="https://szeighami.github.io/">Sepanta Zeighami</a>, <a href="https://rishabh246.github.io/">Rishabh Iyer</a>, <a href="https://people.eecs.berkeley.edu/~matei/">Matei Zaharia</a>, <a href="https://people.eecs.berkeley.edu/~akcheung/">Alvin Cheung</a>, <a href="https://nacrooks.github.io/">Natacha Crooks</a>, <a href="https://people.eecs.berkeley.edu/~jegonzal/">Joseph Gonzalez</a>, <a href="https://dsf.berkeley.edu/jmh/">Joseph Hellerstein</a>, and <a href="https://people.eecs.berkeley.edu/~istoica/">Ion Stoica</a>
+author: <a href="https://people.eecs.berkeley.edu/~adityagp/">Aditya G. Parameswaran</a><sup class="author-affiliation-mark">1</sup>, <a href="https://skejriwal44.github.io/">Shubham Agarwal</a><sup class="author-affiliation-mark">1</sup>, <a href="https://keremakillioglu.github.io/">Kerem Akillioglu</a><sup class="author-affiliation-mark">1,2</sup>, <a href="https://www.sh-reya.com/">Shreya Shankar</a><sup class="author-affiliation-mark">1</sup>, <a href="https://szeighami.github.io/">Sepanta Zeighami</a><sup class="author-affiliation-mark">1</sup>, <a href="https://rishabh246.github.io/">Rishabh Iyer</a><sup class="author-affiliation-mark">1</sup>, <a href="https://people.eecs.berkeley.edu/~matei/">Matei Zaharia</a><sup class="author-affiliation-mark">1</sup>, <a href="https://people.eecs.berkeley.edu/~akcheung/">Alvin Cheung</a><sup class="author-affiliation-mark">1</sup>, <a href="https://nacrooks.github.io/">Natacha Crooks</a><sup class="author-affiliation-mark">1</sup>, <a href="https://people.eecs.berkeley.edu/~jegonzal/">Joseph Gonzalez</a><sup class="author-affiliation-mark">1</sup>, <a href="https://dsf.berkeley.edu/jmh/">Joseph Hellerstein</a><sup class="author-affiliation-mark">1</sup>, and <a href="https://people.eecs.berkeley.edu/~istoica/">Ion Stoica</a><sup class="author-affiliation-mark">1</sup>
+affiliation_list:
+  - id: "1"
+    name: "UC Berkeley"
+  - id: "2"
+    name: "University of Waterloo"
+affiliation_source: https://keremakillioglu.github.io/
 img: https://bair.berkeley.edu/static/blog/intelligence-is-free-now-what/image6.png
 excerpt_separator: <!--more-->
 visible: True

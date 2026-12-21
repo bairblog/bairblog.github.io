@@ -1,20 +1,13 @@
-<div class="pagination clearfix mb1 mt4">
-  <div class="left">
-    {% if paginator.previous_page %}
-      {% if paginator.page == 2 %}
-        <a class="pagination-item" href="{{ site.baseurl }}/">Newer</a>
-      {% else %}
-        <a class="pagination-item" href="{{ site.baseurl }}/page{{paginator.previous_page}}/">Newer</a>
-      {% endif %}
-    {% else %}
-      <span class="pagination-item disabled">Newer</span>
-    {% endif %}
-  </div>
-  <div class="right">
-    {% if paginator.next_page %}
-      <a class="pagination-item" href="{{ site.baseurl }}/page{{paginator.next_page}}/">Older</a>
-    {% else %}
-      <span class="pagination-item disabled">Older</span>
-    {% endif %}
-  </div>
-</div>
+{%- comment %} Page links in a bar of their own, apart from each post's "Continue". "Latest" returns to the newest posts, "Previous" goes one page further back. The side with nowhere to go is greyed out. {% endcomment %}
+<nav class="pagination mb1 mt4" aria-label="Pages of posts">
+  {% if paginator.previous_page %}
+    <a class="pagination-item" data-dir="back" href="{{ site.baseurl }}/"><span class="pagination__arrow" aria-hidden="true">&larr;</span> Latest</a>
+  {% else %}
+    <span class="pagination-item disabled"><span class="pagination__arrow" aria-hidden="true">&larr;</span> Latest</span>
+  {% endif %}
+  {% if paginator.next_page %}
+    <a class="pagination-item" data-dir="on" rel="next" href="{{ site.baseurl }}/page{{ paginator.next_page }}/">Previous <span class="pagination__arrow" aria-hidden="true">&rarr;</span></a>
+  {% else %}
+    <span class="pagination-item disabled">Previous <span class="pagination__arrow" aria-hidden="true">&rarr;</span></span>
+  {% endif %}
+</nav>

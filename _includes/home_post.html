@@ -9,8 +9,9 @@
       <p class="post-summary">
 
       <h5><center>
-      <span class="post-meta post-authors">{% assign by = post.author_short | default: post.author %}{% if by == "Berkeley AI Research Editors" %}<a class="post-meta__editors" href="{{ site.baseurl }}/about/">Berkeley AI Research Editors</a>{% elsif post.author_expand %}<details class="author-expand"><summary>{{ by }}</summary><span class="author-expand__all">{{ post.author | replace: "*", "" }}</span></details>{% else %}{{ by }}{% endif %}</span>
+      <span class="post-meta post-authors">{% assign by = post.author_short | default: post.author %}{% if post.affiliation_list.size > 0 and post.author_expand != true %}{% assign by = post.author | replace: "*", "" | replace: "†", "" %}{% endif %}{% if by == "Berkeley AI Research Editors" %}<a class="post-meta__editors" href="{{ site.baseurl }}/about/">Berkeley AI Research Editors</a>{% elsif post.author_expand %}<details class="author-expand"><summary>{{ by }}</summary><span class="author-expand__all">{{ post.author | replace: "*", "" }}{% if post.affiliation_list.size > 0 %}{% include home_affiliations.html %}{% endif %}</span></details>{% else %}{{ by }}{% endif %}</span>
       &nbsp;&nbsp;&nbsp;&nbsp;
+      {% if post.affiliation_list.size > 0 and post.author_expand != true %}{% include home_affiliations.html %}{% endif %}
       {% unless post.draft_label %}<span class="post-meta">{% if post.display_date %}{{ post.display_date | escape }}{% else %}{{ post.date | date: site.date_format }}{% endif %}</span>{% endunless %}
       </center></h5>
       <br>
@@ -28,7 +29,6 @@
       {%- elsif post.img and has_media == false %}
       <a class="post-tile" href="{{ post.url | prepend: site.baseurl }}" tabindex="-1" aria-hidden="true"><img src="{{ tile }}" alt="" loading="lazy"></a>
       {% endif %}
-      {{ post.excerpt }}
-      <a href="{{ post.url | prepend: site.baseurl }}">Continue</a>
+      {% include home_excerpt.html %}
       </p>
       </div>
