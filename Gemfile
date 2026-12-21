@@ -35,3 +35,6 @@ gem 'jekyll-sitemap'
 
 # Chloe: I had to add this
 gem "webrick"
+
+# Used by `make check-links`; not part of the site build.
+gem "html-proofer", "~> 5.2", group: :test, require: false

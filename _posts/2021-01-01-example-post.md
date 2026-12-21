@@ -2,7 +2,7 @@
 layout:             post
 title:              "Example Post Title"
 date:               2021-01-01  9:00:00
-author:             <a href="">John Doe</a> and <a href="">Jane Doe</a>
+author:             John Doe and Jane Doe
 img:                https://bair.berkeley.edu/static/blog/example_post/image1.png
 excerpt_separator:  <!--more-->
 visible:            False
