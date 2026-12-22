@@ -10,8 +10,7 @@ display_date: "unpublished"
 draft_label: "unpublished"
 # Add approval_label: "approved" only after editorial approval.
 author_short: "Xiao Zhang, Yuxin Chen, Zhixuan Liang, et al."
-# TODO(authors): add verified profile links (<a href="...">Name</a>) for each author before submission.
-author: 'Xiao Zhang<sup class="author-affiliation-mark">1,*</sup>, Yuxin Chen<sup class="author-affiliation-mark">1,*</sup>, Zhixuan Liang<sup class="author-affiliation-mark">2,*</sup>, Guojian Zhan<sup class="author-affiliation-mark">1</sup>, Chenran Li<sup class="author-affiliation-mark">1</sup>, Chenfeng Xu<sup class="author-affiliation-mark">3</sup>, Masayoshi Tomizuka<sup class="author-affiliation-mark">1</sup> and Yiheng Li<sup class="author-affiliation-mark">1</sup>'
+author: '<a href="https://xiaozhang.org">Xiao Zhang</a><sup class="author-affiliation-mark">1,*</sup>, <a href="https://thomaschen98.github.io">Yuxin Chen</a><sup class="author-affiliation-mark">1,*</sup>, <a href="https://liang-zx.github.io">Zhixuan Liang</a><sup class="author-affiliation-mark">2,*</sup>, <a href="https://molumitu.github.io">Guojian Zhan</a><sup class="author-affiliation-mark">1</sup>, <a href="https://scholar.google.com/citations?user=O_PbKNMAAAAJ&amp;hl=en">Chenran Li</a><sup class="author-affiliation-mark">1</sup>, <a href="https://www.chenfengx.com">Chenfeng Xu</a><sup class="author-affiliation-mark">3</sup>, <a href="https://me.berkeley.edu/people/masayoshi-tomizuka/">Masayoshi Tomizuka</a><sup class="author-affiliation-mark">1</sup> and <a href="https://yihengli.com">Yiheng Li</a><sup class="author-affiliation-mark">1</sup>'
 affiliation_list:
   - id: "1"
     name: "UC Berkeley"
