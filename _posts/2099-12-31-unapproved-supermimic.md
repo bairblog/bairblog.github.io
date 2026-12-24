@@ -40,7 +40,7 @@ show_comments:      False
 <meta name="description" content="SuperMimic trains a general humanoid motion tracker by backpropagating through one learned world model, using one GPU for 3 hours where a model-free baseline used 128 GPUs for 7 days.">
 <meta name="author" content="Qiayuan Liao, Yiyang Shao, Junfeng Long, Kevin Zakka, Roberto Horowitz, Pieter Abbeel, Koushil Sreenath">
 
-Tracking large libraries of human motion capture is currently the main route to general whole-body control for humanoid robots. The pipelines that do this rely on model-free reinforcement learning, and they are expensive: SONIC, a recent general tracker, reports about 168 hours of training on 128 GPUs. SuperMimic, which received the Best Paper Award at CoRL 2026, trains the tracker by backpropagating through a single world model that is learned alongside the policy. We report two variants. The first trains on one H100 GPU and, within 3 hours, surpasses the return of SONIC's released checkpoint on a benchmark of 129,514 motions. The second trains on two GPUs for 9.8 hours and completes every motion in that benchmark without a failure.
+A humanoid that can follow any recorded human motion becomes a general-purpose body that other systems can steer. Training such a motion tracker today relies on model-free reinforcement learning, and it is expensive: [SONIC](https://doi.org/10.1126/scirobotics.aed4592), a state-of-the-art tracker from NVIDIA, reports about 168 hours of training on 128 GPUs. Few groups outside large companies can afford that compute. SuperMimic, which received the Best Paper Award at CoRL 2026, trains the tracker by backpropagating through a single world model that is learned alongside the policy. We report two variants. The first trains on one H100 GPU and, within 3 hours, surpasses the return of SONIC's released checkpoint on a benchmark of 129,514 motions. The second trains on two GPUs for 9.8 hours and completes every motion in that benchmark without a failure.
 
 <!--more-->
 
@@ -54,15 +54,15 @@ Tracking large libraries of human motion capture is currently the main route to 
 
 A motion tracker is a policy that takes a reference motion and makes the robot follow it. Trained on enough motion capture, it becomes a general low-level controller that other systems can command. Current pipelines get there with model-free RL in one of two ways: they train a specialist per motion and distill the specialists into one policy, or they train one generalist directly and pay for it with cluster compute. SONIC takes the second route, and its reported run comes to roughly 21,000 GPU-hours.
 
-The motions in a library differ, but the robot does not. A walk, a cartwheel and a side roll are all governed by the same rigid-body dynamics of the same humanoid. Model-free RL never represents those dynamics, so it has to rediscover their consequences for each motion from reward alone. Our starting point was that a model of the shared dynamics, learned once, could be reused across the entire library.
+The motions in a library differ, but the robot does not. A walk, a flip and a side roll are all governed by the same rigid-body dynamics of the same humanoid. Model-free RL does not model those dynamics explicitly, so it estimates their consequences again and again from noisy simulator rollouts. Work in character animation, such as [SuperTrack](https://doi.org/10.1145/3478513.3480527) and [ControlVAE](https://arxiv.org/abs/2210.06063), showed that one learned model of the shared dynamics can train controllers across many motions. We asked whether that idea can replace cluster-scale RL for a humanoid tracker that runs on real hardware.
 
 ## One loop, two learners
 
-SuperMimic trains a world model and a policy together. Each iteration has three phases.
+SuperMimic trains a world model and a policy together in a Dyna-style model-based RL loop ([Sutton, 1991](https://doi.org/10.1145/122344.122377); [Janner et al., 2019](https://arxiv.org/abs/1906.08253)). Each iteration has three phases.
 
 1. **Collect.** The current policy, with action noise, runs in a standard rigid-body simulator (MuJoCo Warp, 4,096 environments per GPU). Its transitions go into a fixed-size replay buffer.
-2. **Fit the world model.** A deterministic MLP predicts the next state from the current state and action. It is also given the simulation context: friction, joint calibration offsets and the torso's center-of-mass offset. We train it on 8-step autoregressive windows, so it is penalized for the errors that accumulate when it is rolled out.
-3. **Improve the policy.** Starting from states in the buffer, the policy acts for 32 steps inside the frozen world model. Because the model is differentiable, the gradient of the tracking reward with respect to the policy parameters is computed analytically, by backpropagation through time. A critic estimates the return beyond the 32nd step.
+2. **Fit the world model.** A deterministic MLP predicts the next state from the current state and action. It is also given the simulation context: friction, joint calibration offsets and the torso's center-of-mass offset. Only the world model sees this context. The policy acts on noisy onboard sensing and the reference motion, as it does on the real robot. We train it on 8-step autoregressive windows, so it is penalized for the errors that accumulate when it is rolled out.
+3. **Improve the policy.** Starting from states in the buffer, the policy acts for 32 steps inside the frozen world model. Because the model is differentiable, the gradient of the tracking reward with respect to the policy parameters is computed analytically, by backpropagation through time. PPO only tries noisy actions and reinforces the ones that did better. The model instead tells the policy which direction improves each action, so the gradient is much less noisy. A critic estimates the return beyond the 32nd step.
 
 <p style="text-align:center;">
 <img src="https://bair.berkeley.edu/static/blog/supermimic/loop.png" width="100%" alt="Diagram of the training loop in three panels over a shared replay buffer. Collect data: the policy acts in the simulator. Fit world model: the model is trained on buffer windows. Improve policy: the policy is updated through the frozen world model.">
@@ -89,7 +89,7 @@ The three clips below compare the simulator with the world model's prediction fo
 <p style="text-align:center;">
 <video autoplay loop muted playsinline preload="metadata" poster="https://bair.berkeley.edu/static/blog/supermimic/wm_slip.jpg" src="https://bair.berkeley.edu/static/blog/supermimic/wm_slip.mp4" width="100%"></video>
 <br>
-<i><b>Slippery floor.</b> The friction drops as the robot brakes. The world model is told the new friction and predicts the slide.</i>
+<i><b>Slippery floor.</b> The friction drops as the robot brakes. The world model is given the new friction and predicts the slide. The policy never sees the friction value.</i>
 </p>
 
 ## Comparison with SONIC
@@ -110,7 +110,7 @@ On one H100, SuperMimic passes 0.90 within 3 hours. Against SONIC's reported run
 | Training time | 168 h | 3 h | 9.8 h |
 | Failed motions (of 129,514) | 179 | 25 | 0 |
 
-The failures are concentrated in the most dynamic motions. SONIC's checkpoint fails all 44 flips, all 22 side rolls, all 8 clips of one dance routine and 15 of the 24 broad jumps. The one-GPU SuperMimic policy fails one flip and two side rolls, and the two-GPU policy fails nothing.
+Many of SONIC's failures are in highly dynamic motions. SONIC's checkpoint fails all 44 flips, all 22 side rolls, all 8 clips of one dance routine and 15 of the 24 broad jumps. Of the one-GPU SuperMimic policy's 25 failures, one is a flip and two are side rolls. The two-GPU policy fails nothing.
 
 <p style="text-align:center;">
 <video autoplay loop muted playsinline preload="metadata" poster="https://bair.berkeley.edu/static/blog/supermimic/grid.jpg" src="https://bair.berkeley.edu/static/blog/supermimic/grid.mp4" width="100%"></video>
@@ -141,7 +141,7 @@ SuperMimic reaches a return of 0.82 in 1.2 hours on one GPU. PPO-Sim does not re
 
 We see three sources, and each can be measured separately.
 
-**One model serves the whole library.** We trained on 1, 7, 40 and 264 hours of motion. Over that range the world model's 8-step prediction error stays between 0.007 and 0.011, and the GPU-hours needed to reach a target return grow slowly. Adding motions adds little cost because the dynamics being modeled are the same.
+**One model serves the whole library.** We trained on 1, 7, 40 and 264 hours of motion. Over that range the world model's 8-step prediction error stays between 0.007 and 0.011, and the GPU-hours needed to reach a target return grow slowly. This is consistent with one model covering the dynamics that every motion shares.
 
 **Imagined rollouts are cheap.** A forward pass of an MLP costs less than a physics step. At the batch sizes we use (2k to 16k environments) the world model produces more than 10× as many steps per second as MuJoCo Warp, and the gap widens to 62× at 64k.
 
@@ -155,7 +155,7 @@ We see three sources, and each can be measured separately.
 
 ## The critic
 
-A 32-step horizon is short relative to a motion, so the critic is what tells the policy about consequences beyond it. Without the critic, training fails at horizons of 16 steps or fewer. With it, a 16-step horizon matches a critic-free 32-step one. Longer horizons are not a substitute: at 128 steps, training takes nearly three times as long.
+A 32-step horizon is short relative to a motion, so the critic is what tells the policy about consequences beyond it. Without the critic, training fails at horizons of 16 steps or fewer. With it, a 16-step horizon matches a critic-free 32-step one.
 
 The critic also changes how the policy behaves under disturbance. We applied velocity pushes of 0.5 to 4 m/s to the robot while it held a static T-pose in simulation. The policy trained with the critic settles in 0.5 to 2.4 seconds. The critic-free policy never settles: it keeps stumbling even at 0.5 m/s, and falls at 4 m/s.
 
