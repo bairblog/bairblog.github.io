@@ -2,6 +2,7 @@
 slug: agent-plasticity
 permalink: /2026/12/23/agent-plasticity/
 published: false
+tags: [unpublished]
 display_date: "unpublished"
 draft_label: "unpublished"
 layout: post

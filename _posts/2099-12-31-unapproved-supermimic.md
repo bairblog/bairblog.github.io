@@ -2,6 +2,7 @@
 slug: supermimic
 permalink: /2026/12/14/supermimic/
 published: false
+tags: [unpublished]
 display_date: "unpublished"
 draft_label: "unpublished"
 layout:             post
