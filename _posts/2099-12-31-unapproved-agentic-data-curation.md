@@ -9,7 +9,7 @@ layout: post
 title: "Agentic Data Curation: Coding Agents Can Train Robot Policies to Privileged-Code Success Rates"
 date: 2026-12-06 09:00:00
 author_short: >-
-  <a href="https://xinyuezhu.com/">Xinyue Zhu</a>,
+  <a href="https://yolandaxzhu.com/">Yolanda X. Zhu</a>,
   <a href="https://ehehee.github.io/">Shuangyu Xie</a>,
   <a href="https://keplerc.github.io/">Kaiyuan Chen</a>,
   <a href="https://uksangyoo.github.io/">Uksang Yoo</a>,
@@ -18,7 +18,7 @@ author_short: >-
   <a href="https://blogs.nvidia.com/blog/author/spencerhuang/">Spencer Huang</a>,
   <a href="https://goldberg.berkeley.edu/">Ken Goldberg</a>
 author: >-
-  <a href="https://xinyuezhu.com/">Xinyue Zhu</a><sup class="author-affiliation-mark">1</sup>,
+  <a href="https://yolandaxzhu.com/">Yolanda X. Zhu</a><sup class="author-affiliation-mark">1</sup>,
   <a href="https://ehehee.github.io/">Shuangyu Xie</a><sup class="author-affiliation-mark">1</sup>,
   <a href="https://keplerc.github.io/">Kaiyuan Chen</a><sup class="author-affiliation-mark">1</sup>,
   <a href="https://uksangyoo.github.io/">Uksang Yoo</a><sup class="author-affiliation-mark">1</sup>,
@@ -36,7 +36,9 @@ links:
   - label: Paper
     url: https://arxiv.org/abs/2612.06252
   - label: Code
-    url: https://github.com/XinyueZhuXY/agentic-data-curation
+    url: https://github.com/YolandaXZhu/agentic-data-curation
+  - label: Website
+    url: https://yolandaxzhu.com/agentic-data-curation/
 img: assets/agentic-data-curation/teaser.png
 description: >-
   Agentic Data Curation is a fully autonomous Agentic Robotics paradigm in which a coding agent writes privileged code, collects demonstrations, trains a policy, analyzes its failures and refines the code, the data and the training recipe, training policies on eleven tasks to 98.0% average success.
@@ -221,7 +223,7 @@ We ran thirteen experiments covering 25 tasks on nine benchmarks, with single- a
   <figcaption>Policies trained only on agent-curated simulation data, running zero-shot on the real robot. Left, <i>RoboSimStudio Insert Plate</i> (20/20). Right, <i>RoboSimStudio Tape in Drawer</i> (19/20).</figcaption>
 </figure>
 
-**New tasks since the paper.** We have since run Agentic Data Curation on five new tasks on humanoids, dexterous hands and a mobile manipulator, bringing the total to 30 tasks from 12 benchmarks. Code, prompts and harness for the new tasks are available in our [repository](https://github.com/XinyueZhuXY/agentic-data-curation/blob/main/docs/new_tasks.md).
+**New tasks since the paper.** We have since run Agentic Data Curation on five new tasks on humanoids, dexterous hands and a mobile manipulator, bringing the total to 30 tasks from 12 benchmarks. Code, prompts and harness for the new tasks are available in our [repository](https://github.com/YolandaXZhu/agentic-data-curation/blob/main/docs/new_tasks.md).
 
 ## What the Agents Discovered
 
